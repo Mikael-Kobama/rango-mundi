@@ -1,7 +1,7 @@
 import { COUNTRIES, type Continent } from "./countries.generated";
 import type { Hemisphere } from "./geo-views";
 import { today } from "./daily";
-import { parseIngredient } from "./recipes";
+import type { RecipeRepository } from "./recipes/repository";
 
 export const MAX_LIVES = 7;
 export const START_CLUES = 2; // ingredientes no começo
@@ -39,9 +39,14 @@ export type GameState = {
  * O servidor não guarda nada: recebe a lista de chutes e refaz a partida do zero.
  * Assim a resposta do dia só sai daqui quando o jogo termina de verdade.
  */
-export function play(rawGuesses: unknown, now = new Date(), forNumber?: number): GameState {
-  const { number, recipe, resetsAt } = today(now);
-  const answer = BY_A2.get(recipe.a2)!;
+export async function play(
+  rawGuesses: unknown,
+  now = new Date(),
+  forNumber?: number,
+  repo?: RecipeRepository,
+): Promise<GameState> {
+  const { number, recipe, resetsAt } = await today(now, repo);
+  const answer = BY_A2.get(recipe.country)!;
 
   const accepted: string[] = [];
   let wrong = 0;
@@ -55,14 +60,14 @@ export function play(rawGuesses: unknown, now = new Date(), forNumber?: number):
     const code = typeof raw === "string" ? raw.toUpperCase() : "";
     if (!BY_A2.has(code) || accepted.includes(code)) continue; // inválido ou repetido: não custa vida
     accepted.push(code);
-    if (code === recipe.a2) status = "won";
+    if (code === recipe.country) status = "won";
     else if (++wrong >= MAX_LIVES) status = "lost";
   }
 
   const shown = Math.min(START_CLUES + wrong, MAX_CLUES, recipe.ingredients.length);
   const clues: Clues = {
     continent: answer.continent,
-    ingredients: recipe.ingredients.slice(0, shown).map((line) => parseIngredient(line).name),
+    ingredients: recipe.ingredients.slice(0, shown).map((i) => i.name),
   };
   // Se o jogo acabou, o mapa mostra tudo (a região e o hemisfério fazem parte da "revelação" final).
   if (wrong >= HEMISPHERE_AT || status !== "playing") clues.hemisphere = answer.lat >= 0 ? "N" : "S";
@@ -71,9 +76,9 @@ export function play(rawGuesses: unknown, now = new Date(), forNumber?: number):
   const state: GameState = { number, resetsAt, maxLives: MAX_LIVES, wrong, status, guesses: accepted, clues };
   if (status !== "playing") {
     state.result = {
-      a2: recipe.a2,
+      a2: recipe.country,
       dish: recipe.dish,
-      ingredients: recipe.ingredients.map(parseIngredient),
+      ingredients: recipe.ingredients,
       steps: recipe.steps,
     };
   }

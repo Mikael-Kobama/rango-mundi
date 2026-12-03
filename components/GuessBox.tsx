@@ -1,6 +1,7 @@
 "use client";
 
 import { useId, useMemo, useState } from "react";
+import { sfx } from "../lib/sfx";
 import { COUNTRIES, type Country } from "../lib/countries.generated";
 
 // "São Tomé" == "sao tome": sem acento e sem maiúscula, pra digitar sem sofrer.
@@ -39,6 +40,7 @@ export function GuessBox({ guessed, disabled, onGuess }: Props) {
     setText("");
     setCursor(0);
     setOpen(false);
+    sfx.pick();
     onGuess(c.a2);
   };
 
@@ -63,7 +65,7 @@ export function GuessBox({ guessed, disabled, onGuess }: Props) {
           autoCapitalize="off"
           spellCheck={false}
           disabled={disabled}
-          placeholder="DIGITE UM PAÍS"
+          placeholder="Qual país é esse?"
           value={text}
           onChange={(e) => {
             setText(e.target.value);
@@ -86,15 +88,15 @@ export function GuessBox({ guessed, disabled, onGuess }: Props) {
               setOpen(false);
             }
           }}
-          className="min-w-0 flex-1 border-4 border-cream-shade bg-ink px-3 py-3 text-[11px] text-cream placeholder:text-cream-shade/50 focus:border-gold focus:outline-none disabled:opacity-40"
+          className="min-w-0 flex-1 rounded-xl border-2 border-ink/20 bg-card px-4 py-3 text-base text-ink shadow-inner placeholder:text-ink-soft/60 focus:border-tomato focus:outline-none disabled:opacity-40"
         />
         <button
           type="button"
           onClick={submit}
           disabled={disabled || matches.length === 0}
-          className="cursor-pointer bg-tomato px-3 text-[11px] text-ink shadow-[4px_4px_0_var(--color-ink)] enabled:hover:brightness-110 enabled:active:translate-x-1 enabled:active:translate-y-1 enabled:active:shadow-none disabled:cursor-default disabled:opacity-40"
+          className="cursor-pointer rounded-xl bg-tomato px-5 font-semibold text-card shadow-[0_3px_0_#8f2f1d] transition enabled:hover:brightness-110 enabled:active:translate-y-0.5 enabled:active:shadow-none disabled:cursor-default disabled:opacity-40"
         >
-          CHUTAR
+          Chutar
         </button>
       </div>
 
@@ -102,7 +104,7 @@ export function GuessBox({ guessed, disabled, onGuess }: Props) {
         <ul
           id={listId}
           role="listbox"
-          className="absolute inset-x-0 top-full z-20 mt-1 border-4 border-gold bg-ink"
+          className="absolute inset-x-0 top-full z-20 mt-1.5 overflow-hidden rounded-xl border border-ink/15 bg-card shadow-lg"
         >
           {matches.map((c, i) => (
             <li
@@ -116,9 +118,9 @@ export function GuessBox({ guessed, disabled, onGuess }: Props) {
                 pick(c);
               }}
               onMouseEnter={() => setCursor(i)}
-              className={`cursor-pointer px-3 py-2.5 text-[10px] ${i === cursor ? "bg-gold text-ink" : "text-cream"}`}
+              className={`cursor-pointer px-4 py-2.5 ${i === cursor ? "bg-mustard/40" : ""}`}
             >
-              {c.name.toUpperCase()}
+              {c.name}
             </li>
           ))}
         </ul>

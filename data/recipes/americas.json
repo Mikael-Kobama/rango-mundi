@@ -1,0 +1,1042 @@
+[
+  {
+    "slug": "mx-tacos-al-pastor",
+    "country": "MX",
+    "dish": "Tacos al Pastor",
+    "region": "na-central",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 picada"
+      },
+      {
+        "name": "Limão",
+        "amount": "suco de 2"
+      },
+      {
+        "name": "Coentro",
+        "amount": "1 maço"
+      },
+      {
+        "name": "Tortilha de milho",
+        "amount": "12"
+      },
+      {
+        "name": "Carne de porco fatiada",
+        "amount": "1 kg"
+      },
+      {
+        "name": "Abacaxi",
+        "amount": "1/2 em fatias"
+      },
+      {
+        "name": "Pimenta guajillo",
+        "amount": "4 sem sementes"
+      },
+      {
+        "name": "Achiote (urucum)",
+        "amount": "2 colheres (sopa)"
+      }
+    ],
+    "steps": [
+      "Bata as pimentas hidratadas com achiote, abacaxi, vinagre e especiarias pra fazer a marinada.",
+      "Cubra a carne e deixe pelo menos 4 horas na geladeira.",
+      "Grelhe ou asse a carne em fogo alto até ficar com as bordas queimadinhas e corte em pedaços pequenos.",
+      "Aqueça as tortilhas, monte os tacos e finalize com abacaxi grelhado, cebola, coentro e limão."
+    ]
+  },
+  {
+    "slug": "us-gumbo",
+    "country": "US",
+    "dish": "Gumbo",
+    "region": "na-norte",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Óleo",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Aipo",
+        "amount": "2 talos"
+      },
+      {
+        "name": "Pimentão verde",
+        "amount": "1"
+      },
+      {
+        "name": "Linguiça defumada (andouille)",
+        "amount": "300 g"
+      },
+      {
+        "name": "Tempero cajun",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Camarão",
+        "amount": "400 g"
+      }
+    ],
+    "steps": [
+      "Faça um roux: mexa óleo e farinha em fogo médio por uns 30 minutos até ficar cor de chocolate.",
+      "Junte cebola, aipo e pimentão (a trindade) e refogue até amolecer.",
+      "Acrescente a linguiça, o tempero e 1,5 litro de caldo e cozinhe por 1 hora.",
+      "Ponha os camarões nos últimos 5 minutos e sirva sobre arroz branco."
+    ]
+  },
+  {
+    "slug": "cu-ropa-vieja",
+    "country": "CU",
+    "dish": "Ropa Vieja",
+    "region": "na-caribe",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Alho",
+        "amount": "4 dentes"
+      },
+      {
+        "name": "Pimentão verde",
+        "amount": "1"
+      },
+      {
+        "name": "Molho de tomate",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Cominho",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Carne bovina desfiada",
+        "amount": "800 g, cozida"
+      },
+      {
+        "name": "Azeitonas recheadas",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Banana-da-terra frita",
+        "amount": "pra acompanhar"
+      }
+    ],
+    "steps": [
+      "Cozinhe a carne em água com sal até desmanchar e desfie em tiras.",
+      "Refogue cebola, alho e pimentão, junte o molho de tomate e o cominho.",
+      "Misture a carne desfiada ao molho e cozinhe uns 20 minutos.",
+      "Finalize com azeitonas e sirva com arroz branco, feijão-preto e banana frita."
+    ]
+  },
+  {
+    "slug": "pe-ceviche",
+    "country": "PE",
+    "dish": "Ceviche",
+    "region": "sa-andes",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Cebola roxa",
+        "amount": "1 em fatias finas"
+      },
+      {
+        "name": "Limão",
+        "amount": "suco de 10"
+      },
+      {
+        "name": "Coentro",
+        "amount": "1/4 de xícara"
+      },
+      {
+        "name": "Peixe branco fresco",
+        "amount": "500 g em cubos"
+      },
+      {
+        "name": "Milho gigante cozido (choclo)",
+        "amount": "1 espiga"
+      },
+      {
+        "name": "Batata-doce",
+        "amount": "1 cozida"
+      },
+      {
+        "name": "Pimenta ají amarillo",
+        "amount": "1"
+      },
+      {
+        "name": "Leche de tigre",
+        "amount": "o próprio caldo do limão"
+      }
+    ],
+    "steps": [
+      "Lave a cebola em água gelada pra tirar o amargor e escorra.",
+      "Bata o ají, o coentro, um pouco de peixe e o limão pra fazer a leche de tigre.",
+      "Misture o peixe com sal e cubra com a leche de tigre. Deixe uns 5 minutos, não mais.",
+      "Sirva na hora, com a cebola, o milho e a batata-doce ao lado."
+    ]
+  },
+  {
+    "slug": "co-ajiaco-santafereno",
+    "country": "CO",
+    "dish": "Ajiaco Santafereño",
+    "region": "sa-andes",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Batata",
+        "amount": "1,5 kg de 3 tipos"
+      },
+      {
+        "name": "Frango",
+        "amount": "1 peito grande"
+      },
+      {
+        "name": "Espigas de milho",
+        "amount": "2 em pedaços"
+      },
+      {
+        "name": "Creme de leite",
+        "amount": "pra servir"
+      },
+      {
+        "name": "Alcaparras",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Guascas (erva andina)",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Abacate",
+        "amount": "1"
+      }
+    ],
+    "steps": [
+      "Cozinhe o frango com cebola, sal e as batatas que desmancham (as cremosas) por uns 30 minutos.",
+      "Tire o frango, desfie e reserve.",
+      "Junte o milho, as guascas e as batatas firmes e cozinhe até o caldo engrossar.",
+      "Sirva com o frango desfiado e, à parte, creme de leite, alcaparras e abacate."
+    ]
+  },
+  {
+    "slug": "ar-empanadas-de-carne",
+    "country": "AR",
+    "dish": "Empanadas de Carne",
+    "region": "sa-sul",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Cebola",
+        "amount": "3 grandes"
+      },
+      {
+        "name": "Ovos cozidos",
+        "amount": "3"
+      },
+      {
+        "name": "Carne bovina picada na faca",
+        "amount": "500 g"
+      },
+      {
+        "name": "Cominho",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Páprica doce",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Azeitonas verdes",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "1 maço"
+      },
+      {
+        "name": "Massa de empanada",
+        "amount": "12 discos"
+      }
+    ],
+    "steps": [
+      "Refogue a cebola em gordura até ficar translúcida e junte a carne, o cominho e a páprica.",
+      "Cozinhe pouco, só pra a carne perder a cor, e deixe esfriar. Misture a cebolinha.",
+      "Coloque o recheio nos discos com ovo cozido picado e azeitona, e feche com o repulgue (as dobrinhas).",
+      "Asse a 220 °C por 20 minutos, até dourar."
+    ]
+  },
+  {
+    "slug": "br-feijoada",
+    "country": "BR",
+    "dish": "Feijoada",
+    "region": "sa-brasil",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Alho",
+        "amount": "6 dentes"
+      },
+      {
+        "name": "Folhas de louro",
+        "amount": "3"
+      },
+      {
+        "name": "Feijão preto",
+        "amount": "500 g"
+      },
+      {
+        "name": "Carne-seca",
+        "amount": "300 g, dessalgada"
+      },
+      {
+        "name": "Linguiça calabresa",
+        "amount": "2"
+      },
+      {
+        "name": "Costelinha de porco defumada",
+        "amount": "400 g"
+      },
+      {
+        "name": "Farofa, couve e laranja",
+        "amount": "pra acompanhar"
+      }
+    ],
+    "steps": [
+      "Deixe o feijão de molho de um dia pro outro e as carnes salgadas dessalgando.",
+      "Cozinhe o feijão com louro e as carnes mais duras (carne-seca e costelinha) até começar a amaciar.",
+      "Refogue a cebola e o alho com a linguiça e junte à panela. Cozinhe mais uma hora, até o caldo ficar grosso.",
+      "Sirva com arroz, couve refogada, farofa e laranja pra ajudar na digestão."
+    ]
+  },
+  {
+    "slug": "ca-batata-frita-com-queijo-e-molho-de-carne",
+    "country": "CA",
+    "dish": "Batata frita com queijo e molho de carne",
+    "region": "na-norte",
+    "ingredients": [
+      {
+        "name": "Batata",
+        "amount": "800 g"
+      },
+      {
+        "name": "Óleo",
+        "amount": "para fritar"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Caldo de carne",
+        "amount": "1 1/2 xícara"
+      },
+      {
+        "name": "Queijo fresco em grãos",
+        "amount": "200 g"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Vinagre",
+        "amount": "1 colher (chá)"
+      }
+    ],
+    "steps": [
+      "Frite as batatas em tiras até ficarem douradas.",
+      "Faça o molho derretendo manteiga e mexendo a farinha, depois o caldo.",
+      "Cozinhe até engrossar e tempere.",
+      "Cubra as batatas com o queijo e despeje o molho quente."
+    ]
+  },
+  {
+    "slug": "jm-frango-temperado-na-brasa",
+    "country": "JM",
+    "dish": "Frango temperado na brasa",
+    "region": "na-caribe",
+    "ingredients": [
+      {
+        "name": "Frango",
+        "amount": "1,2 kg"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "4"
+      },
+      {
+        "name": "Alho",
+        "amount": "4 dentes"
+      },
+      {
+        "name": "Pimentas picantes",
+        "amount": "2"
+      },
+      {
+        "name": "Tomilho",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Pimenta-da-jamaica (allspice)",
+        "amount": "2 colheres (chá)"
+      },
+      {
+        "name": "Molho de soja",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Limão",
+        "amount": "2"
+      }
+    ],
+    "steps": [
+      "Bata cebolinha, alho, pimentas, tomilho e especiarias com soja e limão.",
+      "Marine o frango por pelo menos 4 horas.",
+      "Grelhe devagar em fogo baixo, virando.",
+      "Sirva com arroz e feijão."
+    ]
+  },
+  {
+    "slug": "do-arroz-feijao-e-carne-desfiada",
+    "country": "DO",
+    "dish": "Arroz, feijão e carne desfiada",
+    "region": "na-caribe",
+    "ingredients": [
+      {
+        "name": "Arroz",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Feijão vermelho",
+        "amount": "1 1/2 xícara"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Pimentão",
+        "amount": "1"
+      },
+      {
+        "name": "Carne bovina",
+        "amount": "600 g"
+      },
+      {
+        "name": "Orégano",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Banana-da-terra frita",
+        "amount": "2"
+      }
+    ],
+    "steps": [
+      "Cozinhe o feijão até macio e tempere.",
+      "Cozinhe a carne com cebola, alho e orégano até desfiar.",
+      "Cozinhe o arroz.",
+      "Sirva os três juntos com a banana frita."
+    ]
+  },
+  {
+    "slug": "ht-arroz-de-feijao-preto-com-legumes",
+    "country": "HT",
+    "dish": "Arroz de feijão-preto com legumes",
+    "region": "na-caribe",
+    "ingredients": [
+      {
+        "name": "Arroz",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Cravo",
+        "amount": "2"
+      },
+      {
+        "name": "Feijão-preto",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Cogumelo seco",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "1"
+      },
+      {
+        "name": "Frango frito",
+        "amount": "800 g"
+      }
+    ],
+    "steps": [
+      "Cozinhe o feijão-preto com cogumelos secos e passe pela peneira para fazer um caldo escuro.",
+      "Use esse caldo pra cozinhar o arroz com cebola e cravo.",
+      "Frite o frango temperado.",
+      "Sirva o arroz escuro com o frango e molho de pimenta."
+    ]
+  },
+  {
+    "slug": "gt-cozido-de-carne-e-verduras",
+    "country": "GT",
+    "dish": "Cozido de carne e verduras",
+    "region": "na-central",
+    "ingredients": [
+      {
+        "name": "Chuchu",
+        "amount": "2"
+      },
+      {
+        "name": "Cenoura",
+        "amount": "3"
+      },
+      {
+        "name": "Batata",
+        "amount": "3"
+      },
+      {
+        "name": "Milho verde",
+        "amount": "2 espigas"
+      },
+      {
+        "name": "Vagem",
+        "amount": "150 g"
+      },
+      {
+        "name": "Costela de boi",
+        "amount": "800 g"
+      },
+      {
+        "name": "Repolho",
+        "amount": "1/4"
+      },
+      {
+        "name": "Arroz branco",
+        "amount": "para acompanhar"
+      }
+    ],
+    "steps": [
+      "Cozinhe a carne por 1 hora.",
+      "Acrescente os legumes duros.",
+      "Junte vagem, milho e repolho.",
+      "Sirva em prato fundo com arroz."
+    ]
+  },
+  {
+    "slug": "cr-prato-do-dia-com-arroz-feijao-e-ovo",
+    "country": "CR",
+    "dish": "Prato do dia com arroz, feijão e ovo",
+    "region": "na-central",
+    "ingredients": [
+      {
+        "name": "Arroz",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Feijão-preto",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Pimentão",
+        "amount": "1"
+      },
+      {
+        "name": "Coentro",
+        "amount": "1 punhado"
+      },
+      {
+        "name": "Banana-da-terra madura",
+        "amount": "2"
+      },
+      {
+        "name": "Ovo frito",
+        "amount": "4"
+      },
+      {
+        "name": "Molho de pimenta",
+        "amount": "a gosto"
+      }
+    ],
+    "steps": [
+      "Cozinhe o feijão e refogue com cebola e coentro.",
+      "Faça o arroz soltinho e misture ao feijão.",
+      "Frite as bananas até caramelizarem.",
+      "Sirva com ovo frito e molho."
+    ]
+  },
+  {
+    "slug": "sv-tortilha-grossa-recheada",
+    "country": "SV",
+    "dish": "Tortilha grossa recheada",
+    "region": "na-central",
+    "ingredients": [
+      {
+        "name": "Farinha de milho",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Água morna",
+        "amount": "1 1/2 xícara"
+      },
+      {
+        "name": "Queijo",
+        "amount": "200 g"
+      },
+      {
+        "name": "Feijão refogado",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Torresmo",
+        "amount": "150 g"
+      },
+      {
+        "name": "Repolho em conserva",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Molho de tomate",
+        "amount": "1 xícara"
+      }
+    ],
+    "steps": [
+      "Misture a farinha, o sal e a água até virar uma massa lisa.",
+      "Abra bolinhos, recheie com queijo, feijão e torresmo e feche.",
+      "Achate e doure em chapa quente.",
+      "Sirva com repolho em conserva e molho."
+    ]
+  },
+  {
+    "slug": "pa-sopa-grossa-de-frango",
+    "country": "PA",
+    "dish": "Sopa grossa de frango",
+    "region": "na-central",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Batata",
+        "amount": "2"
+      },
+      {
+        "name": "Milho verde",
+        "amount": "2 espigas"
+      },
+      {
+        "name": "Mandioca",
+        "amount": "1"
+      },
+      {
+        "name": "Frango",
+        "amount": "700 g"
+      },
+      {
+        "name": "Coentro",
+        "amount": "1 punhado"
+      },
+      {
+        "name": "Orégano",
+        "amount": "1 colher (chá)"
+      }
+    ],
+    "steps": [
+      "Cozinhe o frango com cebola e alho.",
+      "Junte as raízes e o milho.",
+      "Cozinhe até espessar.",
+      "Finalize com coentro."
+    ]
+  },
+  {
+    "slug": "cl-pastelao-de-milho-com-carne",
+    "country": "CL",
+    "dish": "Pastelão de milho com carne",
+    "region": "sa-sul",
+    "ingredients": [
+      {
+        "name": "Milho verde",
+        "amount": "6 espigas"
+      },
+      {
+        "name": "Manjericão",
+        "amount": "1 maço"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Carne moída",
+        "amount": "500 g"
+      },
+      {
+        "name": "Azeitonas",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Ovo cozido",
+        "amount": "2"
+      },
+      {
+        "name": "Uvas-passas",
+        "amount": "1/4 xícara"
+      },
+      {
+        "name": "Cominho",
+        "amount": "1 colher (chá)"
+      }
+    ],
+    "steps": [
+      "Bata o milho com manjericão até virar um creme grosso.",
+      "Refogue a carne com cebola e cominho.",
+      "Monte uma travessa com carne, ovo, azeitona e passas.",
+      "Cubra com o creme de milho, polvilhe açúcar e asse até dourar."
+    ]
+  },
+  {
+    "slug": "uy-sanduiche-de-bife-com-tudo",
+    "country": "UY",
+    "dish": "Sanduíche de bife com tudo",
+    "region": "sa-sul",
+    "ingredients": [
+      {
+        "name": "Pão",
+        "amount": "4"
+      },
+      {
+        "name": "Alface",
+        "amount": "4 folhas"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1"
+      },
+      {
+        "name": "Ovo",
+        "amount": "4"
+      },
+      {
+        "name": "Presunto",
+        "amount": "4 fatias"
+      },
+      {
+        "name": "Queijo",
+        "amount": "4 fatias"
+      },
+      {
+        "name": "Bife fino",
+        "amount": "4"
+      },
+      {
+        "name": "Maionese",
+        "amount": "a gosto"
+      }
+    ],
+    "steps": [
+      "Grelhe os bifes até dourar.",
+      "Frite os ovos e aqueça o presunto.",
+      "Monte no pão: maionese, alface, tomate, bife, presunto, queijo e ovo.",
+      "Aperte e sirva."
+    ]
+  },
+  {
+    "slug": "py-torta-de-milho-e-queijo",
+    "country": "PY",
+    "dish": "Torta de milho e queijo",
+    "region": "sa-sul",
+    "ingredients": [
+      {
+        "name": "Fubá",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Leite",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Banha ou óleo",
+        "amount": "1/3 xícara"
+      },
+      {
+        "name": "Ovos",
+        "amount": "3"
+      },
+      {
+        "name": "Queijo fresco",
+        "amount": "300 g"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Sementes de anis",
+        "amount": "1 colher (chá)"
+      }
+    ],
+    "steps": [
+      "Refogue a cebola na gordura.",
+      "Misture com fubá, ovos, leite e sal.",
+      "Junte o queijo em cubos.",
+      "Asse até dourar."
+    ]
+  },
+  {
+    "slug": "bo-salgado-assado-com-recheio-caldoso",
+    "country": "BO",
+    "dish": "Salgado assado com recheio caldoso",
+    "region": "sa-andes",
+    "ingredients": [
+      {
+        "name": "Farinha de trigo",
+        "amount": "3 xícaras"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Ovo cozido",
+        "amount": "2"
+      },
+      {
+        "name": "Azeitona",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Batata",
+        "amount": "1"
+      },
+      {
+        "name": "Carne em cubos",
+        "amount": "400 g"
+      },
+      {
+        "name": "Ervilha",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Caldo com pimenta",
+        "amount": "1 xícara"
+      }
+    ],
+    "steps": [
+      "Faça uma massa e deixe descansar.",
+      "Cozinhe a carne com o caldo e os temperos até ficar bem caldoso e deixe gelar.",
+      "Recheie, feche com pregas.",
+      "Asse até dourar."
+    ]
+  },
+  {
+    "slug": "ve-pao-de-milho-recheado",
+    "country": "VE",
+    "dish": "Pão de milho recheado",
+    "region": "sa-brasil",
+    "ingredients": [
+      {
+        "name": "Farinha de milho pré-cozida",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Água morna",
+        "amount": "2 1/2 xícaras"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Queijo branco",
+        "amount": "200 g"
+      },
+      {
+        "name": "Carne desfiada",
+        "amount": "300 g"
+      },
+      {
+        "name": "Feijão-preto",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Abacate",
+        "amount": "1"
+      },
+      {
+        "name": "Banana-da-terra frita",
+        "amount": "1"
+      }
+    ],
+    "steps": [
+      "Misture a farinha com água e sal e deixe descansar.",
+      "Modele bolinhos achatados e doure na chapa.",
+      "Termine no forno até abrirem.",
+      "Recheie com carne, queijo, feijão e abacate."
+    ]
+  },
+  {
+    "slug": "ni-arroz-com-feijao-misturados",
+    "country": "NI",
+    "dish": "Arroz com feijão misturados",
+    "region": "na-central",
+    "ingredients": [
+      {
+        "name": "Arroz",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Feijão vermelho",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Pimentão",
+        "amount": "1"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Queijo frito",
+        "amount": "200 g"
+      },
+      {
+        "name": "Banana-da-terra frita",
+        "amount": "2"
+      },
+      {
+        "name": "Carne assada",
+        "amount": "600 g"
+      }
+    ],
+    "steps": [
+      "Cozinhe o feijão até macio.",
+      "Refogue cebola, pimentão e alho e junte o arroz e o feijão.",
+      "Frite as bananas e o queijo.",
+      "Sirva tudo com a carne assada."
+    ]
+  },
+  {
+    "slug": "hn-tortilha-de-milho-com-feijao-e-queijo",
+    "country": "HN",
+    "dish": "Tortilha de milho com feijão e queijo",
+    "region": "na-central",
+    "ingredients": [
+      {
+        "name": "Farinha de milho",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Feijão refogado",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Queijo fresco",
+        "amount": "200 g"
+      },
+      {
+        "name": "Creme azedo",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Abacate",
+        "amount": "1"
+      },
+      {
+        "name": "Carne moída",
+        "amount": "300 g"
+      },
+      {
+        "name": "Repolho picado",
+        "amount": "1 xícara"
+      }
+    ],
+    "steps": [
+      "Faça a massa e abra tortilhas grossas.",
+      "Doure na chapa.",
+      "Recheie com feijão, queijo e carne.",
+      "Sirva com creme, abacate e repolho."
+    ]
+  }
+]

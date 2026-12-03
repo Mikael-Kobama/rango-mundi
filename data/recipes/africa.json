@@ -1,0 +1,900 @@
+[
+  {
+    "slug": "ma-tagine-de-frango-com-limao-e-azeitona",
+    "country": "MA",
+    "dish": "Tagine de frango com limão e azeitona",
+    "region": "africa-norte",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2 raladas"
+      },
+      {
+        "name": "Azeite",
+        "amount": "4 colheres (sopa)"
+      },
+      {
+        "name": "Frango",
+        "amount": "1 kg em pedaços"
+      },
+      {
+        "name": "Açafrão",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Azeitonas verdes",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Limão em conserva",
+        "amount": "2"
+      },
+      {
+        "name": "Ras el hanout",
+        "amount": "2 colheres (chá)"
+      },
+      {
+        "name": "Coentro fresco",
+        "amount": "1 punhado"
+      }
+    ],
+    "steps": [
+      "Marine o frango com cebola, açafrão, ras el hanout, azeite e sal por 1 hora.",
+      "Coloque tudo na tagine (ou numa panela grossa) com meio copo de água e cozinhe tampado em fogo baixo por 45 minutos.",
+      "Junte o limão em conserva em pedaços e as azeitonas.",
+      "Cozinhe mais 10 minutos até o molho ficar encorpado e finalize com coentro."
+    ]
+  },
+  {
+    "slug": "eg-koshari",
+    "country": "EG",
+    "dish": "Koshari",
+    "region": "africa-norte",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Óleo",
+        "amount": "1/3 de xícara"
+      },
+      {
+        "name": "Arroz",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Macarrão cotovelo",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Lentilha marrom",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Grão-de-bico",
+        "amount": "1 xícara cozido"
+      },
+      {
+        "name": "Cominho",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Molho de tomate com alho e vinagre",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Cebola crocante",
+        "amount": "3 cebolas fritas"
+      }
+    ],
+    "steps": [
+      "Frite as cebolas em fatias finas até ficarem crocantes e reserve o óleo.",
+      "Cozinhe separadamente a lentilha, o arroz e o macarrão (use um pouco do óleo da cebola no arroz).",
+      "Faça o molho de tomate com alho, cominho e um fio de vinagre.",
+      "Monte em camadas: arroz, lentilha, macarrão, grão-de-bico, molho e a cebola crocante por cima."
+    ]
+  },
+  {
+    "slug": "ng-jollof-rice",
+    "country": "NG",
+    "dish": "Jollof Rice",
+    "region": "africa-oeste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Óleo",
+        "amount": "1/3 de xícara"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Arroz parboilizado",
+        "amount": "3 xícaras"
+      },
+      {
+        "name": "Tomate",
+        "amount": "6 maduros"
+      },
+      {
+        "name": "Pimentão vermelho",
+        "amount": "3"
+      },
+      {
+        "name": "Pimenta scotch bonnet",
+        "amount": "1"
+      },
+      {
+        "name": "Folha de louro",
+        "amount": "2"
+      },
+      {
+        "name": "Banana-da-terra frita",
+        "amount": "pra acompanhar"
+      }
+    ],
+    "steps": [
+      "Bata os tomates, os pimentões e a pimenta e cozinhe a mistura até secar um pouco.",
+      "Refogue a cebola no óleo, junte o molho e deixe fritar até o óleo subir.",
+      "Acrescente o arroz lavado, o louro, o sal e caldo quente até cobrir.",
+      "Tampe bem, cozinhe em fogo baixo até secar e deixe pegar um leve queimado no fundo. É esse o gosto."
+    ]
+  },
+  {
+    "slug": "et-doro-wat",
+    "country": "ET",
+    "dish": "Doro Wat",
+    "region": "africa-leste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Cebola vermelha",
+        "amount": "1 kg, picada bem miúda"
+      },
+      {
+        "name": "Alho",
+        "amount": "6 dentes"
+      },
+      {
+        "name": "Frango",
+        "amount": "1 kg em pedaços"
+      },
+      {
+        "name": "Ovos cozidos",
+        "amount": "6"
+      },
+      {
+        "name": "Manteiga clarificada temperada (niter kibbeh)",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Berbere",
+        "amount": "4 colheres (sopa)"
+      },
+      {
+        "name": "Injera",
+        "amount": "pra acompanhar"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 colher (sopa) ralado"
+      }
+    ],
+    "steps": [
+      "Cozinhe a cebola sem óleo, mexendo, até secar e reduzir bastante.",
+      "Junte a manteiga temperada, o alho, o gengibre e o berbere e refogue por 15 minutos.",
+      "Coloque o frango e um pouco de água e cozinhe até o molho ficar espesso e escuro.",
+      "Adicione os ovos cozidos e sirva sobre a injera, comendo com as mãos."
+    ]
+  },
+  {
+    "slug": "za-bobotie",
+    "country": "ZA",
+    "dish": "Bobotie",
+    "region": "africa-sul",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Leite",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Pão de forma",
+        "amount": "2 fatias"
+      },
+      {
+        "name": "Carne moída",
+        "amount": "700 g"
+      },
+      {
+        "name": "Curry em pó",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Chutney de damasco",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Folhas de louro",
+        "amount": "4"
+      },
+      {
+        "name": "Passas",
+        "amount": "1/3 de xícara"
+      }
+    ],
+    "steps": [
+      "Deixe o pão de molho no leite, esprema e guarde o leite que sobrar.",
+      "Refogue a cebola, junte a carne, o curry, o chutney, as passas e o pão amassado.",
+      "Passe pra um refratário e cubra com o creme feito de ovos batidos com o leite reservado.",
+      "Espete as folhas de louro por cima e asse a 180 °C por 35 minutos, até firmar."
+    ]
+  },
+  {
+    "slug": "ao-muamba-de-galinha",
+    "country": "AO",
+    "dish": "Muamba de Galinha",
+    "region": "africa-sul",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Alho",
+        "amount": "4 dentes"
+      },
+      {
+        "name": "Frango",
+        "amount": "1 kg em pedaços"
+      },
+      {
+        "name": "Limão",
+        "amount": "suco de 1"
+      },
+      {
+        "name": "Quiabo",
+        "amount": "200 g"
+      },
+      {
+        "name": "Óleo de palma (dendê)",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Jindungo (pimenta angolana)",
+        "amount": "1"
+      },
+      {
+        "name": "Funge (pirão de mandioca)",
+        "amount": "pra acompanhar"
+      }
+    ],
+    "steps": [
+      "Tempere o frango com sal, alho e limão e deixe descansar uma hora.",
+      "Refogue a cebola no óleo de palma, junte o frango e doure.",
+      "Adicione o quiabo, o jindungo e um pouco de água e cozinhe tampado até o frango ficar macio.",
+      "O molho deve ficar vermelho e encorpado. Sirva com funge."
+    ]
+  },
+  {
+    "slug": "tn-ovo-cozido-em-molho-de-pimenta-e-tomate",
+    "country": "TN",
+    "dish": "Ovo cozido em molho de pimenta e tomate",
+    "region": "africa-norte",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Azeite",
+        "amount": "1/4 xícara"
+      },
+      {
+        "name": "Tomate",
+        "amount": "4"
+      },
+      {
+        "name": "Pimentão",
+        "amount": "2"
+      },
+      {
+        "name": "Ovos",
+        "amount": "4"
+      },
+      {
+        "name": "Pasta de pimenta (harissa)",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Alcaravia",
+        "amount": "1 colher (chá)"
+      }
+    ],
+    "steps": [
+      "Refogue cebola e alho no azeite.",
+      "Junte tomate, pimentão, harissa e alcaravia e cozinhe até virar um molho espesso.",
+      "Faça covinhas no molho e quebre os ovos dentro.",
+      "Tampe e cozinhe até a clara firmar."
+    ]
+  },
+  {
+    "slug": "dz-cuscuz-com-legumes-e-carne",
+    "country": "DZ",
+    "dish": "Cuscuz com legumes e carne",
+    "region": "africa-norte",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Cenoura",
+        "amount": "3"
+      },
+      {
+        "name": "Abobrinha",
+        "amount": "2"
+      },
+      {
+        "name": "Grão-de-bico",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Cordeiro",
+        "amount": "600 g"
+      },
+      {
+        "name": "Sêmola de trigo",
+        "amount": "3 xícaras"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Ras el hanout (mistura de especiarias)",
+        "amount": "2 colheres (chá)"
+      }
+    ],
+    "steps": [
+      "Refogue a carne com cebola e especiarias e cubra com água.",
+      "Acrescente cenoura, tomate e grão-de-bico e depois a abobrinha.",
+      "Hidrate o cuscuz e cozinhe no vapor sobre o caldo.",
+      "Sirva o cuscuz com a carne, os legumes e o caldo."
+    ]
+  },
+  {
+    "slug": "sn-arroz-com-peixe-e-legumes",
+    "country": "SN",
+    "dish": "Arroz com peixe e legumes",
+    "region": "africa-oeste",
+    "ingredients": [
+      {
+        "name": "Arroz",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Tomate",
+        "amount": "3"
+      },
+      {
+        "name": "Cenoura",
+        "amount": "2"
+      },
+      {
+        "name": "Mandioca",
+        "amount": "1"
+      },
+      {
+        "name": "Peixe em postas",
+        "amount": "800 g"
+      },
+      {
+        "name": "Pasta de tomate",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Pimenta scotch bonnet",
+        "amount": "1"
+      }
+    ],
+    "steps": [
+      "Recheie o peixe com salsinha, alho e pimenta e doure.",
+      "Refogue cebola e pasta de tomate e junte água.",
+      "Cozinhe os legumes no molho e retire quando macios.",
+      "Cozinhe o arroz no mesmo molho e sirva com o peixe e os legumes."
+    ]
+  },
+  {
+    "slug": "gh-ensopado-de-tomate-com-arroz-de-festa",
+    "country": "GH",
+    "dish": "Ensopado de tomate com arroz de festa",
+    "region": "africa-oeste",
+    "ingredients": [
+      {
+        "name": "Arroz",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Tomate",
+        "amount": "5"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Óleo",
+        "amount": "1/3 xícara"
+      },
+      {
+        "name": "Frango",
+        "amount": "800 g"
+      },
+      {
+        "name": "Pasta de tomate",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Pimenta scotch bonnet",
+        "amount": "1"
+      }
+    ],
+    "steps": [
+      "Bata tomate, cebola, gengibre e pimenta.",
+      "Refogue a pasta de tomate no óleo e junte o creme batido.",
+      "Cozinhe até reduzir e ficar vermelho escuro.",
+      "Misture o arroz e o frango dourado e termine de cozinhar no vapor."
+    ]
+  },
+  {
+    "slug": "ci-banana-da-terra-frita-com-molho-de-cebola",
+    "country": "CI",
+    "dish": "Banana-da-terra frita com molho de cebola",
+    "region": "africa-oeste",
+    "ingredients": [
+      {
+        "name": "Banana-da-terra",
+        "amount": "4"
+      },
+      {
+        "name": "Óleo de palma",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Peixe grelhado",
+        "amount": "4"
+      },
+      {
+        "name": "Limão",
+        "amount": "1"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "1"
+      }
+    ],
+    "steps": [
+      "Corte a banana em rodelas e frite até dourar.",
+      "Refogue cebola e tomate com pimenta e limão.",
+      "Grelhe o peixe com sal.",
+      "Sirva tudo junto."
+    ]
+  },
+  {
+    "slug": "cm-ensopado-de-folhas-com-amendoim",
+    "country": "CM",
+    "dish": "Ensopado de folhas com amendoim",
+    "region": "africa-oeste",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Óleo",
+        "amount": "1/4 xícara"
+      },
+      {
+        "name": "Pasta de amendoim",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Folhas verdes de bitter leaf ou espinafre",
+        "amount": "500 g"
+      },
+      {
+        "name": "Carne bovina em cubos",
+        "amount": "500 g"
+      },
+      {
+        "name": "Camarão seco",
+        "amount": "1/2 xícara"
+      }
+    ],
+    "steps": [
+      "Cozinhe a carne com cebola e alho.",
+      "Lave e pique as folhas e refogue no óleo.",
+      "Junte o amendoim dissolvido no caldo da carne.",
+      "Acrescente o camarão seco e cozinhe 20 minutos."
+    ]
+  },
+  {
+    "slug": "tz-churrasco-de-carne-com-banana-verde",
+    "country": "TZ",
+    "dish": "Churrasco de carne com banana verde",
+    "region": "africa-leste",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Limão",
+        "amount": "1"
+      },
+      {
+        "name": "Banana verde",
+        "amount": "4"
+      },
+      {
+        "name": "Carne bovina em cubos",
+        "amount": "600 g"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Curry em pó",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Leite de coco",
+        "amount": "1/2 xícara"
+      }
+    ],
+    "steps": [
+      "Marine a carne com alho, limão e curry.",
+      "Espete e grelhe até dourar.",
+      "Cozinhe as bananas verdes com tomate e cebola no leite de coco.",
+      "Sirva os espetinhos com a banana."
+    ]
+  },
+  {
+    "slug": "mz-frango-na-brasa-com-molho-picante",
+    "country": "MZ",
+    "dish": "Frango na brasa com molho picante",
+    "region": "africa-sul",
+    "ingredients": [
+      {
+        "name": "Frango",
+        "amount": "1 inteiro"
+      },
+      {
+        "name": "Alho",
+        "amount": "6 dentes"
+      },
+      {
+        "name": "Limão",
+        "amount": "2"
+      },
+      {
+        "name": "Azeite",
+        "amount": "1/4 xícara"
+      },
+      {
+        "name": "Páprica",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Pimenta malagueta",
+        "amount": "3"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Leite de coco",
+        "amount": "1/2 xícara"
+      }
+    ],
+    "steps": [
+      "Abra o frango ao meio e tempere com alho, limão, páprica e sal.",
+      "Bata a pimenta, o azeite e o coco para o molho.",
+      "Grelhe o frango pincelando com o molho.",
+      "Sirva com o restante do molho."
+    ]
+  },
+  {
+    "slug": "zw-mingau-firme-de-milho-com-carne-ensopada",
+    "country": "ZW",
+    "dish": "Mingau firme de milho com carne ensopada",
+    "region": "africa-sul",
+    "ingredients": [
+      {
+        "name": "Fubá branco",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Óleo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Carne bovina",
+        "amount": "600 g"
+      },
+      {
+        "name": "Repolho ou folhas verdes",
+        "amount": "300 g"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Amendoim",
+        "amount": "1/4 xícara"
+      }
+    ],
+    "steps": [
+      "Cozinhe o fubá com água, mexendo, até ficar bem firme.",
+      "Refogue cebola e tomate e cozinhe a carne até macia.",
+      "Salteie as folhas verdes com amendoim.",
+      "Sirva o mingau em bolas com a carne e as folhas."
+    ]
+  },
+  {
+    "slug": "ml-ensopado-de-quiabo-e-carne",
+    "country": "ML",
+    "dish": "Ensopado de quiabo e carne",
+    "region": "africa-oeste",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Quiabo",
+        "amount": "400 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Óleo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Pasta de amendoim",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Carne de cabrito",
+        "amount": "600 g"
+      },
+      {
+        "name": "Peixe seco defumado",
+        "amount": "1"
+      },
+      {
+        "name": "Arroz",
+        "amount": "2 xícaras"
+      }
+    ],
+    "steps": [
+      "Doure a carne com cebola.",
+      "Junte o tomate e cubra com água.",
+      "Acrescente o quiabo, o peixe seco e a pasta de amendoim.",
+      "Cozinhe até espessar e sirva com arroz."
+    ]
+  },
+  {
+    "slug": "ly-macarrao-ao-molho-de-tomate-com-cordeiro",
+    "country": "LY",
+    "dish": "Macarrão ao molho de tomate com cordeiro",
+    "region": "africa-norte",
+    "ingredients": [
+      {
+        "name": "Macarrão curto",
+        "amount": "400 g"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Azeite",
+        "amount": "1/4 xícara"
+      },
+      {
+        "name": "Pasta de tomate",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Cordeiro",
+        "amount": "500 g"
+      },
+      {
+        "name": "Hortelã seca",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Pimenta em pó",
+        "amount": "1 colher (chá)"
+      }
+    ],
+    "steps": [
+      "Refogue a cebola e o alho e doure o cordeiro.",
+      "Junte a pasta de tomate e a pimenta e cubra com água.",
+      "Cozinhe até a carne soltar.",
+      "Misture o macarrão e finalize com hortelã seca."
+    ]
+  },
+  {
+    "slug": "bw-mingau-de-sorgo-com-carne",
+    "country": "BW",
+    "dish": "Mingau de sorgo com carne",
+    "region": "africa-sul",
+    "ingredients": [
+      {
+        "name": "Sorgo ou fubá",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Carne bovina",
+        "amount": "700 g"
+      },
+      {
+        "name": "Óleo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Feijão-fradinho",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Folhas de feijão ou espinafre",
+        "amount": "200 g"
+      }
+    ],
+    "steps": [
+      "Cozinhe o mingau até ficar firme.",
+      "Doure a carne com cebola e tomate e cozinhe devagar.",
+      "Cozinhe o feijão-fradinho à parte.",
+      "Sirva tudo junto."
+    ]
+  },
+  {
+    "slug": "na-linguica-grelhada-com-mingau",
+    "country": "NA",
+    "dish": "Linguiça grelhada com mingau",
+    "region": "africa-sul",
+    "ingredients": [
+      {
+        "name": "Fubá",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Linguiça de carne bovina",
+        "amount": "600 g"
+      },
+      {
+        "name": "Mostarda",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "1"
+      },
+      {
+        "name": "Repolho",
+        "amount": "200 g"
+      }
+    ],
+    "steps": [
+      "Faça um mingau grosso de fubá.",
+      "Grelhe a linguiça até dourar.",
+      "Refogue cebola, tomate e pimenta em molho simples.",
+      "Sirva com repolho e mostarda."
+    ]
+  }
+]

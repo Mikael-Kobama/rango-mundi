@@ -1,0 +1,1226 @@
+[
+  {
+    "slug": "jp-okonomiyaki",
+    "country": "JP",
+    "dish": "Okonomiyaki",
+    "region": "asia-leste",
+    "ingredients": [
+      {
+        "name": "Ovos",
+        "amount": "2"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Repolho",
+        "amount": "1/4, picado fino"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "3 talos"
+      },
+      {
+        "name": "Dashi",
+        "amount": "3/4 de xícara"
+      },
+      {
+        "name": "Molho okonomi",
+        "amount": "4 colheres (sopa)"
+      },
+      {
+        "name": "Maionese japonesa",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Katsuobushi (flocos de bonito seco)",
+        "amount": "um punhado"
+      },
+      {
+        "name": "Bacon fatiado",
+        "amount": "4 fatias"
+      }
+    ],
+    "steps": [
+      "Misture farinha, dashi e ovos, depois incorpore o repolho e a cebolinha.",
+      "Despeje numa frigideira untada, cubra com o bacon e doure dos dois lados, uns 5 minutos cada.",
+      "Pincele com o molho okonomi e faça riscos de maionese por cima.",
+      "Finalize com os flocos de bonito, que balançam com o calor."
+    ]
+  },
+  {
+    "slug": "kr-bibimbap",
+    "country": "KR",
+    "dish": "Bibimbap",
+    "region": "asia-leste",
+    "ingredients": [
+      {
+        "name": "Arroz",
+        "amount": "2 xícaras cozido"
+      },
+      {
+        "name": "Óleo de gergelim",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Cenoura",
+        "amount": "1 em tirinhas"
+      },
+      {
+        "name": "Espinafre",
+        "amount": "1 maço"
+      },
+      {
+        "name": "Brotos de feijão",
+        "amount": "200 g"
+      },
+      {
+        "name": "Ovo",
+        "amount": "2"
+      },
+      {
+        "name": "Carne bovina fatiada",
+        "amount": "200 g"
+      },
+      {
+        "name": "Gochujang",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Kimchi",
+        "amount": "a gosto"
+      }
+    ],
+    "steps": [
+      "Salteie cada legume separado com um fio de óleo de gergelim e uma pitada de sal.",
+      "Tempere a carne com shoyu e gergelim e doure numa frigideira bem quente.",
+      "Monte o arroz quente numa tigela e arrume tudo por cima, em fileiras, sem misturar.",
+      "Coloque o ovo frito, o gochujang e o kimchi e misture tudo na hora de comer."
+    ]
+  },
+  {
+    "slug": "cn-mapo-tofu",
+    "country": "CN",
+    "dish": "Mapo Tofu",
+    "region": "asia-leste",
+    "ingredients": [
+      {
+        "name": "Óleo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 pedaço pequeno"
+      },
+      {
+        "name": "Tofu macio",
+        "amount": "400 g em cubos"
+      },
+      {
+        "name": "Carne de porco moída",
+        "amount": "150 g"
+      },
+      {
+        "name": "Molho de soja",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Doubanjiang (pasta de feijão-fava apimentada)",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Pimenta de Sichuan",
+        "amount": "1 colher (chá), moída"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "2 talos"
+      }
+    ],
+    "steps": [
+      "Refogue a carne no óleo até dourar, depois junte alho, gengibre e a pasta doubanjiang.",
+      "Acrescente 1 xícara de água e o molho de soja e deixe ferver.",
+      "Coloque o tofu com cuidado e cozinhe por 5 minutos sem mexer muito.",
+      "Engrosse com maisena dissolvida e finalize com pimenta de Sichuan e cebolinha."
+    ]
+  },
+  {
+    "slug": "th-pad-thai",
+    "country": "TH",
+    "dish": "Pad Thai",
+    "region": "asia-sudeste",
+    "ingredients": [
+      {
+        "name": "Óleo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Ovos",
+        "amount": "2"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Macarrão de arroz",
+        "amount": "200 g"
+      },
+      {
+        "name": "Camarão",
+        "amount": "200 g"
+      },
+      {
+        "name": "Brotos de feijão",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Amendoim torrado",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Pasta de tamarindo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Molho de peixe",
+        "amount": "2 colheres (sopa)"
+      }
+    ],
+    "steps": [
+      "Hidrate o macarrão em água morna até ficar flexível e escorra.",
+      "Misture o tamarindo, o molho de peixe e um pouco de açúcar de palma pro molho.",
+      "Salteie alho e camarão em fogo alto, empurre pro canto e mexa os ovos.",
+      "Junte o macarrão e o molho, os brotos e finalize com amendoim e limão."
+    ]
+  },
+  {
+    "slug": "vn-pho-bo",
+    "country": "VN",
+    "dish": "Phở Bò",
+    "region": "asia-sudeste",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "2, queimadas na chama"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 pedaço grande, queimado"
+      },
+      {
+        "name": "Ossos de boi",
+        "amount": "1,5 kg"
+      },
+      {
+        "name": "Macarrão de arroz",
+        "amount": "400 g"
+      },
+      {
+        "name": "Carne bovina em fatias finas",
+        "amount": "300 g"
+      },
+      {
+        "name": "Canela em pau",
+        "amount": "1"
+      },
+      {
+        "name": "Anis-estrelado",
+        "amount": "3"
+      },
+      {
+        "name": "Molho de peixe",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Manjericão tailandês",
+        "amount": "um maço"
+      }
+    ],
+    "steps": [
+      "Escalde os ossos, troque a água e cozinhe por 3 horas com a cebola e o gengibre queimados.",
+      "Torre canela e anis numa panela seca e junte ao caldo. Tempere com molho de peixe.",
+      "Cozinhe o macarrão e coloque em tigelas com a carne crua fatiada por cima.",
+      "Despeje o caldo fervendo (ele cozinha a carne) e sirva com manjericão, limão e brotos."
+    ]
+  },
+  {
+    "slug": "in-dal-tadka",
+    "country": "IN",
+    "dish": "Dal Tadka",
+    "region": "asia-sul",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Lentilha amarela",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Cúrcuma",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Sementes de cominho",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Ghee",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Garam masala",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Pimenta seca",
+        "amount": "2"
+      }
+    ],
+    "steps": [
+      "Cozinhe a lentilha com cúrcuma e sal até desmanchar, uns 30 minutos.",
+      "Refogue a cebola e o tomate até virar uma pasta e junte à lentilha.",
+      "Faça o tadka: aqueça o ghee e frite o cominho e a pimenta seca até crepitar.",
+      "Despeje o tadka quente sobre o dal e finalize com garam masala."
+    ]
+  },
+  {
+    "slug": "tr-menemen",
+    "country": "TR",
+    "dish": "Menemen",
+    "region": "asia-medio",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Ovos",
+        "amount": "4"
+      },
+      {
+        "name": "Tomate",
+        "amount": "3 maduros"
+      },
+      {
+        "name": "Pimentão verde comprido",
+        "amount": "2"
+      },
+      {
+        "name": "Queijo branco (beyaz peynir)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Pimenta Aleppo (pul biber)",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Pão turco",
+        "amount": "pra molhar"
+      }
+    ],
+    "steps": [
+      "Salteie os pimentões na manteiga, depois junte os tomates sem pele e picados.",
+      "Cozinhe até virar um molho espesso e tempere.",
+      "Quebre os ovos por cima e mexa de leve, deixando meio mole.",
+      "Coloque o queijo, a pimenta Aleppo e sirva na própria frigideira, com pão pra molhar."
+    ]
+  },
+  {
+    "slug": "lb-tabule",
+    "country": "LB",
+    "dish": "Tabule",
+    "region": "asia-medio",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Azeite",
+        "amount": "1/4 de xícara"
+      },
+      {
+        "name": "Tomate",
+        "amount": "4 firmes"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 pequena"
+      },
+      {
+        "name": "Limão",
+        "amount": "suco de 3"
+      },
+      {
+        "name": "Hortelã",
+        "amount": "1/2 xícara picada"
+      },
+      {
+        "name": "Trigo para quibe (burgol)",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Salsinha crespa",
+        "amount": "4 maços, bem picada"
+      }
+    ],
+    "steps": [
+      "Deixe o trigo de molho no suco de limão e nos sucos do tomate por 30 minutos.",
+      "Pique a salsinha bem fininha (é ela a estrela, não o trigo).",
+      "Misture tudo com cebola, tomate em cubos e hortelã.",
+      "Tempere com azeite e sal e sirva gelado, com folhas de alface pra enrolar."
+    ]
+  },
+  {
+    "slug": "uz-plov-osh",
+    "country": "UZ",
+    "dish": "Plov (osh)",
+    "region": "asia-central",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Óleo",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Cebola",
+        "amount": "3 grandes"
+      },
+      {
+        "name": "Cenoura",
+        "amount": "4 em palitos"
+      },
+      {
+        "name": "Arroz",
+        "amount": "3 xícaras"
+      },
+      {
+        "name": "Cordeiro",
+        "amount": "600 g em cubos"
+      },
+      {
+        "name": "Sementes de cominho",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Alho",
+        "amount": "1 cabeça inteira"
+      },
+      {
+        "name": "Grão-de-bico",
+        "amount": "1/2 xícara"
+      }
+    ],
+    "steps": [
+      "Aqueça o óleo num caldeirão, doure o cordeiro e depois a cebola até ficar bem escura.",
+      "Junte as cenouras, o grão-de-bico, o cominho e o sal e refogue.",
+      "Cubra com água, cozinhe 40 minutos (o zirvak) e espalhe o arroz sem misturar.",
+      "Enterre a cabeça de alho no meio, tampe e cozinhe em fogo baixo até secar. Misture só no final."
+    ]
+  },
+  {
+    "slug": "my-arroz-cozido-no-leite-de-coco",
+    "country": "MY",
+    "dish": "Arroz cozido no leite de coco",
+    "region": "asia-sudeste",
+    "ingredients": [
+      {
+        "name": "Arroz",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Ovos cozidos",
+        "amount": "2"
+      },
+      {
+        "name": "Pepino",
+        "amount": "1"
+      },
+      {
+        "name": "Amendoim torrado",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Leite de coco",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Folha de pandan",
+        "amount": "2"
+      },
+      {
+        "name": "Molho de pimenta com anchova",
+        "amount": "3 colheres (sopa)"
+      }
+    ],
+    "steps": [
+      "Lave o arroz e cozinhe com leite de coco, sal e as folhas amarradas.",
+      "Prepare o molho refogando a pimenta com cebola e as anchovas.",
+      "Corte o pepino e os ovos em fatias.",
+      "Monte o prato com arroz, molho, amendoim, ovos e pepino."
+    ]
+  },
+  {
+    "slug": "ph-frango-cozido-no-vinagre-e-molho-de-soja",
+    "country": "PH",
+    "dish": "Frango cozido no vinagre e molho de soja",
+    "region": "asia-sudeste",
+    "ingredients": [
+      {
+        "name": "Alho",
+        "amount": "1 cabeça"
+      },
+      {
+        "name": "Pimenta-do-reino em grãos",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Folhas de louro",
+        "amount": "3"
+      },
+      {
+        "name": "Frango em pedaços",
+        "amount": "1 kg"
+      },
+      {
+        "name": "Molho de soja",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Vinagre de cana",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Arroz branco",
+        "amount": "para acompanhar"
+      }
+    ],
+    "steps": [
+      "Marine o frango por 30 minutos no molho de soja e alho.",
+      "Doure em panela e junte a marinada, o vinagre, a pimenta e o louro.",
+      "Não mexa até ferver, pra o vinagre perder a acidez forte.",
+      "Cozinhe até o molho reduzir e sirva com arroz."
+    ]
+  },
+  {
+    "slug": "kh-peixe-cozido-no-vapor-em-folha-de-bananeira",
+    "country": "KH",
+    "dish": "Peixe cozido no vapor em folha de bananeira",
+    "region": "asia-sudeste",
+    "ingredients": [
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "1"
+      },
+      {
+        "name": "Limão",
+        "amount": "1"
+      },
+      {
+        "name": "Folha de bananeira",
+        "amount": "2"
+      },
+      {
+        "name": "Peixe branco",
+        "amount": "500 g"
+      },
+      {
+        "name": "Leite de coco",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Capim-limão",
+        "amount": "2 talos"
+      },
+      {
+        "name": "Pasta de ervas e especiarias (kroeung)",
+        "amount": "3 colheres (sopa)"
+      }
+    ],
+    "steps": [
+      "Bata o capim-limão, o alho e as especiarias numa pasta.",
+      "Misture com o leite de coco e o peixe em pedaços.",
+      "Divida em folhas de bananeira e feche como trouxinhas.",
+      "Cozinhe no vapor por 25 minutos e sirva com arroz."
+    ]
+  },
+  {
+    "slug": "mm-salada-de-folhas-de-cha-fermentadas",
+    "country": "MM",
+    "dish": "Salada de folhas de chá fermentadas",
+    "region": "asia-sudeste",
+    "ingredients": [
+      {
+        "name": "Alho frito",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Repolho",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Limão",
+        "amount": "1"
+      },
+      {
+        "name": "Óleo de gergelim",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Amendoim torrado",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Sementes de gergelim",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Folhas de chá fermentadas",
+        "amount": "1/2 xícara"
+      }
+    ],
+    "steps": [
+      "Amasse as folhas de chá com o limão e o óleo.",
+      "Fatie o repolho e o tomate.",
+      "Misture com as folhas de chá temperadas.",
+      "Cubra com alho frito, gergelim e amendoim."
+    ]
+  },
+  {
+    "slug": "np-bolinhos-recheados-cozidos-no-vapor",
+    "country": "NP",
+    "dish": "Bolinhos recheados cozidos no vapor",
+    "region": "asia-sul",
+    "ingredients": [
+      {
+        "name": "Farinha de trigo",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Coentro",
+        "amount": "1 punhado"
+      },
+      {
+        "name": "Carne moída de búfalo ou porco",
+        "amount": "300 g"
+      },
+      {
+        "name": "Cominho",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Molho de tomate picante",
+        "amount": "1/2 xícara"
+      }
+    ],
+    "steps": [
+      "Faça a massa com farinha e água morna e deixe descansar.",
+      "Misture a carne com cebola, gengibre, alho, coentro e cominho.",
+      "Abra rodelas finas, recheie e feche com pregas.",
+      "Cozinhe no vapor por 12 minutos e sirva com o molho."
+    ]
+  },
+  {
+    "slug": "lk-curry-de-peixe-e-coco",
+    "country": "LK",
+    "dish": "Curry de peixe e coco",
+    "region": "asia-sul",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "2"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Leite de coco",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Cavala ou atum em postas",
+        "amount": "500 g"
+      },
+      {
+        "name": "Tamarindo",
+        "amount": "1 colher (sopa)"
+      }
+    ],
+    "steps": [
+      "Refogue cebola, alho e gengibre com as especiarias.",
+      "Junte o tomate, a pimenta e o tamarindo.",
+      "Coloque o peixe e o leite de coco e cozinhe sem tampar por uns 15 minutos.",
+      "Sirva com arroz."
+    ]
+  },
+  {
+    "slug": "bd-peixe-em-molho-de-mostarda",
+    "country": "BD",
+    "dish": "Peixe em molho de mostarda",
+    "region": "asia-sul",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Pimenta verde",
+        "amount": "3"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Óleo de mostarda",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Cúrcuma",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Sementes de mostarda moídas",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Peixe de rio em postas",
+        "amount": "600 g"
+      },
+      {
+        "name": "Arroz",
+        "amount": "para acompanhar"
+      }
+    ],
+    "steps": [
+      "Tempere o peixe com sal e cúrcuma e frite rapidamente.",
+      "Bata a mostarda com água e pimentas verdes.",
+      "Aqueça o óleo de mostarda, junte o molho e o peixe.",
+      "Cozinhe por 8 minutos e sirva com arroz."
+    ]
+  },
+  {
+    "slug": "pk-cozido-de-carne-e-arroz-com-especiarias",
+    "country": "PK",
+    "dish": "Cozido de carne e arroz com especiarias",
+    "region": "asia-sul",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Alho",
+        "amount": "4 dentes"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Iogurte natural",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Arroz basmati",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Cordeiro ou frango",
+        "amount": "700 g"
+      },
+      {
+        "name": "Garam masala",
+        "amount": "2 colheres (chá)"
+      },
+      {
+        "name": "Cardamomo e canela",
+        "amount": "a gosto"
+      }
+    ],
+    "steps": [
+      "Doure a cebola até caramelizar.",
+      "Junte a carne, alho, gengibre, iogurte e as especiarias e cozinhe até macia.",
+      "Cozinhe o arroz em água temperada até quase pronto.",
+      "Monte em camadas na panela, tampe e deixe no vapor por 20 minutos."
+    ]
+  },
+  {
+    "slug": "ir-arroz-com-frango-e-acafrao",
+    "country": "IR",
+    "dish": "Arroz com frango e açafrão",
+    "region": "asia-medio",
+    "ingredients": [
+      {
+        "name": "Arroz basmati",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Frango em pedaços",
+        "amount": "800 g"
+      },
+      {
+        "name": "Iogurte natural",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Açafrão",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Berberis (frutinha seca azeda)",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Pistache",
+        "amount": "1/4 xícara"
+      }
+    ],
+    "steps": [
+      "Marine o frango com iogurte, cebola e açafrão e cozinhe até macio.",
+      "Ferva o arroz rapidamente e escorra.",
+      "Faça uma crosta com iogurte e arroz no fundo da panela e monte o resto por cima.",
+      "Tampe com um pano, cozinhe em fogo baixo e finalize com berberis e pistache."
+    ]
+  },
+  {
+    "slug": "sa-arroz-com-carne-e-especiarias-suaves",
+    "country": "SA",
+    "dish": "Arroz com carne e especiarias suaves",
+    "region": "asia-medio",
+    "ingredients": [
+      {
+        "name": "Arroz basmati",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Cordeiro ou frango",
+        "amount": "800 g"
+      },
+      {
+        "name": "Cardamomo",
+        "amount": "4 vagens"
+      },
+      {
+        "name": "Limão seco",
+        "amount": "2"
+      },
+      {
+        "name": "Uvas-passas e amêndoas",
+        "amount": "1/4 xícara"
+      }
+    ],
+    "steps": [
+      "Refogue a cebola e o alho, junte a carne e doure.",
+      "Acrescente tomate, limão seco e especiarias e cubra com água.",
+      "Cozinhe até a carne soltar e use o caldo pra cozinhar o arroz.",
+      "Sirva com passas e amêndoas por cima."
+    ]
+  },
+  {
+    "slug": "jo-cordeiro-cozido-em-iogurte-fermentado",
+    "country": "JO",
+    "dish": "Cordeiro cozido em iogurte fermentado",
+    "region": "asia-medio",
+    "ingredients": [
+      {
+        "name": "Arroz",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Pinoli ou amêndoas",
+        "amount": "1/4 xícara"
+      },
+      {
+        "name": "Cordeiro",
+        "amount": "800 g"
+      },
+      {
+        "name": "Manteiga clarificada",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Cúrcuma",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Iogurte de cabra seco",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Pão fino",
+        "amount": "4"
+      }
+    ],
+    "steps": [
+      "Cozinhe o cordeiro com cebola e especiarias até macio.",
+      "Dilua o iogurte seco em água e aqueça sem parar de mexer pra não talhar.",
+      "Junte a carne ao molho e cozinhe por 20 minutos.",
+      "Sirva sobre pão com arroz e finalize com as castanhas douradas."
+    ]
+  },
+  {
+    "slug": "ge-pao-recheado-de-queijo",
+    "country": "GE",
+    "dish": "Pão recheado de queijo",
+    "region": "asia-medio",
+    "ingredients": [
+      {
+        "name": "Farinha de trigo",
+        "amount": "3 xícaras"
+      },
+      {
+        "name": "Fermento biológico",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Leite morno",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Ovo",
+        "amount": "3"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Queijo de massa fresca",
+        "amount": "300 g"
+      },
+      {
+        "name": "Queijo muçarela",
+        "amount": "200 g"
+      }
+    ],
+    "steps": [
+      "Faça a massa e deixe crescer por 1 hora.",
+      "Modele em barquinhos.",
+      "Recheie com a mistura de queijos e asse até dourar.",
+      "Coloque um ovo e manteiga no centro e sirva na hora."
+    ]
+  },
+  {
+    "slug": "kz-macarrao-caseiro-com-carne-de-cavalo-ou-boi",
+    "country": "KZ",
+    "dish": "Macarrão caseiro com carne de cavalo ou boi",
+    "region": "asia-central",
+    "ingredients": [
+      {
+        "name": "Farinha de trigo",
+        "amount": "3 xícaras"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Batata",
+        "amount": "3"
+      },
+      {
+        "name": "Cenoura",
+        "amount": "1"
+      },
+      {
+        "name": "Sal",
+        "amount": "2 colheres (chá)"
+      },
+      {
+        "name": "Carne bovina ou de cavalo",
+        "amount": "700 g"
+      },
+      {
+        "name": "Pimentão",
+        "amount": "1"
+      },
+      {
+        "name": "Endro",
+        "amount": "a gosto"
+      }
+    ],
+    "steps": [
+      "Cozinhe a carne por 1h30 em água com sal.",
+      "Faça a massa e abra em losangos finos.",
+      "Cozinhe a massa no próprio caldo da carne.",
+      "Monte com a carne desfiada, cebola cozida e caldo por cima."
+    ]
+  },
+  {
+    "slug": "mn-pasteis-de-carne-fritos",
+    "country": "MN",
+    "dish": "Pastéis de carne fritos",
+    "region": "asia-leste",
+    "ingredients": [
+      {
+        "name": "Farinha de trigo",
+        "amount": "3 xícaras"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Óleo",
+        "amount": "o suficiente"
+      },
+      {
+        "name": "Carne de carneiro moída",
+        "amount": "400 g"
+      },
+      {
+        "name": "Água ou caldo",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Cominho",
+        "amount": "1 colher (chá)"
+      }
+    ],
+    "steps": [
+      "Faça uma massa firme de farinha, água e sal.",
+      "Misture a carne com cebola, alho, caldo e cominho.",
+      "Abra rodelas, recheie e feche em meia-lua.",
+      "Frite em óleo quente até dourar."
+    ]
+  },
+  {
+    "slug": "tw-macarrao-com-carne-em-sopa-de-tomate",
+    "country": "TW",
+    "dish": "Macarrão com carne em sopa de tomate",
+    "region": "asia-leste",
+    "ingredients": [
+      {
+        "name": "Macarrão",
+        "amount": "400 g"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "2"
+      },
+      {
+        "name": "Molho de soja",
+        "amount": "1/4 xícara"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Anis-estrelado",
+        "amount": "2"
+      },
+      {
+        "name": "Carne bovina em cubos",
+        "amount": "600 g"
+      },
+      {
+        "name": "Pasta de pimenta fermentada",
+        "amount": "2 colheres (sopa)"
+      }
+    ],
+    "steps": [
+      "Doure a carne com cebola, gengibre e a pasta de pimenta.",
+      "Junte molho de soja, anis-estrelado e água e cozinhe por 2 horas.",
+      "Cozinhe o macarrão separadamente.",
+      "Sirva o macarrão com a carne, o caldo e cebolinha."
+    ]
+  },
+  {
+    "slug": "af-arroz-com-cenoura-e-passas",
+    "country": "AF",
+    "dish": "Arroz com cenoura e passas",
+    "region": "asia-sul",
+    "ingredients": [
+      {
+        "name": "Arroz",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Óleo",
+        "amount": "1/4 xícara"
+      },
+      {
+        "name": "Cenoura",
+        "amount": "3"
+      },
+      {
+        "name": "Cordeiro",
+        "amount": "600 g"
+      },
+      {
+        "name": "Passas",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Cardamomo",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Pistache",
+        "amount": "1/4 xícara"
+      }
+    ],
+    "steps": [
+      "Doure a cebola, junte o cordeiro e cozinhe até macio.",
+      "Cozinhe o arroz no caldo da carne.",
+      "Corte a cenoura em palitos e salteie com açúcar e passas.",
+      "Monte o arroz com a carne e a cenoura por cima."
+    ]
+  },
+  {
+    "slug": "iq-peixe-de-rio-assado-na-fogueira",
+    "country": "IQ",
+    "dish": "Peixe de rio assado na fogueira",
+    "region": "asia-medio",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Limão",
+        "amount": "1"
+      },
+      {
+        "name": "Peixe de água doce (carpa)",
+        "amount": "1 grande"
+      },
+      {
+        "name": "Tamarindo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Açafrão",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Pão sírio",
+        "amount": "4"
+      }
+    ],
+    "steps": [
+      "Abra o peixe pelo lombo e tempere com sal e tamarindo.",
+      "Espete e asse em fogo de brasa até a pele dourar.",
+      "Sirva sobre pão com tomate e cebola em rodelas.",
+      "Finalize com limão."
+    ]
+  }
+]

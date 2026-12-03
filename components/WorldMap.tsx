@@ -1,11 +1,9 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import type { MultiPoint } from "geojson";
 import { feature } from "topojson-client";
 import type { GeometryCollection, Topology } from "topojson-specification";
-import { geoMercator, geoPath, type GeoPermissibleObjects } from "d3-geo";
-import world from "world-atlas/countries-110m.json";
+import { geoGraticule, geoMercator, geoPath, type GeoPermissibleObjects } from "d3-geo";
 import { COUNTRIES, type Continent, type Country } from "../lib/countries.generated";
 import {
   CONTINENTS,
@@ -17,136 +15,157 @@ import {
   type Hemisphere,
 } from "../lib/geo-views";
 
-// Tamanho do canvas em pixels "de verdade". O CSS estica ele com image-rendering: pixelated.
-const W = 176;
-const H = 132;
-const PAD = 6;
-
-const FRAMES = 8; // quadros do zoom
-const FRAME_MS = 90; // ~11 quadros por segundo
-const INTRO_MS = 500; // pausa no mapa-múndi antes do primeiro zoom
-
-// Paleta fechada: depois de desenhar, cada pixel é puxado pra cor mais próxima daqui.
-// É isso que tira o "borrado" do vetor e deixa com cara de 8-bit.
-const PALETTE = {
-  sea: "#1d3b57",
-  seaDark: "#132a3f",
-  dim: "#34443a",
-  mid: "#7a6330",
-  hi: "#f2c04a",
-  border: "#12100e",
-  equator: "#e0482f",
+// Paleta de atlas impresso: mar suave, terra cor de papel, destaque em ocre, resposta em vermelho-tomate.
+const COLOR = {
+  sea: "#c9ddd8",
+  seaFar: "#b4cdc8", // mar do hemisfério que não é o da resposta
+  grid: "rgba(43,33,26,0.10)",
+  equator: "#a8432a",
+  far: "#e6dcc3", // outros continentes
+  near: "#ecd9a6", // mesmo continente, fora do recorte
+  hi: "#e3a93b", // dentro do recorte
+  answer: "#c8432b",
+  border: "rgba(43,33,26,0.55)",
+  label: "#2b211a",
+  halo: "rgba(255,250,240,0.9)",
 } as const;
-type Tone = "dim" | "mid" | "hi";
 
-const RGB = Object.values(PALETTE).map((hex) => [
-  parseInt(hex.slice(1, 3), 16),
-  parseInt(hex.slice(3, 5), 16),
-  parseInt(hex.slice(5, 7), 16),
-]);
+const BASE = geoMercator().scale(1000).translate([0, 0]); // 1 rad = 1000 unidades; o zoom é só ctx.scale
+// Path2D só existe no navegador: o "componente de cliente" também roda no servidor na hora de montar a página.
+let graticule: Path2D | undefined;
+function getGraticule() {
+  graticule ??= new Path2D(geoPath(BASE)(geoGraticule().step([30, 30]).extent([[-180, -80], [180, 80]])()) ?? "");
+  return graticule;
+}
+const MAX_K = 20;
 
 const BY_ID = new Map<string, Country>(COUNTRIES.map((c) => [c.id, c]));
-const topology = world as unknown as Topology;
-const SHAPES = feature(topology, topology.objects.countries as GeometryCollection).features.flatMap((f) => {
-  const country = BY_ID.get(String(f.id).padStart(3, "0"));
-  return country ? [{ shape: f as GeoPermissibleObjects, country }] : []; // sem país no jogo (Antártida...): nem desenha
-});
+type Shape = { country: Country; path: Path2D };
+let shapesPromise: Promise<Shape[]> | undefined;
+
+// O arquivo de 50m (bem mais detalhado que o de 110m) só é baixado quando o mapa aparece.
+function loadShapes(): Promise<Shape[]> {
+  shapesPromise ??= import("world-atlas/countries-50m.json").then((mod) => {
+    const topo = (mod.default ?? mod) as unknown as Topology;
+    const make = geoPath(BASE);
+    return feature(topo, topo.objects.countries as GeometryCollection).features.flatMap((f) => {
+      const country = BY_ID.get(String(f.id).padStart(3, "0"));
+      const d = country && make(f as GeoPermissibleObjects);
+      return country && d ? [{ country, path: new Path2D(d) }] : [];
+    });
+  });
+  return shapesPromise;
+}
 
 // `answer` só vem preenchido quando o jogo acaba: aí o país da resposta acende em vermelho.
 type View = { continent: Continent; hemisphere?: Hemisphere; region?: string; answer?: string };
+type Cam = { x: number; y: number; k: number }; // centro (em unidades do BASE) e zoom
 
-function targetOf({ continent, hemisphere, region }: View): BBox {
+function targetBox({ continent, hemisphere, region }: View): BBox {
   const r = region ? regionByKey(region) : undefined;
   if (r) return r.bbox;
   if (hemisphere) return hemisphereView(continent, hemisphere);
-  return CONTINENTS[continent].bbox;
+  return continent ? CONTINENTS[continent].bbox : WORLD;
 }
 
-function toneOf(c: Country, v: View): Tone {
-  if (c.continent !== v.continent) return "dim";
+function camFor(box: BBox, w: number, h: number): Cam {
+  const [west, south, east, north] = box;
+  const [x1, y1] = BASE([west, Math.min(north, 80)])!;
+  const [x2, y2] = BASE([east, Math.max(south, -80)])!;
+  const k = Math.min(w / (x2 - x1), h / (y2 - y1)) * 0.88; // sobra uma margem em volta
+  return { x: (x1 + x2) / 2, y: (y1 + y2) / 2, k: Math.min(k, MAX_K) };
+}
+
+function isHi(c: Country, v: View): boolean {
+  if (c.continent !== v.continent) return false;
   const r = v.region ? regionByKey(v.region) : undefined;
-  if (r) return inBBox(c.lon, c.lat, r.bbox) ? "hi" : "mid";
-  if (v.hemisphere) return c.lat >= 0 === (v.hemisphere === "N") ? "hi" : "mid";
-  return "hi";
+  if (r) return inBBox(c.lon, c.lat, r.bbox);
+  if (v.hemisphere) return c.lat >= 0 === (v.hemisphere === "N");
+  return true;
 }
 
-function snapToPalette(ctx: CanvasRenderingContext2D) {
-  const img = ctx.getImageData(0, 0, W, H);
-  const d = img.data;
-  for (let i = 0; i < d.length; i += 4) {
-    let best = 0;
-    let bestDist = Infinity;
-    for (let p = 0; p < RGB.length; p++) {
-      const dr = d[i] - RGB[p][0];
-      const dg = d[i + 1] - RGB[p][1];
-      const db = d[i + 2] - RGB[p][2];
-      const dist = dr * dr + dg * dg + db * db;
-      if (dist < bestDist) {
-        bestDist = dist;
-        best = p;
-      }
-    }
-    d[i] = RGB[best][0];
-    d[i + 1] = RGB[best][1];
-    d[i + 2] = RGB[best][2];
-    d[i + 3] = 255;
-  }
-  ctx.putImageData(img, 0, 0);
-}
+function draw(ctx: CanvasRenderingContext2D, shapes: Shape[], cam: Cam, view: View, w: number, h: number, font: string) {
+  const dpr = window.devicePixelRatio || 1;
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.fillStyle = COLOR.sea;
+  ctx.fillRect(0, 0, w, h);
 
-function drawFrame(ctx: CanvasRenderingContext2D, bbox: BBox, view: View) {
-  const [w, s, e, n] = bbox;
-  const corners: MultiPoint = {
-    type: "MultiPoint",
-    coordinates: [
-      [w, Math.max(s, -80)],
-      [e, Math.min(n, 80)],
-    ],
-  };
-  const projection = geoMercator().fitExtent(
-    [
-      [PAD, PAD],
-      [W - PAD, H - PAD],
-    ],
-    corners,
-  );
-  const path = geoPath(projection, ctx);
-  const equatorY = Math.round(projection([0, 0])![1]);
+  ctx.save();
+  ctx.translate(w / 2, h / 2);
+  ctx.scale(cam.k, cam.k);
+  ctx.translate(-cam.x, -cam.y);
+  const px = 1 / cam.k; // 1 pixel de tela, em unidades do mapa
 
-  ctx.fillStyle = PALETTE.sea;
-  ctx.fillRect(0, 0, W, H);
-
-  // hemisfério revelado: o lado errado do mar escurece
+  // hemisfério revelado: o mar do lado errado fica mais fechado
   if (view.hemisphere) {
-    ctx.fillStyle = PALETTE.seaDark;
-    if (view.hemisphere === "N") ctx.fillRect(0, equatorY, W, H - equatorY);
-    else ctx.fillRect(0, 0, W, equatorY);
+    ctx.fillStyle = COLOR.seaFar;
+    if (view.hemisphere === "N") ctx.fillRect(-1e5, 0, 2e5, 1e5);
+    else ctx.fillRect(-1e5, -1e5, 2e5, 1e5);
   }
 
-  ctx.lineWidth = 1;
-  ctx.strokeStyle = PALETTE.border;
-  for (const { shape, country } of SHAPES) {
-    ctx.beginPath();
-    path(shape);
-    ctx.fillStyle = country.a2 === view.answer ? PALETTE.equator : PALETTE[toneOf(country, view)];
-    ctx.fill();
-    ctx.stroke();
+  ctx.lineWidth = px;
+  ctx.strokeStyle = COLOR.grid;
+  ctx.stroke(getGraticule());
+
+  ctx.lineJoin = "round";
+  ctx.lineWidth = Math.max(px * 0.8, 0.0004);
+  ctx.strokeStyle = COLOR.border;
+  for (const { country, path } of shapes) {
+    ctx.fillStyle =
+      country.a2 === view.answer
+        ? COLOR.answer
+        : isHi(country, view)
+          ? COLOR.hi
+          : country.continent === view.continent
+            ? COLOR.near
+            : COLOR.far;
+    ctx.fill(path);
+    ctx.stroke(path);
   }
 
   if (view.hemisphere) {
-    ctx.strokeStyle = PALETTE.equator;
-    ctx.setLineDash([3, 3]);
+    ctx.strokeStyle = COLOR.equator;
+    ctx.lineWidth = px * 1.6;
+    ctx.setLineDash([px * 7, px * 5]);
     ctx.beginPath();
-    ctx.moveTo(0, equatorY + 0.5);
-    ctx.lineTo(W, equatorY + 0.5);
+    ctx.moveTo(-1e5, 0);
+    ctx.lineTo(1e5, 0);
     ctx.stroke();
     ctx.setLineDash([]);
   }
+  ctx.restore();
 
-  snapToPalette(ctx);
+  // Nomes dos países do recorte, desenhados na tela (texto não pode esticar junto com o mapa).
+  if (view.region) {
+    ctx.font = `600 12px ${font}`;
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.lineJoin = "round";
+    ctx.lineWidth = 3.5;
+    for (const { country } of shapes) {
+      if (!isHi(country, view)) continue;
+      const widthPx = Math.sqrt(country.area / 1e4) * 1000 * cam.k * 0.9;
+      const [bx, by] = BASE([country.lon, country.lat])!;
+      const sx = (bx - cam.x) * cam.k + w / 2;
+      const sy = (by - cam.y) * cam.k + h / 2;
+      if (widthPx < Math.max(16, country.name.length * 3) || sx < 0 || sx > w || sy < 0 || sy > h) continue;
+      ctx.strokeStyle = COLOR.halo;
+      ctx.strokeText(country.name, sx, sy);
+      ctx.fillStyle = COLOR.label;
+      ctx.fillText(country.name, sx, sy);
+    }
+  }
 }
 
-const lerp = (a: BBox, b: BBox, t: number): BBox => a.map((v, i) => v + (b[i] - v) * t) as BBox;
+const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+const mix = (a: Cam, b: Cam, t: number): Cam => ({
+  x: a.x + (b.x - a.x) * t,
+  y: a.y + (b.y - a.y) * t,
+  k: Math.exp(Math.log(a.k) + (Math.log(b.k) - Math.log(a.k)) * t), // zoom proporcional, não linear
+});
+
+const ZOOM_MS = 1200;
+const INTRO_MS = 500; // pausa no mapa-múndi antes do primeiro zoom
 
 type Props = View & {
   /** true = pula a animação (jogo restaurado ou já terminado) */
@@ -157,49 +176,96 @@ type Props = View & {
 
 export function WorldMap({ continent, hemisphere, region, answer, instant, label, className }: Props) {
   const canvas = useRef<HTMLCanvasElement>(null);
-  const current = useRef<BBox>(instant ? targetOf({ continent, hemisphere, region }) : WORLD);
+  const cam = useRef<Cam | null>(null);
   const first = useRef(true);
+  const size = useRef({ w: 0, h: 0 });
+  const redraw = useRef<(() => void) | null>(null);
 
   useEffect(() => {
-    const ctx = canvas.current?.getContext("2d", { willReadFrequently: true });
-    if (!ctx) return;
+    const el = canvas.current;
+    const ctx = el?.getContext("2d");
+    if (!el || !ctx) return;
 
+    let cancelled = false;
+    let raf = 0;
+    let timer: ReturnType<typeof setTimeout> | undefined;
     const view: View = { continent, hemisphere, region, answer };
-    const to = targetOf(view);
-    const from = current.current;
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const skip = reduce || (first.current && instant) || from.every((v, i) => v === to[i]);
     const wasFirst = first.current;
     first.current = false;
 
-    if (skip) {
-      current.current = to;
-      drawFrame(ctx, to, view);
-      return;
-    }
-
-    drawFrame(ctx, from, view); // mostra o ponto de partida enquanto espera
-    let frame = 0;
-    let timer: ReturnType<typeof setTimeout>;
-    const step = () => {
-      frame += 1;
-      const box = lerp(from, to, frame / FRAMES);
-      current.current = box;
-      drawFrame(ctx, box, view);
-      if (frame < FRAMES) timer = setTimeout(step, FRAME_MS);
+    const fit = () => {
+      const dpr = window.devicePixelRatio || 1;
+      const { width, height } = el.getBoundingClientRect();
+      size.current = { w: width, h: height };
+      el.width = Math.round(width * dpr);
+      el.height = Math.round(height * dpr);
     };
-    timer = setTimeout(step, wasFirst ? INTRO_MS : 0);
-    return () => clearTimeout(timer);
+
+    loadShapes().then((shapes) => {
+      if (cancelled) return;
+      fit();
+      const { w, h } = size.current;
+      const font = getComputedStyle(el).fontFamily || "sans-serif";
+      const paint = () => cam.current && draw(ctx, shapes, cam.current, view, size.current.w, size.current.h, font);
+      redraw.current = paint;
+
+      const to = camFor(targetBox(view), w, h);
+      const instantStart = wasFirst && instant;
+      const from = cam.current ?? (instantStart ? to : camFor(WORLD, w, h));
+      cam.current = from;
+      paint();
+
+      if (reduce || instantStart || (from.x === to.x && from.y === to.y && from.k === to.k)) {
+        cam.current = to;
+        paint();
+        return;
+      }
+
+      const run = () => {
+        const t0 = performance.now();
+        const tick = (now: number) => {
+          const t = Math.min(1, (now - t0) / ZOOM_MS);
+          cam.current = mix(from, to, ease(t));
+          paint();
+          if (t < 1) raf = requestAnimationFrame(tick);
+        };
+        raf = requestAnimationFrame(tick);
+      };
+      if (wasFirst) timer = setTimeout(run, INTRO_MS);
+      else run();
+    });
+
+    return () => {
+      cancelled = true;
+      cancelAnimationFrame(raf);
+      clearTimeout(timer);
+    };
   }, [continent, hemisphere, region, answer, instant]);
+
+  // Se a janela mudar de tamanho, redesenha na hora (sem animar).
+  useEffect(() => {
+    const el = canvas.current;
+    if (!el) return;
+    const ro = new ResizeObserver(() => {
+      const { width, height } = el.getBoundingClientRect();
+      if (!cam.current || (width === size.current.w && height === size.current.h)) return;
+      const dpr = window.devicePixelRatio || 1;
+      size.current = { w: width, h: height };
+      el.width = Math.round(width * dpr);
+      el.height = Math.round(height * dpr);
+      redraw.current?.();
+    });
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
 
   return (
     <canvas
       ref={canvas}
-      width={W}
-      height={H}
       role="img"
       aria-label={label}
-      className={`aspect-[4/3] w-full [image-rendering:pixelated] ${className ?? ""}`}
+      className={`block aspect-[4/3] w-full ${className ?? ""}`}
     />
   );
 }

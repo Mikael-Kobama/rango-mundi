@@ -1,0 +1,140 @@
+[
+  {
+    "slug": "au-lamingtons",
+    "country": "AU",
+    "dish": "Lamingtons",
+    "region": "oc-australia",
+    "ingredients": [
+      {
+        "name": "Ovos",
+        "amount": "4"
+      },
+      {
+        "name": "Açúcar",
+        "amount": "3/4 de xícara"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "100 g"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Leite",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Cacau em pó",
+        "amount": "1/3 de xícara"
+      },
+      {
+        "name": "Coco ralado",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Geleia de framboesa",
+        "amount": "opcional, no recheio"
+      }
+    ],
+    "steps": [
+      "Faça um bolo simples (pão de ló amanteigado), asse e deixe esfriar. É melhor se for do dia anterior.",
+      "Corte em cubos de uns 5 cm.",
+      "Misture cacau, açúcar de confeiteiro, leite e manteiga derretida pra fazer a calda de chocolate.",
+      "Mergulhe cada cubo na calda, passe no coco ralado e deixe secar. Se quiser, recheie com geleia."
+    ]
+  },
+  {
+    "slug": "nz-torta-de-carne-individual",
+    "country": "NZ",
+    "dish": "Torta de carne individual",
+    "region": "oc-pacifico",
+    "ingredients": [
+      {
+        "name": "Massa folhada",
+        "amount": "2 folhas"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Caldo de carne",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Carne bovina moída",
+        "amount": "500 g"
+      },
+      {
+        "name": "Molho inglês",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Ovo para pincelar",
+        "amount": "1"
+      },
+      {
+        "name": "Ervilha amassada",
+        "amount": "1/2 xícara"
+      }
+    ],
+    "steps": [
+      "Refogue a cebola e doure a carne.",
+      "Junte farinha, caldo e molho inglês e cozinhe até engrossar.",
+      "Forre forminhas com massa, recheie e cubra.",
+      "Pincele com ovo e asse até dourar."
+    ]
+  },
+  {
+    "slug": "fj-peixe-cru-marinado-em-leite-de-coco",
+    "country": "FJ",
+    "dish": "Peixe cru marinado em leite de coco",
+    "region": "oc-pacifico",
+    "ingredients": [
+      {
+        "name": "Peixe branco fresco",
+        "amount": "500 g"
+      },
+      {
+        "name": "Limão",
+        "amount": "4"
+      },
+      {
+        "name": "Cebola roxa",
+        "amount": "1"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Pepino",
+        "amount": "1"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "1"
+      },
+      {
+        "name": "Leite de coco",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      }
+    ],
+    "steps": [
+      "Corte o peixe em cubos e cubra com suco de limão por 20 minutos.",
+      "Escorra parte do suco.",
+      "Misture com cebola, tomate, pepino e pimenta.",
+      "Adicione o leite de coco e sirva gelado."
+    ]
+  }
+]

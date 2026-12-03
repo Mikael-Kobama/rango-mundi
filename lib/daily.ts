@@ -1,5 +1,6 @@
 import { createHash } from "node:crypto";
-import { RECIPES, type Recipe } from "./recipes";
+import { getRepository, type RecipeRepository } from "./recipes/repository";
+import type { Recipe } from "./recipes/types";
 
 const TZ = "America/Sao_Paulo";
 
@@ -32,28 +33,38 @@ function spClock(now: Date) {
 
 const gcd = (a: number, b: number): number => (b === 0 ? a : gcd(b, a % b));
 
-export type Today = { number: number; recipe: Recipe; resetsAt: number };
-
 /**
- * Receita do dia: igual pra todo mundo (é um jogo diário, tipo Termo; não depende de IP).
- * Anda pela lista de "passo em passo" com um passo coprimo com o tamanho dela,
- * então nenhuma receita repete antes de todas terem saído, e a ordem não é a do arquivo.
+ * Posição da receita do dia numa lista de `n`. Pura, pra poder testar sem banco.
+ * Anda de "passo em passo" com um passo coprimo com `n`: nenhuma repete antes de todas saírem.
  */
-export function today(now = new Date()): Today {
-  const { y, m, d, secsSinceMidnight } = spClock(now);
-  const dayNumber = Math.floor(Date.UTC(y, m - 1, d) / 86_400_000);
-
-  const seed = createHash("sha256").update(SALT).digest();
-  const n = RECIPES.length;
+export function pickIndex(n: number, daysSinceLaunch: number, salt = SALT): number {
+  const seed = createHash("sha256").update(salt).digest();
   const coprimes = Array.from({ length: n }, (_, i) => i + 1).filter((s) => gcd(s, n) === 1);
   const step = coprimes[seed.readUInt32BE(4) % coprimes.length];
   const start = seed.readUInt32BE(0) % n;
-  const index = (((start + step * (dayNumber - LAUNCH_DAY)) % n) + n) % n;
+  return (((start + step * daysSinceLaunch) % n) + n) % n;
+}
 
+export type Today = { number: number; recipe: Recipe; resetsAt: number };
+
+// A receita do dia não muda até a virada: guarda em memória pra não bater no banco a cada chute.
+const memo = new Map<string, Recipe>();
+
+/** Receita do dia: igual pra todo mundo (é um jogo diário, tipo Termo; não depende de IP). */
+export async function today(now = new Date(), repo?: RecipeRepository): Promise<Today> {
+  const { y, m, d, secsSinceMidnight } = spClock(now);
+  const dayNumber = Math.floor(Date.UTC(y, m - 1, d) / 86_400_000);
   const msLeft = (86_400 - secsSinceMidnight) * 1000 - now.getMilliseconds();
-  return {
-    number: dayNumber - LAUNCH_DAY + 1,
-    recipe: RECIPES[index],
-    resetsAt: now.getTime() + msLeft,
-  };
+
+  const key = `${dayNumber}`;
+  let recipe = repo ? undefined : memo.get(key);
+  if (!recipe) {
+    const r = repo ?? (await getRepository());
+    recipe = await r.at(pickIndex(await r.count(), dayNumber - LAUNCH_DAY));
+    if (!repo) {
+      if (memo.size > 3) memo.clear();
+      memo.set(key, recipe);
+    }
+  }
+  return { number: dayNumber - LAUNCH_DAY + 1, recipe, resetsAt: now.getTime() + msLeft };
 }

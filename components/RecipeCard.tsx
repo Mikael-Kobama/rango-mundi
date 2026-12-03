@@ -8,65 +8,63 @@ type Props = {
   onShare: () => void;
 };
 
-// Tela final: ganhando ou perdendo, a receita inteira aparece aqui.
+// Tela final: ganhando ou perdendo, a receita inteira aparece aqui, num cartão de caderno de receitas.
 export function RecipeCard({ state, countryName, countdown, copied, onShare }: Props) {
   const result = state.result!;
   const won = state.status === "won";
 
   return (
-    <section className="drop-shadow-[4px_4px_0_rgb(0_0_0/0.45)]">
-      <div className="pixel-corners bg-cream-shade p-1">
-        <div className="pixel-corners bg-cream px-5 py-6 text-ink">
-          <p className={`text-center text-[13px] leading-relaxed ${won ? "text-herb" : "text-tomato"}`}>
-            {won ? `ACERTOU EM ${state.wrong + 1}/${state.maxLives}!` : "AS VIDAS ACABARAM!"}
-          </p>
-          <p className="mt-3 text-center text-[10px] leading-relaxed">
-            O PAÍS ERA <span className="text-tomato">{countryName.toUpperCase()}</span>
-          </p>
-
-          <h2 className="mt-6 text-center text-[14px] leading-relaxed">{result.dish.toUpperCase()}</h2>
-
-          <h3 className="mt-6 mb-3 flex items-center gap-2 text-[9px] text-tomato">
-            <span className="h-1 flex-1 bg-cream-shade" />
-            INGREDIENTES
-            <span className="h-1 flex-1 bg-cream-shade" />
-          </h3>
-          <ul className="space-y-2.5 text-[9px] leading-relaxed">
-            {result.ingredients.map((ing) => (
-              <li key={ing.name}>
-                <span className="text-tomato">{ing.amount || "—"}</span> {ing.name}
-              </li>
-            ))}
-          </ul>
-
-          <h3 className="mt-6 mb-3 flex items-center gap-2 text-[9px] text-tomato">
-            <span className="h-1 flex-1 bg-cream-shade" />
-            MODO DE FAZER
-            <span className="h-1 flex-1 bg-cream-shade" />
-          </h3>
-          <ol className="space-y-3 text-[9px] leading-[1.9]">
-            {result.steps.map((step, i) => (
-              <li key={i} className="flex gap-3">
-                <span className="text-tomato">{i + 1}.</span>
-                <span>{step}</span>
-              </li>
-            ))}
-          </ol>
+    <section className="motion-safe:animate-fade">
+      <article className="relative rounded-md bg-card px-6 pt-7 pb-8 shadow-[0_2px_0_rgb(0_0_0/0.05),0_14px_30px_-12px_rgb(60_40_20/0.35)] [background-image:repeating-linear-gradient(transparent_0_27px,rgb(95_122_58/0.13)_27px_28px)]">
+        <span className="absolute inset-y-0 left-8 w-px bg-tomato/25" aria-hidden="true" />
+        <div
+          className={`absolute top-4 right-3 rounded-md border-[3px] px-2.5 py-1 font-display text-sm font-bold tracking-wide uppercase motion-safe:animate-stamp ${
+            won ? "border-olive text-olive" : "border-tomato text-tomato"
+          }`}
+          style={{ transform: "rotate(-9deg)", opacity: 0.92 }}
+        >
+          {won ? `Acertou em ${state.wrong + 1}` : "Não foi dessa vez"}
         </div>
-      </div>
 
-      <div className="mt-5 flex flex-col items-center gap-4">
+        <p className="font-hand text-xl text-ink-soft">{won ? "Boa! Esse prato é de..." : "Era de..."}</p>
+        <p className="font-display text-3xl font-semibold text-tomato [font-variation-settings:'SOFT'_100,'WONK'_1]">
+          {countryName}
+        </p>
+        <h2 className="mt-4 font-display text-2xl leading-tight font-semibold [font-variation-settings:'SOFT'_100]">
+          {result.dish}
+        </h2>
+
+        <h3 className="mt-6 font-hand text-2xl text-olive">Ingredientes</h3>
+        <ul className="mt-1 pl-4 leading-7">
+          {result.ingredients.map((ing) => (
+            <li key={ing.name} className="flex gap-2">
+              <span className="w-24 shrink-0 text-right text-sm font-medium text-tomato">{ing.amount || "—"}</span>
+              <span>{ing.name}</span>
+            </li>
+          ))}
+        </ul>
+
+        <h3 className="mt-6 font-hand text-2xl text-olive">Modo de fazer</h3>
+        <ol className="mt-1 pl-4 leading-7">
+          {result.steps.map((step, i) => (
+            <li key={i} className="flex gap-2">
+              <span className="w-6 shrink-0 text-right font-display font-semibold text-tomato">{i + 1}.</span>
+              <span>{step}</span>
+            </li>
+          ))}
+        </ol>
+      </article>
+
+      <div className="mt-6 flex flex-col items-center gap-3">
         <button
           type="button"
           onClick={onShare}
-          className="cursor-pointer bg-gold px-5 py-3 text-[11px] text-ink shadow-[4px_4px_0_var(--color-ink)] hover:brightness-110 active:translate-x-1 active:translate-y-1 active:shadow-none"
+          className="cursor-pointer rounded-full bg-ink px-6 py-3 font-semibold text-card shadow-[0_3px_0_#000] transition hover:brightness-125 active:translate-y-0.5 active:shadow-none"
         >
-          {copied ? "COPIADO!" : "COMPARTILHAR"}
+          {copied ? "Copiado!" : "Compartilhar resultado"}
         </button>
-        <p className="text-center text-[9px] leading-loose text-cream-shade">
-          PRÓXIMO RANGO EM
-          <br />
-          <span className="text-[13px] text-gold">{countdown}</span>
+        <p className="text-center text-sm text-ink-soft">
+          Próximo prato em <span className="font-display text-lg font-semibold text-ink tabular-nums">{countdown}</span>
         </p>
       </div>
     </section>

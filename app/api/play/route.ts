@@ -13,8 +13,13 @@ function clock(req: NextRequest): Date {
 
 const noStore = { headers: { "Cache-Control": "no-store" } };
 
-export function GET(req: NextRequest) {
-  return NextResponse.json(play([], clock(req)), noStore);
+export async function GET(req: NextRequest) {
+  try {
+    return NextResponse.json(await play([], clock(req)), noStore);
+  } catch (e) {
+    console.error("play:", e);
+    return NextResponse.json({ error: "cozinha fechada" }, { status: 500 });
+  }
 }
 
 export async function POST(req: NextRequest) {
@@ -28,8 +33,13 @@ export async function POST(req: NextRequest) {
   if (!Array.isArray(guesses) || guesses.length > 50) {
     return NextResponse.json({ error: "guesses deve ser uma lista" }, { status: 400 });
   }
-  return NextResponse.json(
-    play(guesses, clock(req), typeof number === "number" ? number : undefined),
-    noStore,
-  );
+  try {
+    return NextResponse.json(
+      await play(guesses, clock(req), typeof number === "number" ? number : undefined),
+      noStore,
+    );
+  } catch (e) {
+    console.error("play:", e);
+    return NextResponse.json({ error: "cozinha fechada" }, { status: 500 });
+  }
 }

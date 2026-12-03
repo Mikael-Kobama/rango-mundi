@@ -1,0 +1,1402 @@
+[
+  {
+    "slug": "it-espaguete-a-carbonara",
+    "country": "IT",
+    "dish": "Espaguete à Carbonara",
+    "region": "europa-sul",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Ovos",
+        "amount": "4 gemas + 1 ovo inteiro"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1 colher (chá), moída na hora"
+      },
+      {
+        "name": "Espaguete",
+        "amount": "400 g"
+      },
+      {
+        "name": "Água do cozimento",
+        "amount": "1 concha"
+      },
+      {
+        "name": "Queijo pecorino romano",
+        "amount": "80 g ralado"
+      },
+      {
+        "name": "Parmesão",
+        "amount": "40 g ralado"
+      },
+      {
+        "name": "Guanciale",
+        "amount": "150 g em tiras"
+      }
+    ],
+    "steps": [
+      "Frite o guanciale numa frigideira fria até soltar a gordura e dourar. Desligue o fogo.",
+      "Misture as gemas, o ovo, os queijos e bastante pimenta num pote.",
+      "Cozinhe o espaguete em água salgada, escorra guardando uma concha da água.",
+      "Jogue a massa na frigideira, tire do fogo e misture o creme de ovos com um pouco da água até ficar cremoso. Nada de fogo, senão vira omelete."
+    ]
+  },
+  {
+    "slug": "fr-ratatouille",
+    "country": "FR",
+    "dish": "Ratatouille",
+    "region": "europa-ocidental",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Azeite",
+        "amount": "4 colheres (sopa)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 grande"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Tomate maduro",
+        "amount": "4"
+      },
+      {
+        "name": "Berinjela",
+        "amount": "1 média"
+      },
+      {
+        "name": "Abobrinha",
+        "amount": "2 médias"
+      },
+      {
+        "name": "Ervas de Provence",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Pimentão vermelho",
+        "amount": "1"
+      }
+    ],
+    "steps": [
+      "Corte berinjela, abobrinha e pimentão em cubos e doure cada um separado no azeite.",
+      "Refogue a cebola e o alho, junte os tomates picados e cozinhe até virar um molho.",
+      "Volte os legumes pra panela, tempere com sal e as ervas e cozinhe em fogo baixo por 30 minutos.",
+      "Sirva morno ou frio, com um fio de azeite por cima."
+    ]
+  },
+  {
+    "slug": "es-paella-valenciana",
+    "country": "ES",
+    "dish": "Paella Valenciana",
+    "region": "europa-sul",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Azeite",
+        "amount": "6 colheres (sopa)"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Arroz de grão curto (bomba)",
+        "amount": "400 g"
+      },
+      {
+        "name": "Tomate ralado",
+        "amount": "2"
+      },
+      {
+        "name": "Páprica doce",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Açafrão",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Frango e coelho",
+        "amount": "800 g em pedaços"
+      },
+      {
+        "name": "Vagem chata",
+        "amount": "200 g"
+      }
+    ],
+    "steps": [
+      "Doure o frango e o coelho no azeite numa paellera (a panela larga e rasa) até pegar cor.",
+      "Junte a vagem e o alho, depois o tomate e a páprica. Refogue até secar.",
+      "Cubra com 1,2 litro de água quente com açafrão, deixe ferver e acerte o sal.",
+      "Espalhe o arroz, não mexa mais. Cozinhe uns 18 minutos e deixe descansar 5."
+    ]
+  },
+  {
+    "slug": "pt-bacalhau-a-bras",
+    "country": "PT",
+    "dish": "Bacalhau à Brás",
+    "region": "europa-sul",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "2 grandes em fatias finas"
+      },
+      {
+        "name": "Ovos",
+        "amount": "6"
+      },
+      {
+        "name": "Azeite",
+        "amount": "5 colheres (sopa)"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Batata palha",
+        "amount": "200 g"
+      },
+      {
+        "name": "Salsinha",
+        "amount": "1 punhado picado"
+      },
+      {
+        "name": "Azeitonas pretas",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Bacalhau desfiado",
+        "amount": "500 g, já dessalgado"
+      }
+    ],
+    "steps": [
+      "Refogue a cebola e o alho no azeite até ficarem macios, sem queimar.",
+      "Junte o bacalhau desfiado e mexa por uns 5 minutos.",
+      "Misture a batata palha e, por cima, os ovos batidos, mexendo em fogo baixo até ficarem cremosos.",
+      "Finalize com salsinha e azeitonas."
+    ]
+  },
+  {
+    "slug": "gr-moussaka",
+    "country": "GR",
+    "dish": "Moussaka",
+    "region": "europa-sul",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Azeite",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Berinjela",
+        "amount": "3 grandes em fatias"
+      },
+      {
+        "name": "Cordeiro moído",
+        "amount": "500 g"
+      },
+      {
+        "name": "Canela",
+        "amount": "1 pau ou 1 colher (chá)"
+      },
+      {
+        "name": "Tomate pelado",
+        "amount": "400 g"
+      },
+      {
+        "name": "Noz-moscada",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Queijo kefalotyri",
+        "amount": "80 g ralado"
+      },
+      {
+        "name": "Molho bechamel",
+        "amount": "700 ml"
+      }
+    ],
+    "steps": [
+      "Grelhe ou doure as fatias de berinjela no azeite.",
+      "Refogue a cebola, junte a carne, a canela e o tomate e cozinhe até apurar.",
+      "Monte em camadas num refratário: berinjela, carne, berinjela.",
+      "Cubra com bechamel com noz-moscada e o queijo e asse a 180 °C por 45 minutos, até dourar."
+    ]
+  },
+  {
+    "slug": "de-currywurst",
+    "country": "DE",
+    "dish": "Currywurst",
+    "region": "europa-ocidental",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "1 pequena picada"
+      },
+      {
+        "name": "Óleo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Molho de tomate",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Açúcar",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Vinagre",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Páprica",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Curry em pó",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Salsicha de porco (bratwurst)",
+        "amount": "4"
+      },
+      {
+        "name": "Batata frita",
+        "amount": "1 porção, pra acompanhar"
+      }
+    ],
+    "steps": [
+      "Refogue a cebola no óleo, junte o molho de tomate, o açúcar, o vinagre e a páprica.",
+      "Cozinhe 10 minutos até encorpar e bata se quiser liso.",
+      "Grelhe as salsichas até dourar bem e corte em rodelas.",
+      "Cubra com o molho e polvilhe curry em pó por cima. Sirva com batata frita."
+    ]
+  },
+  {
+    "slug": "pl-pierogi-ruskie",
+    "country": "PL",
+    "dish": "Pierogi Ruskie",
+    "region": "europa-leste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "3 xícaras"
+      },
+      {
+        "name": "Água morna",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2 grandes"
+      },
+      {
+        "name": "Batata",
+        "amount": "500 g cozida"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Queijo twaróg",
+        "amount": "250 g"
+      },
+      {
+        "name": "Creme azedo",
+        "amount": "pra servir"
+      }
+    ],
+    "steps": [
+      "Misture farinha, sal e água morna até formar uma massa lisa. Deixe descansar 30 minutos.",
+      "Doure a cebola na manteiga. Amasse as batatas com o queijo e metade da cebola.",
+      "Abra a massa, corte círculos, recheie e feche bem as bordas.",
+      "Cozinhe em água fervente até boiarem, escorra e sirva com o resto da cebola e creme azedo."
+    ]
+  },
+  {
+    "slug": "se-kottbullar-almondegas-suecas",
+    "country": "SE",
+    "dish": "Köttbullar (almôndegas suecas)",
+    "region": "europa-norte",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 pequena ralada"
+      },
+      {
+        "name": "Ovo",
+        "amount": "1"
+      },
+      {
+        "name": "Farinha de rosca",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Pimenta-da-jamaica",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Carne moída (boi e porco)",
+        "amount": "500 g"
+      },
+      {
+        "name": "Creme de leite fresco",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Geleia de lingonberry",
+        "amount": "pra servir"
+      }
+    ],
+    "steps": [
+      "Deixe a farinha de rosca de molho em um pouco de creme por 10 minutos.",
+      "Misture com a carne, a cebola, o ovo, o sal e a pimenta e modele bolinhas pequenas.",
+      "Doure em frigideira com manteiga, girando sempre.",
+      "Faça um molho com o resto do creme na mesma frigideira e sirva com a geleia."
+    ]
+  },
+  {
+    "slug": "hu-gulyas-goulash",
+    "country": "HU",
+    "dish": "Gulyás (goulash)",
+    "region": "europa-leste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Cebola",
+        "amount": "3 grandes"
+      },
+      {
+        "name": "Óleo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Cenoura",
+        "amount": "2"
+      },
+      {
+        "name": "Batata",
+        "amount": "3 médias"
+      },
+      {
+        "name": "Carne bovina em cubos",
+        "amount": "800 g"
+      },
+      {
+        "name": "Cominho",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Páprica húngara",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Pimentão verde",
+        "amount": "1"
+      }
+    ],
+    "steps": [
+      "Refogue a cebola no óleo até ficar bem mole. Tire do fogo e misture a páprica (ela queima fácil).",
+      "Junte a carne e o cominho, volte ao fogo e doure.",
+      "Cubra com água, tampe e cozinhe por 1h30 em fogo baixo.",
+      "Adicione cenoura, batata e pimentão e cozinhe até tudo ficar macio. Acerte o sal."
+    ]
+  },
+  {
+    "slug": "gb-pastel-do-pastor",
+    "country": "GB",
+    "dish": "Pastel do pastor",
+    "region": "europa-ocidental",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "1 grande"
+      },
+      {
+        "name": "Cenoura",
+        "amount": "2"
+      },
+      {
+        "name": "Batata",
+        "amount": "1 kg"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "50 g"
+      },
+      {
+        "name": "Carne de cordeiro moída",
+        "amount": "500 g"
+      },
+      {
+        "name": "Ervilha",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Molho inglês",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Caldo de carne",
+        "amount": "1 xícara"
+      }
+    ],
+    "steps": [
+      "Refogue a cebola e a cenoura na manteiga, junte a carne moída e doure bem.",
+      "Acrescente o molho inglês, o caldo e as ervilhas e cozinhe até engrossar.",
+      "Cozinhe as batatas, amasse com manteiga e um pouco de leite.",
+      "Cubra a carne com o purê, risque com um garfo e leve ao forno até dourar."
+    ]
+  },
+  {
+    "slug": "ie-ensopado-de-cordeiro-com-cerveja-escura",
+    "country": "IE",
+    "dish": "Ensopado de cordeiro com cerveja escura",
+    "region": "europa-ocidental",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Batata",
+        "amount": "600 g"
+      },
+      {
+        "name": "Cenoura",
+        "amount": "3"
+      },
+      {
+        "name": "Caldo de carne",
+        "amount": "3 xícaras"
+      },
+      {
+        "name": "Cordeiro em cubos",
+        "amount": "800 g"
+      },
+      {
+        "name": "Tomilho",
+        "amount": "3 ramos"
+      },
+      {
+        "name": "Salsinha",
+        "amount": "1/2 maço"
+      },
+      {
+        "name": "Cerveja stout",
+        "amount": "1 lata"
+      }
+    ],
+    "steps": [
+      "Doure o cordeiro em panela grande e reserve.",
+      "Refogue a cebola e a cenoura, volte a carne e junte a cerveja e o caldo.",
+      "Acrescente o tomilho e cozinhe em fogo baixo por 1h30.",
+      "Junte as batatas em pedaços e cozinhe até macias. Finalize com salsinha."
+    ]
+  },
+  {
+    "slug": "nl-panquecas-grossas-com-bacon",
+    "country": "NL",
+    "dish": "Panquecas grossas com bacon",
+    "region": "europa-ocidental",
+    "ingredients": [
+      {
+        "name": "Farinha de trigo",
+        "amount": "250 g"
+      },
+      {
+        "name": "Leite",
+        "amount": "400 ml"
+      },
+      {
+        "name": "Ovos",
+        "amount": "2"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Bacon",
+        "amount": "8 fatias"
+      },
+      {
+        "name": "Xarope de bordo ou melaço",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Fermento",
+        "amount": "1 colher (chá)"
+      }
+    ],
+    "steps": [
+      "Misture farinha, fermento, sal, ovos e leite até virar uma massa lisa.",
+      "Frite o bacon em fatias numa frigideira larga.",
+      "Despeje a massa por cima do bacon e deixe dourar embaixo.",
+      "Vire a panqueca, doure do outro lado e sirva com o xarope."
+    ]
+  },
+  {
+    "slug": "be-mexilhoes-com-batata-frita",
+    "country": "BE",
+    "dish": "Mexilhões com batata frita",
+    "region": "europa-ocidental",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Salsão",
+        "amount": "2 talos"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "40 g"
+      },
+      {
+        "name": "Batata",
+        "amount": "800 g"
+      },
+      {
+        "name": "Mexilhões frescos",
+        "amount": "1 kg"
+      },
+      {
+        "name": "Vinho branco",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Salsinha",
+        "amount": "1/2 maço"
+      },
+      {
+        "name": "Óleo para fritar",
+        "amount": "o suficiente"
+      }
+    ],
+    "steps": [
+      "Lave bem os mexilhões e descarte os abertos.",
+      "Refogue a cebola e o salsão na manteiga, junte o vinho e deixe ferver.",
+      "Coloque os mexilhões, tampe e cozinhe uns 5 minutos até abrirem.",
+      "Frite as batatas duas vezes (fria e quente) e sirva junto, com salsinha."
+    ]
+  },
+  {
+    "slug": "ch-fondue-de-queijo",
+    "country": "CH",
+    "dish": "Fondue de queijo",
+    "region": "europa-ocidental",
+    "ingredients": [
+      {
+        "name": "Alho",
+        "amount": "1 dente"
+      },
+      {
+        "name": "Pão amanhecido",
+        "amount": "1 baguete"
+      },
+      {
+        "name": "Maisena",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Vinho branco seco",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Noz-moscada",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Queijo gruyère",
+        "amount": "300 g"
+      },
+      {
+        "name": "Queijo emmental",
+        "amount": "300 g"
+      },
+      {
+        "name": "Kirsch (aguardente de cereja)",
+        "amount": "1 cálice"
+      }
+    ],
+    "steps": [
+      "Esfregue o alho no fundo da panela de fondue.",
+      "Esquente o vinho sem deixar ferver e vá derretendo os queijos ralados com a maisena.",
+      "Tempere com noz-moscada e acrescente o kirsch.",
+      "Mantenha na chama baixa e mergulhe cubos de pão com garfos compridos."
+    ]
+  },
+  {
+    "slug": "at-bife-a-milanesa-fininho",
+    "country": "AT",
+    "dish": "Bife à milanesa fininho",
+    "region": "europa-ocidental",
+    "ingredients": [
+      {
+        "name": "Ovos",
+        "amount": "2"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Farinha de rosca",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Limão",
+        "amount": "1"
+      },
+      {
+        "name": "Banha ou óleo",
+        "amount": "o suficiente"
+      },
+      {
+        "name": "Batata cozida",
+        "amount": "400 g"
+      },
+      {
+        "name": "Vitela em bifes finos",
+        "amount": "4"
+      }
+    ],
+    "steps": [
+      "Bata os bifes até ficarem bem finos e tempere com sal.",
+      "Passe na farinha, no ovo batido e na farinha de rosca.",
+      "Frite em bastante gordura quente, balançando a panela pra massa formar ondas.",
+      "Sirva com limão e salada morna de batata."
+    ]
+  },
+  {
+    "slug": "cz-carne-de-porco-assada-com-repolho",
+    "country": "CZ",
+    "dish": "Carne de porco assada com repolho",
+    "region": "europa-leste",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Sal",
+        "amount": "2 colheres (chá)"
+      },
+      {
+        "name": "Sementes de cominho",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Paleta de porco",
+        "amount": "1,2 kg"
+      },
+      {
+        "name": "Repolho roxo ou branco",
+        "amount": "1/2"
+      },
+      {
+        "name": "Cerveja clara",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Bolinhos de pão cozidos no vapor",
+        "amount": "8 fatias"
+      }
+    ],
+    "steps": [
+      "Tempere a carne com sal, alho e cominho.",
+      "Asse com cebola e cerveja por 2h, regando com o caldo.",
+      "Refogue o repolho com vinagre e açúcar até ficar macio.",
+      "Fatie a carne e sirva com repolho e as fatias de bolinho de pão."
+    ]
+  },
+  {
+    "slug": "ua-sopa-de-beterraba",
+    "country": "UA",
+    "dish": "Sopa de beterraba",
+    "region": "europa-leste",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Cenoura",
+        "amount": "1"
+      },
+      {
+        "name": "Batata",
+        "amount": "2"
+      },
+      {
+        "name": "Repolho",
+        "amount": "1/4"
+      },
+      {
+        "name": "Beterraba",
+        "amount": "3"
+      },
+      {
+        "name": "Costela de boi",
+        "amount": "500 g"
+      },
+      {
+        "name": "Endro fresco",
+        "amount": "1 punhado"
+      },
+      {
+        "name": "Creme azedo",
+        "amount": "4 colheres (sopa)"
+      }
+    ],
+    "steps": [
+      "Cozinhe a costela em água por 1h pra fazer o caldo.",
+      "Refogue cebola, cenoura e a beterraba ralada com um pouco de vinagre.",
+      "Junte as batatas e o repolho ao caldo e cozinhe até amaciar.",
+      "Acrescente o refogado, ajuste o sal e sirva com creme azedo e endro."
+    ]
+  },
+  {
+    "slug": "ro-charuto-de-repolho-com-polenta",
+    "country": "RO",
+    "dish": "Charuto de repolho com polenta",
+    "region": "europa-leste",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Arroz",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Carne de porco moída",
+        "amount": "500 g"
+      },
+      {
+        "name": "Repolho em conserva (folhas)",
+        "amount": "12"
+      },
+      {
+        "name": "Fubá",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Extrato de tomate",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Endro",
+        "amount": "1 punhado"
+      },
+      {
+        "name": "Creme azedo",
+        "amount": "1/2 xícara"
+      }
+    ],
+    "steps": [
+      "Misture a carne, o arroz e a cebola refogada e tempere bem.",
+      "Enrole um pouco do recheio em cada folha de repolho.",
+      "Arrume numa panela com extrato de tomate diluído e cozinhe por 1h30 em fogo baixo.",
+      "Faça uma polenta cremosa com o fubá e sirva com os rolinhos, creme azedo e endro."
+    ]
+  },
+  {
+    "slug": "rs-hamburguer-grelhado-com-pimentao-assado",
+    "country": "RS",
+    "dish": "Hambúrguer grelhado com pimentão assado",
+    "region": "europa-leste",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Pão",
+        "amount": "4"
+      },
+      {
+        "name": "Carne bovina moída",
+        "amount": "400 g"
+      },
+      {
+        "name": "Carne de porco moída",
+        "amount": "200 g"
+      },
+      {
+        "name": "Pimentão vermelho",
+        "amount": "3"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Queijo cremoso (kajmak)",
+        "amount": "4 colheres (sopa)"
+      }
+    ],
+    "steps": [
+      "Misture as carnes com cebola ralada, sal e pimenta e molde discos.",
+      "Asse os pimentões até a pele escurecer, descasque e tempere com alho e óleo.",
+      "Grelhe os hambúrgueres até dourar.",
+      "Monte no pão com o queijo cremoso, cebola crua e o pimentão."
+    ]
+  },
+  {
+    "slug": "no-salmao-assado-com-batata-e-endro",
+    "country": "NO",
+    "dish": "Salmão assado com batata e endro",
+    "region": "europa-norte",
+    "ingredients": [
+      {
+        "name": "Batata",
+        "amount": "600 g"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "40 g"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Limão",
+        "amount": "1"
+      },
+      {
+        "name": "Salmão",
+        "amount": "4 postas"
+      },
+      {
+        "name": "Endro",
+        "amount": "1/2 maço"
+      },
+      {
+        "name": "Pepino",
+        "amount": "1"
+      },
+      {
+        "name": "Creme de leite fresco",
+        "amount": "1/2 xícara"
+      }
+    ],
+    "steps": [
+      "Cozinhe as batatas com casca e finalize com manteiga e endro.",
+      "Tempere o salmão com sal e limão e asse por uns 12 minutos.",
+      "Faça uma salada de pepino fatiado com vinagre e açúcar.",
+      "Sirva o salmão com batatas, pepino e o creme misturado com endro."
+    ]
+  },
+  {
+    "slug": "fi-torta-de-salmao-em-pao-de-centeio",
+    "country": "FI",
+    "dish": "Torta de salmão em pão de centeio",
+    "region": "europa-norte",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "50 g"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Farinha de centeio",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Arroz cozido",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Salmão",
+        "amount": "400 g"
+      },
+      {
+        "name": "Endro",
+        "amount": "1/2 maço"
+      },
+      {
+        "name": "Ovos cozidos",
+        "amount": "2"
+      }
+    ],
+    "steps": [
+      "Faça a massa com a farinha de centeio, água morna, sal e manteiga.",
+      "Abra em retângulo e coloque o recheio de arroz, ovos picados e cebola.",
+      "Cubra com o salmão em fatias e endro e feche a torta como um barco.",
+      "Asse até dourar e pincele com manteiga derretida."
+    ]
+  },
+  {
+    "slug": "dk-sanduiche-aberto-de-pao-preto",
+    "country": "DK",
+    "dish": "Sanduíche aberto de pão preto",
+    "region": "europa-norte",
+    "ingredients": [
+      {
+        "name": "Manteiga",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Pão de centeio escuro",
+        "amount": "4 fatias"
+      },
+      {
+        "name": "Cebola roxa",
+        "amount": "1/2"
+      },
+      {
+        "name": "Pepino em conserva",
+        "amount": "4 fatias"
+      },
+      {
+        "name": "Arenque em conserva",
+        "amount": "8 pedaços"
+      },
+      {
+        "name": "Ovos cozidos",
+        "amount": "2"
+      },
+      {
+        "name": "Folhas de alface",
+        "amount": "4"
+      },
+      {
+        "name": "Endro",
+        "amount": "a gosto"
+      }
+    ],
+    "steps": [
+      "Passe manteiga em cada fatia de pão de centeio.",
+      "Cubra com alface e as fatias de ovo cozido.",
+      "Arrume o arenque e o pepino por cima.",
+      "Finalize com cebola roxa em rodelas finas e endro."
+    ]
+  },
+  {
+    "slug": "lt-panquecas-de-batata-com-creme-azedo",
+    "country": "LT",
+    "dish": "Panquecas de batata com creme azedo",
+    "region": "europa-leste",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Óleo",
+        "amount": "o suficiente"
+      },
+      {
+        "name": "Ovo",
+        "amount": "1"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Batata",
+        "amount": "800 g"
+      },
+      {
+        "name": "Creme azedo",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Toucinho frito",
+        "amount": "100 g"
+      }
+    ],
+    "steps": [
+      "Rale a batata e a cebola e esprema bem pra tirar o líquido.",
+      "Misture com ovo, farinha e sal.",
+      "Frite colheradas da massa em óleo quente até ficarem crocantes.",
+      "Sirva com creme azedo e pedacinhos de toucinho."
+    ]
+  },
+  {
+    "slug": "hr-ensopado-de-frutos-do-mar-com-polenta",
+    "country": "HR",
+    "dish": "Ensopado de frutos do mar com polenta",
+    "region": "europa-sul",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Azeite",
+        "amount": "4 colheres (sopa)"
+      },
+      {
+        "name": "Tomate pelado",
+        "amount": "1 lata"
+      },
+      {
+        "name": "Vinho branco",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Peixe branco em pedaços",
+        "amount": "500 g"
+      },
+      {
+        "name": "Camarão",
+        "amount": "300 g"
+      },
+      {
+        "name": "Polenta",
+        "amount": "1 xícara"
+      }
+    ],
+    "steps": [
+      "Refogue cebola e alho no azeite.",
+      "Junte o tomate e o vinho e cozinhe por 10 minutos.",
+      "Acrescente o peixe e, por último, o camarão.",
+      "Sirva com polenta macia."
+    ]
+  },
+  {
+    "slug": "bg-salada-de-legumes-grelhados-com-queijo",
+    "country": "BG",
+    "dish": "Salada de legumes grelhados com queijo",
+    "region": "europa-sul",
+    "ingredients": [
+      {
+        "name": "Tomate",
+        "amount": "3"
+      },
+      {
+        "name": "Pepino",
+        "amount": "2"
+      },
+      {
+        "name": "Pimentão",
+        "amount": "2"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Azeite",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Queijo branco salgado",
+        "amount": "150 g"
+      },
+      {
+        "name": "Salsinha",
+        "amount": "1/2 maço"
+      },
+      {
+        "name": "Nozes picadas",
+        "amount": "1/4 xícara"
+      }
+    ],
+    "steps": [
+      "Pique tomate, pepino e pimentão em cubos grandes.",
+      "Misture com cebola em fatias finas e salsinha.",
+      "Tempere com azeite e sal.",
+      "Cubra com o queijo esfarelado e as nozes."
+    ]
+  },
+  {
+    "slug": "al-torta-de-espinafre-e-queijo",
+    "country": "AL",
+    "dish": "Torta de espinafre e queijo",
+    "region": "europa-sul",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Azeite",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Espinafre",
+        "amount": "500 g"
+      },
+      {
+        "name": "Ovos",
+        "amount": "3"
+      },
+      {
+        "name": "Queijo feta",
+        "amount": "250 g"
+      },
+      {
+        "name": "Massa folhada fina",
+        "amount": "8 folhas"
+      },
+      {
+        "name": "Iogurte natural",
+        "amount": "1/2 xícara"
+      }
+    ],
+    "steps": [
+      "Refogue a cebola e o espinafre e deixe esfriar.",
+      "Misture com ovos, iogurte e o queijo esfarelado.",
+      "Monte camadas de massa pincelada com azeite e recheio.",
+      "Asse a 180 °C por 40 minutos, até dourar."
+    ]
+  },
+  {
+    "slug": "sk-bolinhas-de-batata-com-queijo-de-ovelha",
+    "country": "SK",
+    "dish": "Bolinhas de batata com queijo de ovelha",
+    "region": "europa-leste",
+    "ingredients": [
+      {
+        "name": "Batata",
+        "amount": "600 g"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "1 1/2 xícara"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Ovo",
+        "amount": "1"
+      },
+      {
+        "name": "Bacon",
+        "amount": "150 g"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Queijo de ovelha macio",
+        "amount": "200 g"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "a gosto"
+      }
+    ],
+    "steps": [
+      "Rale ou amasse as batatas e misture com farinha, ovo e sal.",
+      "Cozinhe pedacinhos da massa em água fervente até boiarem.",
+      "Frite o bacon com a cebola.",
+      "Misture os nhoques com o queijo derretido e cubra com o bacon."
+    ]
+  },
+  {
+    "slug": "ee-sopa-de-peixe-cremosa",
+    "country": "EE",
+    "dish": "Sopa de peixe cremosa",
+    "region": "europa-norte",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Batata",
+        "amount": "3"
+      },
+      {
+        "name": "Cenoura",
+        "amount": "1"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Caldo de peixe",
+        "amount": "1 litro"
+      },
+      {
+        "name": "Salmão ou peixe branco",
+        "amount": "400 g"
+      },
+      {
+        "name": "Creme de leite",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Endro",
+        "amount": "a gosto"
+      }
+    ],
+    "steps": [
+      "Refogue a cebola e a cenoura na manteiga.",
+      "Junte as batatas e o caldo e cozinhe até amaciar.",
+      "Acrescente o peixe em cubos e cozinhe por 5 minutos.",
+      "Finalize com creme de leite e endro."
+    ]
+  },
+  {
+    "slug": "by-panquecas-de-batata-com-carne",
+    "country": "BY",
+    "dish": "Panquecas de batata com carne",
+    "region": "europa-leste",
+    "ingredients": [
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Óleo",
+        "amount": "o suficiente"
+      },
+      {
+        "name": "Batata",
+        "amount": "1 kg"
+      },
+      {
+        "name": "Carne moída",
+        "amount": "300 g"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Creme azedo",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Cogumelos",
+        "amount": "150 g"
+      }
+    ],
+    "steps": [
+      "Rale as batatas e esprema o excesso de líquido.",
+      "Refogue a carne com cebola, alho e cogumelos.",
+      "Frite montinhos de massa, recheie com a carne e dobre ao meio.",
+      "Sirva quente com creme azedo."
+    ]
+  },
+  {
+    "slug": "lv-sopa-fria-de-beterraba",
+    "country": "LV",
+    "dish": "Sopa fria de beterraba",
+    "region": "europa-norte",
+    "ingredients": [
+      {
+        "name": "Pepino",
+        "amount": "2"
+      },
+      {
+        "name": "Ovos cozidos",
+        "amount": "3"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "1 maço"
+      },
+      {
+        "name": "Leite fermentado ou coalhada",
+        "amount": "1 litro"
+      },
+      {
+        "name": "Beterraba cozida",
+        "amount": "3"
+      },
+      {
+        "name": "Endro",
+        "amount": "1/2 maço"
+      },
+      {
+        "name": "Batata cozida",
+        "amount": "4"
+      },
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      }
+    ],
+    "steps": [
+      "Rale a beterraba e misture com a coalhada.",
+      "Pique pepino, cebolinha, endro e ovos.",
+      "Junte tudo e ajuste o sal.",
+      "Gele bem e sirva com batata quente ao lado."
+    ]
+  }
+]

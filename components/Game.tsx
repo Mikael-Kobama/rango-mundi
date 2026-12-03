@@ -42,18 +42,24 @@ function save(state: GameState) {
   }
 }
 
-function Chip({ label, value, hint, fresh }: { label: string; value?: string; hint: string; fresh: boolean }) {
+function Tag({ label, value, hint, fresh }: { label: string; value?: string; hint: string; fresh: boolean }) {
   return (
     <div
-      className={`pixel-corners flex-1 basis-28 px-2.5 py-2 ${
-        value ? "bg-gold text-ink" : "bg-ink text-cream-shade/60"
-      } ${fresh ? "motion-safe:animate-pop" : ""}`}
+      className={`flex-1 basis-28 rounded-lg px-3 py-2 ${
+        value
+          ? "bg-mustard/30 text-ink ring-1 ring-mustard/60"
+          : "border border-dashed border-ink/25 text-ink-soft"
+      } ${fresh ? "motion-safe:animate-fade" : ""}`}
     >
-      <p className="text-[7px] leading-relaxed opacity-70">{label}</p>
-      <p className="mt-1 text-[9px] leading-relaxed">{value ? value.toUpperCase() : `??? (${hint})`}</p>
+      <p className="text-[11px] font-medium tracking-wide uppercase opacity-70">{label}</p>
+      <p className={value ? "font-display text-base font-semibold" : "font-hand text-lg leading-tight"}>
+        {value ?? hint}
+      </p>
     </div>
   );
 }
+
+const TILTS = [-2.2, 1.6, -1.1, 2.4, -1.7, 1.2, -2.6, 1.9];
 
 export function Game() {
   const [state, setState] = useState<GameState | null>(null);
@@ -127,19 +133,21 @@ export function Game() {
           sfx.lose();
           setNews(null);
         } else if (lostLife) {
-          const parts = ["+1 INGREDIENTE"];
+          const parts = ["mais um ingrediente"];
           newFresh.push(`ing:${next.clues.ingredients.length - 1}`);
           if (next.clues.hemisphere && !state.clues.hemisphere) {
-            parts.push("HEMISFÉRIO + ZOOM");
+            parts.push("hemisfério liberado");
             newFresh.push("hemi");
           }
           if (next.clues.region && !state.clues.region) {
-            parts.push("REGIÃO + ZOOM");
+            parts.push("região liberada");
             newFresh.push("region");
           }
           sfx.wrong();
-          setTimeout(() => (newFresh.length > 1 ? sfx.zoom() : sfx.reveal()), 350);
-          setNews(`ERROU! ${parts.join(" · ")}`);
+          const hemi = newFresh.includes("hemi");
+          const reg = newFresh.includes("region");
+          setTimeout(() => (reg ? sfx.region() : hemi ? sfx.hemisphere() : sfx.reveal()), 380);
+          setNews(`Errou! ${parts.join(" e ").replace(/^./, (c) => c.toUpperCase())}.`);
         }
 
         if (lostLife) setWobble((k) => k + 1);
@@ -185,11 +193,11 @@ export function Game() {
 
   if (!state) {
     return (
-      <main className="grid min-h-dvh place-items-center px-4 text-center text-[10px] leading-loose">
+      <main className="grid min-h-dvh place-items-center px-4 text-center">
         {error ? (
-          <p className="text-tomato">A COZINHA FECHOU.<br />RECARREGUE A PÁGINA.</p>
+          <p className="font-display text-xl">A cozinha fechou por um instante. Recarregue a página.</p>
         ) : (
-          <p className="text-gold motion-safe:animate-blink">ESQUENTANDO A PANELA...</p>
+          <p className="font-hand text-3xl text-ink-soft">Esquentando a panela...</p>
         )}
       </main>
     );
@@ -199,24 +207,18 @@ export function Game() {
   const playing = state.status === "playing";
   const wrongGuesses = state.guesses.slice(0, state.wrong);
   const region = clues.region ? regionByKey(clues.region) : undefined;
-  const mapLabel = [
-    CONTINENTS[clues.continent].label,
-    clues.hemisphere && HEMISPHERES[clues.hemisphere],
-    region?.label,
-  ]
+  const mapLabel = [CONTINENTS[clues.continent].label, clues.hemisphere && HEMISPHERES[clues.hemisphere], region?.label]
     .filter(Boolean)
     .join(", ");
 
   return (
-    <main className="mx-auto flex min-h-dvh w-full max-w-md flex-col gap-5 px-4 py-8">
+    <main className="mx-auto flex min-h-dvh w-full max-w-md flex-col gap-6 px-5 py-8">
       <header className="text-center">
-        <h1 className="text-3xl leading-tight text-gold [text-shadow:4px_4px_0_var(--color-tomato)]">
-          RANGO
-          <br />
-          MUNDI
+        <h1 className="font-display text-5xl font-bold tracking-tight text-tomato [font-variation-settings:'SOFT'_100,'WONK'_1]">
+          Rango Mundi
         </h1>
-        <p className="mt-5 text-[8px] leading-loose text-cream-shade">
-          #{state.number} · ADIVINHE O PAÍS PELA RECEITA
+        <p className="mt-1 font-hand text-2xl text-ink-soft">
+          prato nº {state.number} · de que país é essa receita?
         </p>
       </header>
 
@@ -226,16 +228,16 @@ export function Game() {
           type="button"
           onClick={toggleMute}
           aria-pressed={muted}
-          className="cursor-pointer text-[9px] text-cream-shade hover:text-gold focus-visible:outline-2 focus-visible:outline-gold"
+          className="cursor-pointer rounded-full px-3 py-1 text-sm text-ink-soft underline-offset-4 hover:text-ink hover:underline focus-visible:outline-2 focus-visible:outline-tomato"
         >
-          SOM: {muted ? "OFF" : "ON"}
+          {muted ? "🔇 som desligado" : "🔊 som ligado"}
         </button>
       </div>
 
-      <div key={wobble} className={`flex flex-col gap-5 ${wobble ? "motion-safe:animate-wobble" : ""}`}>
+      <div key={wobble} className={`flex flex-col gap-6 ${wobble ? "motion-safe:animate-shake" : ""}`}>
         <section aria-label="Mapa">
-          <div className="pixel-corners bg-cream-shade p-1">
-            <div className="pixel-corners bg-ink p-1">
+          <div className="relative -rotate-[0.6deg] rounded-md bg-card p-2.5 shadow-[0_14px_28px_-14px_rgb(60_40_20/0.45)]">
+            <div className="relative overflow-hidden rounded-sm ring-1 ring-ink/15">
               <WorldMap
                 continent={clues.continent}
                 hemisphere={clues.hemisphere}
@@ -245,29 +247,35 @@ export function Game() {
                 label={`Mapa-múndi com zoom em: ${mapLabel}`}
               />
             </div>
+            <span
+              className="absolute -top-2 left-1/2 hidden h-5 w-20 -translate-x-1/2 rotate-2 bg-mustard/60 sm:block"
+              aria-hidden="true"
+            />
           </div>
-          <div className="mt-3 flex flex-wrap gap-2">
-            <Chip label="CONTINENTE" value={CONTINENTS[clues.continent].label} hint="" fresh={false} />
-            <Chip
-              label="HEMISFÉRIO"
+          <div className="mt-4 flex flex-wrap gap-2">
+            <Tag label="Continente" value={CONTINENTS[clues.continent].label} hint="" fresh={false} />
+            <Tag
+              label="Hemisfério"
               value={clues.hemisphere && HEMISPHERES[clues.hemisphere].replace("Hemisfério ", "")}
-              hint="3 ERROS"
+              hint="com 3 erros"
               fresh={fresh.includes("hemi")}
             />
-            <Chip label="REGIÃO" value={region?.label} hint="5 ERROS" fresh={fresh.includes("region")} />
+            <Tag label="Região" value={region?.label} hint="com 5 erros" fresh={fresh.includes("region")} />
           </div>
         </section>
 
         <section aria-label="Ingredientes">
-          <h2 className="mb-3 text-[9px] text-cream-shade">INGREDIENTES</h2>
-          <ul className="flex flex-wrap gap-2">
+          <h2 className="mb-2 font-hand text-2xl text-olive">Na despensa tem...</h2>
+          <ul className="flex flex-wrap gap-2.5">
             {Array.from({ length: SLOTS }, (_, i) => {
               const name = clues.ingredients[i];
+              const tilt = TILTS[i % TILTS.length];
               return name ? (
                 <li
                   key={i}
-                  className={`pixel-corners bg-cream px-2.5 py-2 text-[9px] text-ink ${
-                    fresh.includes(`ing:${i}`) ? "motion-safe:animate-pop" : ""
+                  style={{ "--tilt": `${tilt}deg`, transform: `rotate(${tilt}deg)` } as React.CSSProperties}
+                  className={`rounded-sm bg-card px-3.5 py-2 text-[15px] font-medium shadow-[0_2px_0_rgb(0_0_0/0.06),0_8px_14px_-8px_rgb(60_40_20/0.4)] ring-1 ring-ink/10 ${
+                    fresh.includes(`ing:${i}`) ? "motion-safe:animate-drop" : ""
                   }`}
                 >
                   {name}
@@ -276,7 +284,7 @@ export function Game() {
                 <li
                   key={i}
                   aria-label="ingrediente escondido"
-                  className="border-2 border-dashed border-cream-shade/30 px-3 py-1.5 text-[9px] text-cream-shade/30"
+                  className="rounded-sm border border-dashed border-ink/20 px-3.5 py-2 text-[15px] text-ink/25"
                 >
                   ?
                 </li>
@@ -289,18 +297,18 @@ export function Game() {
       {playing ? (
         <section className="flex flex-col gap-3">
           <GuessBox guessed={state.guesses} disabled={pending} onGuess={guess} />
-          <p className="min-h-8 text-[9px] leading-relaxed text-gold">
+          <p className="min-h-6 text-[15px] text-ink-soft">
             {error ? (
-              <span className="text-tomato">DEU RUIM NA COZINHA. TENTA DE NOVO.</span>
+              <span className="text-tomato">Deu ruim na cozinha. Tenta de novo.</span>
             ) : (
-              (news ?? (state.wrong === 0 ? "7 VIDAS. CADA ERRO LIBERA UMA PISTA." : null))
+              (news ?? (state.wrong === 0 ? "São 7 vidas. Cada erro libera uma pista." : null))
             )}
           </p>
           {wrongGuesses.length > 0 && (
             <ul className="flex flex-wrap gap-2">
               {wrongGuesses.map((a2) => (
-                <li key={a2} className="bg-tomato/20 px-2 py-1.5 text-[8px] text-tomato">
-                  ✕ {NAME.get(a2)?.toUpperCase()}
+                <li key={a2} className="rounded-full bg-tomato/10 px-3 py-1 text-sm text-tomato line-through decoration-tomato/50">
+                  {NAME.get(a2)}
                 </li>
               ))}
             </ul>
@@ -317,10 +325,8 @@ export function Game() {
       )}
 
       {playing && (
-        <p className="mt-auto pt-4 text-center text-[7px] leading-loose text-cream-shade/60">
-          PRATO NOVO TODO DIA À MEIA-NOITE
-          <br />
-          (HORÁRIO DE BRASÍLIA)
+        <p className="mt-auto pt-4 text-center text-sm text-ink-soft/80">
+          Prato novo todo dia à meia-noite (horário de Brasília).
         </p>
       )}
     </main>
