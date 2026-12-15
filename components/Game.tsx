@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { COUNTRIES } from "../lib/countries.generated";
+import { Flag } from "./Flag";
 import { CONTINENTS, HEMISPHERES, regionByKey } from "../lib/geo-views";
 import type { GameState } from "../lib/game";
 import { sfx } from "../lib/sfx";
@@ -12,7 +13,7 @@ import { WorldMap } from "./WorldMap";
 
 const SAVE_KEY = "rango:v1";
 const MUTE_KEY = "rango:mudo";
-const SLOTS = 8; // 2 do começo + 6 vidas perdidas
+const SLOTS = 11; // 2 do começo + 8 erros + 1 de bônus na última vida
 
 const NAME = new Map(COUNTRIES.map((c) => [c.a2, c.name]));
 
@@ -133,8 +134,9 @@ export function Game() {
           sfx.lose();
           setNews(null);
         } else if (lostLife) {
-          const parts = ["mais um ingrediente"];
-          newFresh.push(`ing:${next.clues.ingredients.length - 1}`);
+          const added = next.clues.ingredients.length - state.clues.ingredients.length;
+          const parts = [added > 1 ? "última vida: dois ingredientes de uma vez" : "mais um ingrediente"];
+          for (let n = state.clues.ingredients.length; n < next.clues.ingredients.length; n++) newFresh.push(`ing:${n}`);
           if (next.clues.hemisphere && !state.clues.hemisphere) {
             parts.push("hemisfério liberado");
             newFresh.push("hemi");
@@ -228,9 +230,10 @@ export function Game() {
           type="button"
           onClick={toggleMute}
           aria-pressed={muted}
-          className="cursor-pointer rounded-full px-3 py-1 text-sm text-ink-soft underline-offset-4 hover:text-ink hover:underline focus-visible:outline-2 focus-visible:outline-tomato"
+          className="shrink-0 cursor-pointer rounded-full px-3 py-1 text-sm whitespace-nowrap text-ink-soft underline-offset-4 hover:text-ink hover:underline focus-visible:outline-2 focus-visible:outline-tomato"
         >
-          {muted ? "🔇 som desligado" : "🔊 som ligado"}
+          <span aria-hidden="true">{muted ? "🔇" : "🔊"}</span>
+          <span className="sr-only sm:not-sr-only sm:ml-1.5">{muted ? "som desligado" : "som ligado"}</span>
         </button>
       </div>
 
@@ -301,13 +304,14 @@ export function Game() {
             {error ? (
               <span className="text-tomato">Deu ruim na cozinha. Tenta de novo.</span>
             ) : (
-              (news ?? (state.wrong === 0 ? "São 7 vidas. Cada erro libera uma pista." : null))
+              (news ?? (state.wrong === 0 ? "São 9 vidas. Cada erro libera uma pista." : null))
             )}
           </p>
           {wrongGuesses.length > 0 && (
             <ul className="flex flex-wrap gap-2">
               {wrongGuesses.map((a2) => (
                 <li key={a2} className="rounded-full bg-tomato/10 px-3 py-1 text-sm text-tomato line-through decoration-tomato/50">
+                  <Flag a2={a2} className="mr-1.5 align-[-1px]" />
                   {NAME.get(a2)}
                 </li>
               ))}

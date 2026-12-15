@@ -20,9 +20,13 @@ export function recipeProblems(doc: unknown): string[] {
     if (region.continent !== country.continent) out.push("região de outro continente");
     if (!inBBox(country.lon, country.lat, region.bbox)) out.push("centro do país fora da janela da região");
   }
-  if (!Array.isArray(r.ingredients) || r.ingredients.length < 8) out.push("precisa de 8+ ingredientes");
+  if (!Array.isArray(r.ingredients) || r.ingredients.length < 11) out.push("precisa de 11+ ingredientes");
   else if (r.ingredients.some((i) => !i || !isStr(i.name) || typeof i.amount !== "string"))
     out.push("ingrediente mal formado");
+  if (!isStr(r.time)) out.push("sem time");
+  if (!Number.isInteger(r.servings) || (r.servings as number) < 1) out.push("servings inválido");
+  if (!["fácil", "médio", "trabalhoso"].includes(r.difficulty as string)) out.push("difficulty inválida");
+  if (!isStr(r.note) || (r.note as string).length < 30) out.push("note curta demais");
   if (!Array.isArray(r.steps) || r.steps.length < 2 || r.steps.some((s) => !isStr(s))) out.push("passos inválidos");
   return out;
 }
@@ -39,5 +43,9 @@ export function toRecipe(doc: unknown): Recipe {
     region: r.region,
     ingredients: r.ingredients.map(({ name, amount }) => ({ name, amount })),
     steps: [...r.steps],
+    time: r.time,
+    servings: r.servings,
+    difficulty: r.difficulty,
+    note: r.note,
   };
 }

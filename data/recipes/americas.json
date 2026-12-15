@@ -40,6 +40,26 @@
       {
         "name": "Achiote (urucum)",
         "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Vinagre de maçã",
+        "amount": "1/4 de xícara"
+      },
+      {
+        "name": "Alho",
+        "amount": "4 dentes"
+      },
+      {
+        "name": "Cominho",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Orégano mexicano",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cravo",
+        "amount": "3"
       }
     ],
     "steps": [
@@ -47,7 +67,11 @@
       "Cubra a carne e deixe pelo menos 4 horas na geladeira.",
       "Grelhe ou asse a carne em fogo alto até ficar com as bordas queimadinhas e corte em pedaços pequenos.",
       "Aqueça as tortilhas, monte os tacos e finalize com abacaxi grelhado, cebola, coentro e limão."
-    ]
+    ],
+    "time": "5h",
+    "servings": 6,
+    "difficulty": "médio",
+    "note": "A receita nasceu da técnica de espeto vertical trazida por imigrantes libaneses. A carne de porco substituiu o cordeiro e o abacaxi coroa o espeto."
   },
   {
     "slug": "us-gumbo",
@@ -90,6 +114,26 @@
       {
         "name": "Camarão",
         "amount": "400 g"
+      },
+      {
+        "name": "Quiabo",
+        "amount": "200 g"
+      },
+      {
+        "name": "Alho",
+        "amount": "4 dentes"
+      },
+      {
+        "name": "Folha de louro",
+        "amount": "2"
+      },
+      {
+        "name": "Tomilho",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Filé em pó (sassafrás)",
+        "amount": "1 colher (chá)"
       }
     ],
     "steps": [
@@ -97,7 +141,11 @@
       "Junte cebola, aipo e pimentão (a trindade) e refogue até amolecer.",
       "Acrescente a linguiça, o tempero e 1,5 litro de caldo e cozinhe por 1 hora.",
       "Ponha os camarões nos últimos 5 minutos e sirva sobre arroz branco."
-    ]
+    ],
+    "time": "2h",
+    "servings": 6,
+    "difficulty": "trabalhoso",
+    "note": "O roux escuro é o coração do prato. Mexa sem parar, porque se queimar uma vez só, o jeito é jogar fora e começar de novo."
   },
   {
     "slug": "cu-ropa-vieja",
@@ -140,6 +188,26 @@
       {
         "name": "Banana-da-terra frita",
         "amount": "pra acompanhar"
+      },
+      {
+        "name": "Vinho branco seco",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Folha de louro",
+        "amount": "2"
+      },
+      {
+        "name": "Orégano",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Pimentão vermelho",
+        "amount": "1"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1/2 colher (chá)"
       }
     ],
     "steps": [
@@ -147,7 +215,11 @@
       "Refogue cebola, alho e pimentão, junte o molho de tomate e o cominho.",
       "Misture a carne desfiada ao molho e cozinhe uns 20 minutos.",
       "Finalize com azeitonas e sirva com arroz branco, feijão-preto e banana frita."
-    ]
+    ],
+    "time": "2h30",
+    "servings": 6,
+    "difficulty": "médio",
+    "note": "O nome quer dizer 'roupa velha' por causa dos fiapos de carne desfiada, que lembram trapos coloridos no molho de tomate."
   },
   {
     "slug": "pe-ceviche",
@@ -190,6 +262,22 @@
       {
         "name": "Leche de tigre",
         "amount": "o próprio caldo do limão"
+      },
+      {
+        "name": "Alho",
+        "amount": "1 dente"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 colher (chá) ralado"
+      },
+      {
+        "name": "Milho tostado (canchita)",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Pimenta rocoto",
+        "amount": "1/2"
       }
     ],
     "steps": [
@@ -197,7 +285,11 @@
       "Bata o ají, o coentro, um pouco de peixe e o limão pra fazer a leche de tigre.",
       "Misture o peixe com sal e cubra com a leche de tigre. Deixe uns 5 minutos, não mais.",
       "Sirva na hora, com a cebola, o milho e a batata-doce ao lado."
-    ]
+    ],
+    "time": "30 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "O peixe só precisa de poucos minutos no limão. O caldo que sobra, a leche de tigre, costuma ser bebido num copinho depois."
   },
   {
     "slug": "co-ajiaco-santafereno",
@@ -240,6 +332,22 @@
       {
         "name": "Abacate",
         "amount": "1"
+      },
+      {
+        "name": "Batata criolla (pequena e amarela)",
+        "amount": "300 g"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "1 maço"
+      },
+      {
+        "name": "Coentro",
+        "amount": "1 punhado"
       }
     ],
     "steps": [
@@ -247,7 +355,11 @@
       "Tire o frango, desfie e reserve.",
       "Junte o milho, as guascas e as batatas firmes e cozinhe até o caldo engrossar.",
       "Sirva com o frango desfiado e, à parte, creme de leite, alcaparras e abacate."
-    ]
+    ],
+    "time": "1h30",
+    "servings": 6,
+    "difficulty": "médio",
+    "note": "São três tipos de batata: uma desmancha e engrossa o caldo, outra fica firme e a pequena e amarela desmancha pouco. A guasca é a erva que dá o gosto único."
   },
   {
     "slug": "ar-empanadas-de-carne",
@@ -290,6 +402,22 @@
       {
         "name": "Massa de empanada",
         "amount": "12 discos"
+      },
+      {
+        "name": "Banha de porco",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Pimenta caiena",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Açúcar",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Ovo batido",
+        "amount": "1 pra pincelar"
       }
     ],
     "steps": [
@@ -297,7 +425,11 @@
       "Cozinhe pouco, só pra a carne perder a cor, e deixe esfriar. Misture a cebolinha.",
       "Coloque o recheio nos discos com ovo cozido picado e azeitona, e feche com o repulgue (as dobrinhas).",
       "Asse a 220 °C por 20 minutos, até dourar."
-    ]
+    ],
+    "time": "1h30",
+    "servings": 6,
+    "difficulty": "médio",
+    "note": "O repulgue, aquela borda trançada, ajuda a identificar o recheio: cada região e cada família tem seu desenho, então ele serve como assinatura."
   },
   {
     "slug": "br-feijoada",
@@ -340,6 +472,22 @@
       {
         "name": "Farofa, couve e laranja",
         "amount": "pra acompanhar"
+      },
+      {
+        "name": "Paio",
+        "amount": "200 g"
+      },
+      {
+        "name": "Bacon",
+        "amount": "150 g"
+      },
+      {
+        "name": "Orelha de porco salgada",
+        "amount": "1"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1 colher (chá)"
       }
     ],
     "steps": [
@@ -347,7 +495,11 @@
       "Cozinhe o feijão com louro e as carnes mais duras (carne-seca e costelinha) até começar a amaciar.",
       "Refogue a cebola e o alho com a linguiça e junte à panela. Cozinhe mais uma hora, até o caldo ficar grosso.",
       "Sirva com arroz, couve refogada, farofa e laranja pra ajudar na digestão."
-    ]
+    ],
+    "time": "3h",
+    "servings": 8,
+    "difficulty": "trabalhoso",
+    "note": "Feijoada de verdade pede paciência: o caldo precisa ficar grosso e escuro. Costuma ser o prato de sábado ao meio-dia."
   },
   {
     "slug": "ca-batata-frita-com-queijo-e-molho-de-carne",
@@ -386,6 +538,22 @@
       {
         "name": "Vinagre",
         "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Molho inglês",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Alho em pó",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Caldo de frango",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1/2 ralada"
       }
     ],
     "steps": [
@@ -393,7 +561,11 @@
       "Faça o molho derretendo manteiga e mexendo a farinha, depois o caldo.",
       "Cozinhe até engrossar e tempere.",
       "Cubra as batatas com o queijo e despeje o molho quente."
-    ]
+    ],
+    "time": "40 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "O queijo fresco range quando mastigado e só amolece um pouco com o molho quente. Por isso o molho tem que ir fervendo à mesa."
   },
   {
     "slug": "jm-frango-temperado-na-brasa",
@@ -432,6 +604,22 @@
       {
         "name": "Limão",
         "amount": "2"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 colher (sopa) ralado"
+      },
+      {
+        "name": "Açúcar mascavo",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Noz-moscada",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Canela",
+        "amount": "1/2 colher (chá)"
       }
     ],
     "steps": [
@@ -439,7 +627,11 @@
       "Marine o frango por pelo menos 4 horas.",
       "Grelhe devagar em fogo baixo, virando.",
       "Sirva com arroz e feijão."
-    ]
+    ],
+    "time": "5h",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "A marinada ganha sabor com a noite na geladeira. Tradicionalmente o frango é defumado sobre lenha de pimenta-gorda (a árvore do allspice)."
   },
   {
     "slug": "do-arroz-feijao-e-carne-desfiada",
@@ -478,6 +670,22 @@
       {
         "name": "Banana-da-terra frita",
         "amount": "2"
+      },
+      {
+        "name": "Molho de tomate",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Folhas de culantro (coentro largo)",
+        "amount": "4"
+      },
+      {
+        "name": "Vinagre",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Azeitonas",
+        "amount": "1/4 de xícara"
       }
     ],
     "steps": [
@@ -485,7 +693,11 @@
       "Cozinhe a carne com cebola, alho e orégano até desfiar.",
       "Cozinhe o arroz.",
       "Sirva os três juntos com a banana frita."
-    ]
+    ],
+    "time": "2h",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O trio de arroz branco, feijão e carne tem nome de bandeira por causa das cores. Cada um é preparado em separado, depois é só montar."
   },
   {
     "slug": "ht-arroz-de-feijao-preto-com-legumes",
@@ -524,6 +736,22 @@
       {
         "name": "Frango frito",
         "amount": "800 g"
+      },
+      {
+        "name": "Tomilho",
+        "amount": "1 ramo"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "3"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Pimenta-da-jamaica",
+        "amount": "1 colher (chá)"
       }
     ],
     "steps": [
@@ -531,7 +759,11 @@
       "Use esse caldo pra cozinhar o arroz com cebola e cravo.",
       "Frite o frango temperado.",
       "Sirva o arroz escuro com o frango e molho de pimenta."
-    ]
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O cogumelo seco dá ao arroz a cor preta e um gosto de terra profundo. A água do cozimento é o que tinge o prato."
   },
   {
     "slug": "gt-cozido-de-carne-e-verduras",
@@ -570,6 +802,22 @@
       {
         "name": "Arroz branco",
         "amount": "para acompanhar"
+      },
+      {
+        "name": "Abóbora",
+        "amount": "200 g"
+      },
+      {
+        "name": "Coentro",
+        "amount": "1 maço"
+      },
+      {
+        "name": "Hortelã",
+        "amount": "3 ramos"
+      },
+      {
+        "name": "Tortilhas de milho",
+        "amount": "8"
       }
     ],
     "steps": [
@@ -577,7 +825,11 @@
       "Acrescente os legumes duros.",
       "Junte vagem, milho e repolho.",
       "Sirva em prato fundo com arroz."
-    ]
+    ],
+    "time": "2h",
+    "servings": 6,
+    "difficulty": "fácil",
+    "note": "Esse caldo grosso de carne e verduras costuma ir à mesa com tortilha e limão pra espremer por cima. A hortelã dá o frescor."
   },
   {
     "slug": "cr-prato-do-dia-com-arroz-feijao-e-ovo",
@@ -616,6 +868,22 @@
       {
         "name": "Molho de pimenta",
         "amount": "a gosto"
+      },
+      {
+        "name": "Molho inglês-estilo local (Salsa Lizano)",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Queijo fresco",
+        "amount": "100 g"
+      },
+      {
+        "name": "Creme azedo (natilla)",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "2"
       }
     ],
     "steps": [
@@ -623,7 +891,11 @@
       "Faça o arroz soltinho e misture ao feijão.",
       "Frite as bananas até caramelizarem.",
       "Sirva com ovo frito e molho."
-    ]
+    ],
+    "time": "50 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "O café da manhã típico mistura arroz e feijão de ontem na frigideira. O molho industrial de cor escura é praticamente obrigatório."
   },
   {
     "slug": "sv-tortilha-grossa-recheada",
@@ -662,6 +934,22 @@
       {
         "name": "Molho de tomate",
         "amount": "1 xícara"
+      },
+      {
+        "name": "Loroco (flor comestível)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Cenoura ralada",
+        "amount": "1"
+      },
+      {
+        "name": "Orégano seco",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Vinagre",
+        "amount": "1/4 de xícara"
       }
     ],
     "steps": [
@@ -669,7 +957,11 @@
       "Abra bolinhos, recheie com queijo, feijão e torresmo e feche.",
       "Achate e doure em chapa quente.",
       "Sirva com repolho em conserva e molho."
-    ]
+    ],
+    "time": "1h",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Molhe as mãos num pouco de água e óleo pra a massa não grudar. O repolho em conserva com orégano se chama curtido."
   },
   {
     "slug": "pa-sopa-grossa-de-frango",
@@ -708,6 +1000,22 @@
       {
         "name": "Orégano",
         "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Inhame",
+        "amount": "300 g"
+      },
+      {
+        "name": "Culantro (coentro largo)",
+        "amount": "4 folhas"
+      },
+      {
+        "name": "Abóbora",
+        "amount": "200 g"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1/2 colher (chá)"
       }
     ],
     "steps": [
@@ -715,7 +1023,11 @@
       "Junte as raízes e o milho.",
       "Cozinhe até espessar.",
       "Finalize com coentro."
-    ]
+    ],
+    "time": "1h30",
+    "servings": 6,
+    "difficulty": "fácil",
+    "note": "A raiz mais amilácea desmancha e engrossa o caldo. Costuma ser servido de segunda a domingo, pra curar tudo, até ressaca."
   },
   {
     "slug": "cl-pastelao-de-milho-com-carne",
@@ -754,6 +1066,22 @@
       {
         "name": "Cominho",
         "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Peito de frango",
+        "amount": "300 g cozido e desfiado"
+      },
+      {
+        "name": "Açúcar",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Páprica",
+        "amount": "1 colher (chá)"
       }
     ],
     "steps": [
@@ -761,7 +1089,11 @@
       "Refogue a carne com cebola e cominho.",
       "Monte uma travessa com carne, ovo, azeitona e passas.",
       "Cubra com o creme de milho, polvilhe açúcar e asse até dourar."
-    ]
+    ],
+    "time": "1h30",
+    "servings": 6,
+    "difficulty": "médio",
+    "note": "A cobertura leva açúcar por cima, que caramelisa no forno e dá um contraste doce com o recheio salgado. Costuma ser servido em travessinhas de barro."
   },
   {
     "slug": "uy-sanduiche-de-bife-com-tudo",
@@ -800,6 +1132,22 @@
       {
         "name": "Maionese",
         "amount": "a gosto"
+      },
+      {
+        "name": "Bacon",
+        "amount": "4 fatias"
+      },
+      {
+        "name": "Azeitonas verdes",
+        "amount": "1/4 de xícara"
+      },
+      {
+        "name": "Pimentão vermelho assado",
+        "amount": "1"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "1 colher (sopa)"
       }
     ],
     "steps": [
@@ -807,7 +1155,11 @@
       "Frite os ovos e aqueça o presunto.",
       "Monte no pão: maionese, alface, tomate, bife, presunto, queijo e ovo.",
       "Aperte e sirva."
-    ]
+    ],
+    "time": "35 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Esse sanduíche leva tantos recheios que a gente costuma comer de garfo e faca. O nome quer dizer 'cabritinho', mesmo sem cabrito algum."
   },
   {
     "slug": "py-torta-de-milho-e-queijo",
@@ -846,6 +1198,18 @@
       {
         "name": "Sementes de anis",
         "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Queijo meia-cura ralado",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1/2 colher (chá)"
       }
     ],
     "steps": [
@@ -853,7 +1217,11 @@
       "Misture com fubá, ovos, leite e sal.",
       "Junte o queijo em cubos.",
       "Asse até dourar."
-    ]
+    ],
+    "time": "1h10",
+    "servings": 6,
+    "difficulty": "fácil",
+    "note": "Apesar do nome 'sopa', é um bolo salgado e firme. Reza a lenda que nasceu de um acidente quando uma sopa engrossou demais no forno."
   },
   {
     "slug": "bo-salgado-assado-com-recheio-caldoso",
@@ -892,6 +1260,26 @@
       {
         "name": "Caldo com pimenta",
         "amount": "1 xícara"
+      },
+      {
+        "name": "Pimenta amarela (ají amarillo)",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Gelatina sem sabor",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Açúcar",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Cominho",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "1 maço"
       }
     ],
     "steps": [
@@ -899,7 +1287,11 @@
       "Cozinhe a carne com o caldo e os temperos até ficar bem caldoso e deixe gelar.",
       "Recheie, feche com pregas.",
       "Asse até dourar."
-    ]
+    ],
+    "time": "3h",
+    "servings": 6,
+    "difficulty": "trabalhoso",
+    "note": "O truque do caldo que não escorre é a gelatina: o recheio fica sólido gelado e derrete no forno. Morda com cuidado, pois sai muito caldo."
   },
   {
     "slug": "ve-pao-de-milho-recheado",
@@ -938,6 +1330,22 @@
       {
         "name": "Banana-da-terra frita",
         "amount": "1"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Maionese",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Coentro",
+        "amount": "1/4 de xícara"
+      },
+      {
+        "name": "Queijo amarelo ralado",
+        "amount": "100 g"
       }
     ],
     "steps": [
@@ -945,7 +1353,11 @@
       "Modele bolinhos achatados e doure na chapa.",
       "Termine no forno até abrirem.",
       "Recheie com carne, queijo, feijão e abacate."
-    ]
+    ],
+    "time": "50 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "A massa é feita de farinha de milho pré-cozida, o que facilita muito. Abra o pão ainda quente pra rechear."
   },
   {
     "slug": "ni-arroz-com-feijao-misturados",
@@ -984,6 +1396,22 @@
       {
         "name": "Carne assada",
         "amount": "600 g"
+      },
+      {
+        "name": "Repolho em conserva",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Creme azedo",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Coentro",
+        "amount": "1 punhado"
+      },
+      {
+        "name": "Molho de tomate",
+        "amount": "1/2 xícara"
       }
     ],
     "steps": [
@@ -991,7 +1419,11 @@
       "Refogue cebola, pimentão e alho e junte o arroz e o feijão.",
       "Frite as bananas e o queijo.",
       "Sirva tudo com a carne assada."
-    ]
+    ],
+    "time": "1h20",
+    "servings": 6,
+    "difficulty": "médio",
+    "note": "A mistura é refogada junta e o feijão vai com o caldo, que dá cor e sabor ao arroz. Conhecido como o prato nacional."
   },
   {
     "slug": "hn-tortilha-de-milho-com-feijao-e-queijo",
@@ -1030,6 +1462,22 @@
       {
         "name": "Repolho picado",
         "amount": "1 xícara"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Ovo mexido",
+        "amount": "2"
+      },
+      {
+        "name": "Pimenta curtida",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Coentro",
+        "amount": "1 punhado"
       }
     ],
     "steps": [
@@ -1037,6 +1485,906 @@
       "Doure na chapa.",
       "Recheie com feijão, queijo e carne.",
       "Sirva com creme, abacate e repolho."
-    ]
+    ],
+    "time": "45 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Esse lanche é vendido em barracas em quase toda esquina, geralmente com o feijão refogado numa colher grande."
+  },
+  {
+    "slug": "ag-ducana",
+    "country": "AG",
+    "dish": "Ducana",
+    "region": "na-caribe",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Açúcar",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Essência de baunilha",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Canela em pó",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Noz-moscada",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Coco fresco ralado",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Batata-doce",
+        "amount": "700 g, ralada"
+      },
+      {
+        "name": "Passas",
+        "amount": "1/4 de xícara"
+      },
+      {
+        "name": "Folhas de bananeira (ou papel-alumínio)",
+        "amount": "8 pedaços"
+      },
+      {
+        "name": "Gengibre ralado",
+        "amount": "1 colher (chá)"
+      }
+    ],
+    "steps": [
+      "Rale a batata-doce na parte fina do ralador e escorra o excesso de líquido.",
+      "Misture a batata, o coco, o açúcar, a farinha, o sal, as especiarias, o gengibre, a baunilha e as passas até formar uma massa grossa.",
+      "Passe as folhas de bananeira rapidamente na chama para ficarem macias e corte em quadrados.",
+      "Coloque 3 colheres de massa no centro de cada folha e feche como um pacote, amarrando com barbante.",
+      "Cozinhe em água fervente por 1 hora e sirva morno."
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "É um bolinho cozido no vapor da folha, que costuma ir à mesa com peixe salgado refogado. Doce e salgado no mesmo prato."
+  },
+  {
+    "slug": "bs-conch-salad",
+    "country": "BS",
+    "dish": "Conch salad",
+    "region": "na-caribe",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 média"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2 maduros"
+      },
+      {
+        "name": "Pimentão verde",
+        "amount": "1"
+      },
+      {
+        "name": "Pimenta-de-bode",
+        "amount": "1 pequena, sem sementes"
+      },
+      {
+        "name": "Suco de limão",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Suco de laranja azeda (ou laranja com limão)",
+        "amount": "1/4 de xícara"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Aipo",
+        "amount": "1 talo (opcional)"
+      },
+      {
+        "name": "Carne de concha-rainha (conch) fresca ou polvo cozido",
+        "amount": "500 g"
+      },
+      {
+        "name": "Coentro fresco",
+        "amount": "1 punhado"
+      }
+    ],
+    "steps": [
+      "Limpe a concha, tire a pele escura e bata levemente para amaciar. Corte em cubinhos pequenos.",
+      "Pique a cebola, o tomate, o pimentão e o aipo em cubos do mesmo tamanho.",
+      "Misture tudo numa tigela, junte a pimenta bem picada e tempere com sal e pimenta-do-reino.",
+      "Regue com o suco de limão e de laranja azeda e misture bem.",
+      "Deixe repousar 15 minutos na geladeira e sirva logo."
+    ],
+    "time": "30 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "A concha é curtida no suco cítrico, como num ceviche, e deve ser servida bem fresca, preparada na hora."
+  },
+  {
+    "slug": "bb-cou-cou-com-peixe-voador",
+    "country": "BB",
+    "dish": "Cou-cou com peixe-voador",
+    "region": "na-caribe",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Água",
+        "amount": "4 xícaras"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 grande"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Limão",
+        "amount": "1"
+      },
+      {
+        "name": "Tomilho",
+        "amount": "3 ramos"
+      },
+      {
+        "name": "Pimentão verde",
+        "amount": "1"
+      },
+      {
+        "name": "Pimenta-de-bode",
+        "amount": "1 pequena"
+      },
+      {
+        "name": "Quiabo",
+        "amount": "8 unidades"
+      },
+      {
+        "name": "Fubá fino de milho",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Filés de peixe-voador (ou peixe branco firme)",
+        "amount": "600 g"
+      },
+      {
+        "name": "Mostarda amarela",
+        "amount": "1 colher (sopa)"
+      }
+    ],
+    "steps": [
+      "Tempere o peixe com sal, limão, tomilho e a mostarda e deixe por 30 minutos.",
+      "Refogue a cebola, o pimentão, o tomate e a pimenta com a manteiga e adicione 1 xícara de água. Cozinhe os filés nesse molho por 10 minutos e reserve.",
+      "Ferva o quiabo em fatias com 3 xícaras de água e sal por 10 minutos.",
+      "Misture o fubá com água fria e junte ao quiabo, mexendo vigorosamente com um pau de cou-cou ou colher de pau por 8 a 10 minutos, até ficar liso.",
+      "Molde o cou-cou em tigela untada e vire no prato. Sirva com o peixe e o molho por cima."
+    ],
+    "time": "1h",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O cou-cou é fubá com quiabo mexido até ficar liso. O peixe de aparência de pássaro em voo é quem vem ao lado."
+  },
+  {
+    "slug": "bz-rice-and-beans-com-stew-chicken",
+    "country": "BZ",
+    "dish": "Rice and beans com stew chicken",
+    "region": "na-central",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Óleo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 grande"
+      },
+      {
+        "name": "Alho",
+        "amount": "4 dentes"
+      },
+      {
+        "name": "Arroz",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Feijão vermelho cozido",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Tomilho",
+        "amount": "3 ramos"
+      },
+      {
+        "name": "Recado vermelho (pasta de urucum)",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Vinagre",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Leite de coco",
+        "amount": "400 ml"
+      },
+      {
+        "name": "Pimenta habanero",
+        "amount": "1 inteira"
+      },
+      {
+        "name": "Coxa e sobrecoxa de frango",
+        "amount": "1 kg"
+      },
+      {
+        "name": "Açúcar queimado ou caramelo",
+        "amount": "1 colher (sopa)"
+      }
+    ],
+    "steps": [
+      "Tempere o frango com sal, alho, recado e vinagre e deixe marinar por 1 hora.",
+      "Faça um caramelo com o açúcar no óleo quente, junte o frango e doure.",
+      "Adicione a cebola, a água necessária para cobrir pela metade e cozinhe tampado por 35 minutos até o molho ficar marrom e grosso.",
+      "Numa outra panela, refogue o alho, junte o arroz, o feijão, o leite de coco, o tomilho, 2 xícaras de água, a habanero inteira e sal.",
+      "Cozinhe tampado em fogo baixo por 20 minutos e retire a pimenta. Sirva com o frango."
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Arroz cozido junto com feijão vermelho e leite de coco, acompanhando um frango guisado escuro. É o almoço de domingo."
+  },
+  {
+    "slug": "dm-sopa-de-callaloo",
+    "country": "DM",
+    "dish": "Sopa de callaloo",
+    "region": "na-caribe",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Água",
+        "amount": "1 litro"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 média"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Tomilho",
+        "amount": "2 ramos"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Pimenta-de-bode",
+        "amount": "1 inteira"
+      },
+      {
+        "name": "Abóbora",
+        "amount": "200 g em cubos"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Leite de coco",
+        "amount": "400 ml"
+      },
+      {
+        "name": "Folhas de taioba (ou espinafre)",
+        "amount": "2 maços grandes"
+      },
+      {
+        "name": "Caranguejo (ou carne de porco salgada)",
+        "amount": "400 g"
+      }
+    ],
+    "steps": [
+      "Lave as folhas de taioba, retire os talos grossos e pique. Se for usar taioba, cozinhe por pelo menos 15 minutos para eliminar a irritação.",
+      "Cozinhe o caranguejo (ou a carne salgada dessalgada) na água com a cebola, o alho e o tomilho por 20 minutos.",
+      "Junte a abóbora, a pimenta inteira, a cebolinha e as folhas e cozinhe por 20 minutos.",
+      "Adicione o leite de coco, sal e pimenta-do-reino e cozinhe por mais 10 minutos.",
+      "Retire a pimenta, bata a sopa no liquidificador até ficar cremosa e volte à panela para aquecer."
+    ],
+    "time": "1h",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "É uma sopa verde e cremosa de folhas, leite de coco e caranguejo. Retire a pimenta inteira antes de bater para não pesar na ardência."
+  },
+  {
+    "slug": "gd-oil-down",
+    "country": "GD",
+    "dish": "Oil down",
+    "region": "na-caribe",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Água",
+        "amount": "3 xícaras"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 grande"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Tomilho",
+        "amount": "4 ramos"
+      },
+      {
+        "name": "Cúrcuma",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Pimenta-de-bode",
+        "amount": "1 inteira"
+      },
+      {
+        "name": "Leite de coco",
+        "amount": "800 ml"
+      },
+      {
+        "name": "Folhas de taioba (ou espinafre)",
+        "amount": "1 maço grande"
+      },
+      {
+        "name": "Fruta-pão madura firme",
+        "amount": "1 grande, em pedaços"
+      },
+      {
+        "name": "Coxa e sobrecoxa de frango",
+        "amount": "800 g"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "1 xícara, para bolinhos"
+      }
+    ],
+    "steps": [
+      "Tempere o frango com sal, alho e tomilho. Descasque e corte a fruta-pão em pedaços.",
+      "Faça bolinhos de massa misturando a farinha, sal e água, e modele em rolinhos.",
+      "Numa panela larga, disponha o frango, a cebola, a cebolinha, a pimenta e a cúrcuma, depois a fruta-pão e os bolinhos, e cubra com as folhas.",
+      "Despeje o leite de coco e a água, tampe e cozinhe em fogo baixo por 50 minutos, sem mexer.",
+      "Quando o líquido secar e sobrar só o óleo do coco no fundo, está pronto. Sirva direto da panela."
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O nome vem de o leite de coco ferver até secar e deixar só o óleo, que cozinha tudo por baixo. Um dos jeitos mais famosos de usar fruta-pão."
+  },
+  {
+    "slug": "lc-green-fig-com-bacalhau",
+    "country": "LC",
+    "dish": "Green fig com bacalhau",
+    "region": "na-caribe",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Óleo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 grande"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Pimentão verde",
+        "amount": "1"
+      },
+      {
+        "name": "Tomilho",
+        "amount": "3 ramos"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "1/4 de xícara"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Banha ou manteiga",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Pimenta-de-bode",
+        "amount": "1 pequena"
+      },
+      {
+        "name": "Banana-prata verde",
+        "amount": "8"
+      },
+      {
+        "name": "Bacalhau dessalgado",
+        "amount": "500 g"
+      }
+    ],
+    "steps": [
+      "Cozinhe as bananas verdes com casca em água por 20 minutos, até ficarem macias. Descasque e corte em rodelas grossas.",
+      "Escalde o bacalhau, retire pele e espinhas e desfie.",
+      "Refogue a cebola, o alho, o pimentão e o tomate no óleo até desmancharem.",
+      "Junte o bacalhau, o tomilho, a cebolinha, a pimenta e cozinhe por 10 minutos.",
+      "Sirva as bananas com o bacalhau refogado por cima."
+    ],
+    "time": "50 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "O nome engana, porque é banana verde cozida, sem nada de figo. Com bacalhau refogado vira café da manhã e almoço por lá."
+  },
+  {
+    "slug": "kn-goat-water",
+    "country": "KN",
+    "dish": "Goat water",
+    "region": "na-caribe",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Água",
+        "amount": "2 litros"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2 médias"
+      },
+      {
+        "name": "Tomate",
+        "amount": "3"
+      },
+      {
+        "name": "Aipo",
+        "amount": "1 talo"
+      },
+      {
+        "name": "Cravo-da-índia",
+        "amount": "6"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Pimenta-de-bode",
+        "amount": "1 inteira"
+      },
+      {
+        "name": "Mamão verde",
+        "amount": "1/2, em cubos"
+      },
+      {
+        "name": "Cabrito com osso",
+        "amount": "1 kg"
+      },
+      {
+        "name": "Fruta-pão (ou batata)",
+        "amount": "2 xícaras em cubos"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "1 xícara, para bolinhos"
+      }
+    ],
+    "steps": [
+      "Doure o cabrito em panela de pressão com um pouco de óleo.",
+      "Junte água, a cebola, o aipo, os tomates picados, o cravo, a pimenta inteira, sal e pimenta-do-reino e cozinhe por 40 minutos.",
+      "Adicione o mamão verde, a fruta-pão e os bolinhos de farinha com água e sal.",
+      "Cozinhe por 20 minutos, até o caldo engrossar e a carne soltar do osso.",
+      "Retire a pimenta, acerte o sal e sirva em tigelas fundas."
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "É um ensopado grosso de cabrito, no ponto de tigela fundamente temperada. O mamão verde ajuda a amaciar a carne e engrossa o caldo."
+  },
+  {
+    "slug": "vc-fruta-pao-assada-com-peixe-frito",
+    "country": "VC",
+    "dish": "Fruta-pão assada com peixe frito",
+    "region": "na-caribe",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Óleo",
+        "amount": "1 xícara, para fritar"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Limão",
+        "amount": "2"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "1/4 de xícara"
+      },
+      {
+        "name": "Tomilho",
+        "amount": "2 ramos"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Pimenta-de-bode",
+        "amount": "1 pequena"
+      },
+      {
+        "name": "Fruta-pão madura firme",
+        "amount": "1 média"
+      },
+      {
+        "name": "Xaréu em postas",
+        "amount": "800 g"
+      }
+    ],
+    "steps": [
+      "Tempere o peixe com sal, suco de limão, alho amassado, tomilho e pimenta e deixe por 30 minutos.",
+      "Asse a fruta-pão inteira, com a casca, no forno a 220 °C por cerca de 1 hora, virando a cada 20 minutos, até a casca ficar preta e o miolo macio.",
+      "Passe o peixe na farinha e frite em óleo quente até dourar dos dois lados.",
+      "Refogue rapidamente a cebola e a cebolinha com a pimenta e um fio de limão.",
+      "Descasque a fruta-pão, corte em fatias grossas e sirva com o peixe e o refogado por cima."
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "A fruta-pão assada vira um acompanhamento defumado com miolo macio como pão. Com o xaréu frito, é o prato mais emblemático da ilha."
+  },
+  {
+    "slug": "tt-doubles",
+    "country": "TT",
+    "dish": "Doubles",
+    "region": "na-caribe",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "3 xícaras"
+      },
+      {
+        "name": "Açúcar",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Fermento biológico seco",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cúrcuma",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Água morna",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Óleo para fritar",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 pequena"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Cominho em pó",
+        "amount": "2 colheres (chá)"
+      },
+      {
+        "name": "Curry em pó",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Pimenta-de-bode",
+        "amount": "1 pequena"
+      },
+      {
+        "name": "Grão-de-bico cozido",
+        "amount": "3 xícaras"
+      },
+      {
+        "name": "Coentro-de-caboclo (chadon beni) picado",
+        "amount": "2 colheres (sopa)"
+      }
+    ],
+    "steps": [
+      "Misture a farinha, o sal, o açúcar, o fermento e a cúrcuma. Junte a água morna e sove até uma massa macia. Deixe crescer por 1 hora.",
+      "Refogue a cebola e o alho picados, junte o curry com um pouco de água e o cominho e mexa até secar.",
+      "Adicione o grão-de-bico, água para cobrir e cozinhe até quase desmanchar. Tempere com sal e a pimenta picada.",
+      "Divida a massa em bolinhas, unte as mãos com óleo e achate em discos finos.",
+      "Frite cada disco no óleo quente por 30 segundos de cada lado, até inchar e dourar.",
+      "Monte dois discos para cada porção, recheie com o grão-de-bico e finalize com o coentro-de-caboclo e molho de pimenta."
+    ],
+    "time": "2h",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O nome vem de serem dois pães macios por pedido, preenchidos com grão-de-bico curry. É comida de rua, geralmente do café da manhã."
+  },
+  {
+    "slug": "ec-encebollado",
+    "country": "EC",
+    "dish": "Encebollado",
+    "region": "sa-andes",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Óleo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Cebola roxa",
+        "amount": "2 grandes"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Suco de limão",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Cominho em pó",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Coentro picado",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Mandioca descascada",
+        "amount": "600 g em pedaços grandes"
+      },
+      {
+        "name": "Atum fresco (albacora) em postas",
+        "amount": "600 g"
+      },
+      {
+        "name": "Água",
+        "amount": "1,5 litro"
+      },
+      {
+        "name": "Chifles ou banana-da-terra frita",
+        "amount": "para acompanhar"
+      }
+    ],
+    "steps": [
+      "Fatie a cebola roxa bem fino e deixe de molho no suco de limão com sal e coentro por 30 minutos, para o curtido.",
+      "Cozinhe a mandioca em água com sal até ficar macia. Retire e reserve.",
+      "Refogue um pouco de cebola, o alho, o tomate picado e o cominho no óleo e junte a água. Ferva.",
+      "Coloque o atum no caldo, cozinhe por 10 minutos e retire os pedaços para desfiar. Volte o peixe ao caldo.",
+      "Sirva o caldo em tigelas com mandioca, o curtido de cebola por cima e chifles ao lado."
+    ],
+    "time": "1h",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Sopa de atum e mandioca que a fama diz ser remédio pra ressaca. Vem sempre com cebola curtida no limão por cima."
+  },
+  {
+    "slug": "gy-pepperpot",
+    "country": "GY",
+    "dish": "Pepperpot",
+    "region": "sa-brasil",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Água",
+        "amount": "1,5 litro"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2 médias"
+      },
+      {
+        "name": "Alho",
+        "amount": "4 dentes"
+      },
+      {
+        "name": "Açúcar mascavo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Canela em pau",
+        "amount": "2"
+      },
+      {
+        "name": "Cravo-da-índia",
+        "amount": "4"
+      },
+      {
+        "name": "Tomilho",
+        "amount": "4 ramos"
+      },
+      {
+        "name": "Pimenta-de-bode ou pimenta-dedo-de-moça",
+        "amount": "2"
+      },
+      {
+        "name": "Cassareep (suco de mandioca brava reduzido)",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Carne de boi (peito e rabada)",
+        "amount": "1 kg"
+      },
+      {
+        "name": "Carne de porco salgada",
+        "amount": "300 g dessalgada"
+      }
+    ],
+    "steps": [
+      "Dessalgue a carne de porco e corte tudo em cubos grandes.",
+      "Coloque as carnes, a cebola, o alho, as pimentas inteiras, a canela e o cravo numa panela, cubra com água e cozinhe por 1 hora.",
+      "Junte o cassareep, o açúcar mascavo, o tomilho e sal. Misture bem.",
+      "Cozinhe em fogo baixo por mais 1h30, até a carne soltar do osso e o molho ficar escuro e brilhante.",
+      "Esfrie e volte ao fogo no dia seguinte antes de servir com pão."
+    ],
+    "time": "3h",
+    "servings": 4,
+    "difficulty": "trabalhoso",
+    "note": "O cassareep vem do mesmo caldo de mandioca brava que gera o tucupi, só que fervido e adoçado. Ele é conservante, e por isso o ensopado pode ser reaquecido por dias."
+  },
+  {
+    "slug": "sr-pom",
+    "country": "SR",
+    "dish": "Pom",
+    "region": "sa-brasil",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Óleo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 grande"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Aipo",
+        "amount": "1 talo"
+      },
+      {
+        "name": "Pimenta-de-bode",
+        "amount": "1 pequena"
+      },
+      {
+        "name": "Tomilho",
+        "amount": "2 ramos"
+      },
+      {
+        "name": "Suco de laranja",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Suco de limão",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Coxa e sobrecoxa de frango",
+        "amount": "1 kg"
+      },
+      {
+        "name": "Pomtajer (ou inhame grande)",
+        "amount": "1 kg, ralado"
+      },
+      {
+        "name": "Margarina ou manteiga",
+        "amount": "3 colheres (sopa)"
+      }
+    ],
+    "steps": [
+      "Tempere o frango com sal, alho, limão e pimenta e deixe por 1 hora.",
+      "Doure o frango no óleo, junte a cebola, o aipo e o tomate e refogue.",
+      "Cubra com um pouco de água e cozinhe por 25 minutos até o frango ficar macio.",
+      "Misture a raiz ralada com o suco de laranja, a manteiga e sal. Faça camadas na travessa com o frango e o molho.",
+      "Cubra com a massa restante e asse a 180 °C por cerca de 1h30, até dourar."
+    ],
+    "time": "2h30",
+    "servings": 4,
+    "difficulty": "trabalhoso",
+    "note": "Frango com raiz ralada e cítricos, assado até dourar por cima, reunindo influências de várias origens."
   }
 ]

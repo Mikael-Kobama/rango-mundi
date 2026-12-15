@@ -3,13 +3,16 @@ import type { Hemisphere } from "./geo-views";
 import { today } from "./daily";
 import type { RecipeRepository } from "./recipes/repository";
 
-export const MAX_LIVES = 7;
+export const MAX_LIVES = 9;
 export const START_CLUES = 2; // ingredientes no começo
-const MAX_CLUES = 8; // 2 + 6 vidas perdidas (a sétima encerra o jogo)
-const HEMISPHERE_AT = 3; // vidas perdidas pra liberar o hemisfério
-const REGION_AT = 5; // vidas perdidas pra liberar a região
+// 2 do começo + 1 por vida perdida (8 erros) + 1 de bônus na última vida (ela libera 2 de uma vez)
+const MAX_CLUES = START_CLUES + (MAX_LIVES - 1) + 1;
+const HEMISPHERE_AT = 4; // vidas perdidas pra liberar o hemisfério
+const REGION_AT = 6; // vidas perdidas pra liberar a região
 
 const BY_A2 = new Map(COUNTRIES.map((c) => [c.a2, c]));
+// Só países soberanos valem como chute (os territórios aparecem no mapa, mas não entram na lista).
+const isGuessable = (a2: string) => BY_A2.get(a2)?.sovereign === true;
 
 export type Clues = {
   continent: Continent;
@@ -32,8 +35,17 @@ export type GameState = {
     dish: string;
     ingredients: { name: string; amount: string }[];
     steps: string[];
+    time: string;
+    servings: number;
+    difficulty: string;
+    note: string;
   };
 };
+
+/** Quantos ingredientes aparecem depois de `wrong` erros: +1 por erro, e +2 de uma vez na última vida. */
+export function cluesShown(wrong: number): number {
+  return Math.min(START_CLUES + wrong + (wrong >= MAX_LIVES - 1 ? 1 : 0), MAX_CLUES);
+}
 
 /**
  * O servidor não guarda nada: recebe a lista de chutes e refaz a partida do zero.
@@ -58,19 +70,19 @@ export async function play(
   for (const raw of list) {
     if (status !== "playing") break; // depois de ganhar/perder, o resto é ignorado
     const code = typeof raw === "string" ? raw.toUpperCase() : "";
-    if (!BY_A2.has(code) || accepted.includes(code)) continue; // inválido ou repetido: não custa vida
+    if (!isGuessable(code) || accepted.includes(code)) continue; // inválido ou repetido: não custa vida
     accepted.push(code);
     if (code === recipe.country) status = "won";
     else if (++wrong >= MAX_LIVES) status = "lost";
   }
 
-  const shown = Math.min(START_CLUES + wrong, MAX_CLUES, recipe.ingredients.length);
+  const shown = Math.min(cluesShown(wrong), recipe.ingredients.length);
   const clues: Clues = {
     continent: answer.continent,
     ingredients: recipe.ingredients.slice(0, shown).map((i) => i.name),
   };
   // Se o jogo acabou, o mapa mostra tudo (a região e o hemisfério fazem parte da "revelação" final).
-  if (wrong >= HEMISPHERE_AT || status !== "playing") clues.hemisphere = answer.lat >= 0 ? "N" : "S";
+  if (wrong >= HEMISPHERE_AT || status !== "playing") clues.hemisphere = answer.equator ? "EQ" : answer.lat >= 0 ? "N" : "S";
   if (wrong >= REGION_AT || status !== "playing") clues.region = recipe.region;
 
   const state: GameState = { number, resetsAt, maxLives: MAX_LIVES, wrong, status, guesses: accepted, clues };
@@ -80,6 +92,10 @@ export async function play(
       dish: recipe.dish,
       ingredients: recipe.ingredients,
       steps: recipe.steps,
+      time: recipe.time,
+      servings: recipe.servings,
+      difficulty: recipe.difficulty,
+      note: recipe.note,
     };
   }
   return state;

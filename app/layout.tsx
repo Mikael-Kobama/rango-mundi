@@ -4,6 +4,7 @@ import "@fontsource-variable/fraunces/full.css";
 import "@fontsource-variable/dm-sans";
 import "@fontsource/caveat/500.css";
 import "@fontsource/caveat/700.css";
+import "flag-icons/css/flag-icons.min.css";
 import "./globals.css";
 
 export const metadata: Metadata = {

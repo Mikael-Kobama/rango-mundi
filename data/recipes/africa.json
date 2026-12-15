@@ -40,6 +40,22 @@
       {
         "name": "Coentro fresco",
         "amount": "1 punhado"
+      },
+      {
+        "name": "Gengibre em pó",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Alho",
+        "amount": "4 dentes"
+      },
+      {
+        "name": "Cúrcuma",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Salsinha",
+        "amount": "1 punhado"
       }
     ],
     "steps": [
@@ -47,7 +63,11 @@
       "Coloque tudo na tagine (ou numa panela grossa) com meio copo de água e cozinhe tampado em fogo baixo por 45 minutos.",
       "Junte o limão em conserva em pedaços e as azeitonas.",
       "Cozinhe mais 10 minutos até o molho ficar encorpado e finalize com coentro."
-    ]
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "A tagine de barro tem tampa cônica: o vapor sobe, condensa e escorre de volta, então a carne cozinha com pouquíssima água."
   },
   {
     "slug": "eg-koshari",
@@ -90,6 +110,22 @@
       {
         "name": "Cebola crocante",
         "amount": "3 cebolas fritas"
+      },
+      {
+        "name": "Alho",
+        "amount": "4 dentes"
+      },
+      {
+        "name": "Vinagre branco",
+        "amount": "1/4 de xícara"
+      },
+      {
+        "name": "Coentro em pó",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Pimenta calabresa",
+        "amount": "1 colher (chá)"
       }
     ],
     "steps": [
@@ -97,7 +133,11 @@
       "Cozinhe separadamente a lentilha, o arroz e o macarrão (use um pouco do óleo da cebola no arroz).",
       "Faça o molho de tomate com alho, cominho e um fio de vinagre.",
       "Monte em camadas: arroz, lentilha, macarrão, grão-de-bico, molho e a cebola crocante por cima."
-    ]
+    ],
+    "time": "1h30",
+    "servings": 6,
+    "difficulty": "médio",
+    "note": "É o prato de rua mais popular de sua terra: carboidrato sobre carboidrato, com molho picante e vinagrinho à parte pra cada um ajustar."
   },
   {
     "slug": "ng-jollof-rice",
@@ -140,6 +180,22 @@
       {
         "name": "Banana-da-terra frita",
         "amount": "pra acompanhar"
+      },
+      {
+        "name": "Pasta de tomate",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Tomilho",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Curry em pó",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Caldo de galinha",
+        "amount": "3 xícaras"
       }
     ],
     "steps": [
@@ -147,7 +203,11 @@
       "Refogue a cebola no óleo, junte o molho e deixe fritar até o óleo subir.",
       "Acrescente o arroz lavado, o louro, o sal e caldo quente até cobrir.",
       "Tampe bem, cozinhe em fogo baixo até secar e deixe pegar um leve queimado no fundo. É esse o gosto."
-    ]
+    ],
+    "time": "1h15",
+    "servings": 6,
+    "difficulty": "médio",
+    "note": "Cozinhar o molho até o óleo subir é o segredo. O fundo levemente queimado, chamado de 'party jollof', é o pedaço mais disputado da panela."
   },
   {
     "slug": "et-doro-wat",
@@ -190,6 +250,22 @@
       {
         "name": "Gengibre",
         "amount": "1 colher (sopa) ralado"
+      },
+      {
+        "name": "Suco de limão",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Vinho de mel (tej) ou vinho tinto",
+        "amount": "1/4 de xícara"
+      },
+      {
+        "name": "Cardamomo moído",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Páprica",
+        "amount": "1 colher (sopa)"
       }
     ],
     "steps": [
@@ -197,7 +273,11 @@
       "Junte a manteiga temperada, o alho, o gengibre e o berbere e refogue por 15 minutos.",
       "Coloque o frango e um pouco de água e cozinhe até o molho ficar espesso e escuro.",
       "Adicione os ovos cozidos e sirva sobre a injera, comendo com as mãos."
-    ]
+    ],
+    "time": "2h",
+    "servings": 6,
+    "difficulty": "trabalhoso",
+    "note": "A cebola cozida sem óleo é a base do molho e leva bastante tempo. Tradicionalmente o prato é servido em festas e feriados, comido com injera."
   },
   {
     "slug": "za-bobotie",
@@ -240,6 +320,22 @@
       {
         "name": "Passas",
         "amount": "1/3 de xícara"
+      },
+      {
+        "name": "Ovos",
+        "amount": "2"
+      },
+      {
+        "name": "Cúrcuma",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Amêndoas laminadas",
+        "amount": "1/4 de xícara"
+      },
+      {
+        "name": "Vinagre de maçã",
+        "amount": "1 colher (sopa)"
       }
     ],
     "steps": [
@@ -247,7 +343,11 @@
       "Refogue a cebola, junte a carne, o curry, o chutney, as passas e o pão amassado.",
       "Passe pra um refratário e cubra com o creme feito de ovos batidos com o leite reservado.",
       "Espete as folhas de louro por cima e asse a 180 °C por 35 minutos, até firmar."
-    ]
+    ],
+    "time": "1h15",
+    "servings": 6,
+    "difficulty": "fácil",
+    "note": "A cobertura de ovo e leite assa até virar um creme firme e dourado. Costuma ir à mesa com arroz amarelo com passas e sambal de banana."
   },
   {
     "slug": "ao-muamba-de-galinha",
@@ -290,6 +390,22 @@
       {
         "name": "Funge (pirão de mandioca)",
         "amount": "pra acompanhar"
+      },
+      {
+        "name": "Abóbora",
+        "amount": "200 g"
+      },
+      {
+        "name": "Couve",
+        "amount": "1 maço"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Maxixe",
+        "amount": "100 g"
       }
     ],
     "steps": [
@@ -297,7 +413,11 @@
       "Refogue a cebola no óleo de palma, junte o frango e doure.",
       "Adicione o quiabo, o jindungo e um pouco de água e cozinhe tampado até o frango ficar macio.",
       "O molho deve ficar vermelho e encorpado. Sirva com funge."
-    ]
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "É considerado um dos pratos nacionais. O funge de mandioca ou de milho serve pra ensopar o molho vermelho de óleo de palma."
   },
   {
     "slug": "tn-ovo-cozido-em-molho-de-pimenta-e-tomate",
@@ -336,6 +456,22 @@
       {
         "name": "Alcaravia",
         "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cominho",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Páprica doce",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Coentro em pó",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Salsinha",
+        "amount": "1 punhado"
       }
     ],
     "steps": [
@@ -343,7 +479,11 @@
       "Junte tomate, pimentão, harissa e alcaravia e cozinhe até virar um molho espesso.",
       "Faça covinhas no molho e quebre os ovos dentro.",
       "Tampe e cozinhe até a clara firmar."
-    ]
+    ],
+    "time": "35 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Mexa pouco depois de quebrar os ovos pra gema ficar mole. Mergulhar pão no molho com a gema é a melhor parte."
   },
   {
     "slug": "dz-cuscuz-com-legumes-e-carne",
@@ -382,6 +522,22 @@
       {
         "name": "Ras el hanout (mistura de especiarias)",
         "amount": "2 colheres (chá)"
+      },
+      {
+        "name": "Nabo",
+        "amount": "2"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Cúrcuma",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Coentro fresco",
+        "amount": "1 punhado"
       }
     ],
     "steps": [
@@ -389,7 +545,11 @@
       "Acrescente cenoura, tomate e grão-de-bico e depois a abobrinha.",
       "Hidrate o cuscuz e cozinhe no vapor sobre o caldo.",
       "Sirva o cuscuz com a carne, os legumes e o caldo."
-    ]
+    ],
+    "time": "2h",
+    "servings": 6,
+    "difficulty": "trabalhoso",
+    "note": "O cuscuz de verdade é vaporizado duas ou três vezes sobre o caldo, soltando os grãos com as mãos entre cada vez. Aí fica leve e fofo."
   },
   {
     "slug": "sn-arroz-com-peixe-e-legumes",
@@ -428,6 +588,26 @@
       {
         "name": "Pimenta scotch bonnet",
         "amount": "1"
+      },
+      {
+        "name": "Alho",
+        "amount": "4 dentes"
+      },
+      {
+        "name": "Salsinha",
+        "amount": "1 maço"
+      },
+      {
+        "name": "Tamarindo (polpa)",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Berinjela",
+        "amount": "1"
+      },
+      {
+        "name": "Repolho",
+        "amount": "1/4"
       }
     ],
     "steps": [
@@ -435,7 +615,11 @@
       "Refogue cebola e pasta de tomate e junte água.",
       "Cozinhe os legumes no molho e retire quando macios.",
       "Cozinhe o arroz no mesmo molho e sirva com o peixe e os legumes."
-    ]
+    ],
+    "time": "1h30",
+    "servings": 6,
+    "difficulty": "médio",
+    "note": "O arroz é cozido no próprio molho do peixe, por isso fica vermelho e saboroso. O fundo dourado da panela é muito disputado."
   },
   {
     "slug": "gh-ensopado-de-tomate-com-arroz-de-festa",
@@ -474,6 +658,26 @@
       {
         "name": "Pimenta scotch bonnet",
         "amount": "1"
+      },
+      {
+        "name": "Tomilho",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Curry em pó",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Folha de louro",
+        "amount": "2"
+      },
+      {
+        "name": "Caldo de galinha",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Pimentão vermelho",
+        "amount": "2"
       }
     ],
     "steps": [
@@ -481,7 +685,11 @@
       "Refogue a pasta de tomate no óleo e junte o creme batido.",
       "Cozinhe até reduzir e ficar vermelho escuro.",
       "Misture o arroz e o frango dourado e termine de cozinhar no vapor."
-    ]
+    ],
+    "time": "1h20",
+    "servings": 6,
+    "difficulty": "médio",
+    "note": "Esse arroz de tomate é item obrigatório em casamentos e festas e rende discussões sobre qual vizinho faz o melhor."
   },
   {
     "slug": "ci-banana-da-terra-frita-com-molho-de-cebola",
@@ -520,6 +728,22 @@
       {
         "name": "Pimenta",
         "amount": "1"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 colher (sopa) ralado"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "1 maço"
+      },
+      {
+        "name": "Pimentão verde",
+        "amount": "1"
       }
     ],
     "steps": [
@@ -527,7 +751,11 @@
       "Refogue cebola e tomate com pimenta e limão.",
       "Grelhe o peixe com sal.",
       "Sirva tudo junto."
-    ]
+    ],
+    "time": "40 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Use bananas bem maduras, com a casca quase preta, pra frita ficar doce e caramelizada por fora. Quase todo mundo come na rua, em pratinho de papel."
   },
   {
     "slug": "cm-ensopado-de-folhas-com-amendoim",
@@ -566,6 +794,22 @@
       {
         "name": "Camarão seco",
         "amount": "1/2 xícara"
+      },
+      {
+        "name": "Peixe defumado",
+        "amount": "1"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 colher (sopa) ralado"
+      },
+      {
+        "name": "Pimenta-malagueta",
+        "amount": "1"
+      },
+      {
+        "name": "Caldo de carne",
+        "amount": "1 cubo"
       }
     ],
     "steps": [
@@ -573,7 +817,11 @@
       "Lave e pique as folhas e refogue no óleo.",
       "Junte o amendoim dissolvido no caldo da carne.",
       "Acrescente o camarão seco e cozinhe 20 minutos."
-    ]
+    ],
+    "time": "1h30",
+    "servings": 6,
+    "difficulty": "médio",
+    "note": "As folhas amargas precisam ser lavadas e espremidas várias vezes antes de cozinhar. Isso tira o excesso de amargor e deixa o prato equilibrado."
   },
   {
     "slug": "tz-churrasco-de-carne-com-banana-verde",
@@ -612,6 +860,22 @@
       {
         "name": "Leite de coco",
         "amount": "1/2 xícara"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 colher (sopa) ralado"
+      },
+      {
+        "name": "Cúrcuma",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Pimenta caiena",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Coentro fresco",
+        "amount": "1 punhado"
       }
     ],
     "steps": [
@@ -619,7 +883,11 @@
       "Espete e grelhe até dourar.",
       "Cozinhe as bananas verdes com tomate e cebola no leite de coco.",
       "Sirva os espetinhos com a banana."
-    ]
+    ],
+    "time": "1h",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Os espetinhos marinados são vendidos em barraquinhas ao entardecer, em volta de brasas, quase sempre com banana cozida ou frita."
   },
   {
     "slug": "mz-frango-na-brasa-com-molho-picante",
@@ -658,6 +926,22 @@
       {
         "name": "Leite de coco",
         "amount": "1/2 xícara"
+      },
+      {
+        "name": "Vinagre branco",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Pimentão vermelho",
+        "amount": "1"
+      },
+      {
+        "name": "Salsinha",
+        "amount": "1 punhado"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 colher (chá) ralado"
       }
     ],
     "steps": [
@@ -665,7 +949,11 @@
       "Bata a pimenta, o azeite e o coco para o molho.",
       "Grelhe o frango pincelando com o molho.",
       "Sirva com o restante do molho."
-    ]
+    ],
+    "time": "1h20",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "A pimenta usada no molho é a piri-piri, que viajou das Américas pra África e virou assinatura de muitos pratos de brasa."
   },
   {
     "slug": "zw-mingau-firme-de-milho-com-carne-ensopada",
@@ -704,6 +992,22 @@
       {
         "name": "Amendoim",
         "amount": "1/4 xícara"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Cenoura",
+        "amount": "2"
+      },
+      {
+        "name": "Caldo de carne",
+        "amount": "1 cubo"
+      },
+      {
+        "name": "Folha de louro",
+        "amount": "1"
       }
     ],
     "steps": [
@@ -711,7 +1015,11 @@
       "Refogue cebola e tomate e cozinhe a carne até macia.",
       "Salteie as folhas verdes com amendoim.",
       "Sirva o mingau em bolas com a carne e as folhas."
-    ]
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O mingau firme é comido com as mãos: pega-se um pedacinho, faz-se uma bolinha com o polegar e usa-se como colher pro ensopado."
   },
   {
     "slug": "ml-ensopado-de-quiabo-e-carne",
@@ -750,6 +1058,22 @@
       {
         "name": "Arroz",
         "amount": "2 xícaras"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Pimenta scotch bonnet",
+        "amount": "1"
+      },
+      {
+        "name": "Fermentado de sementes de alfarroba (soumbala)",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 colher (chá) ralado"
       }
     ],
     "steps": [
@@ -757,7 +1081,11 @@
       "Junte o tomate e cubra com água.",
       "Acrescente o quiabo, o peixe seco e a pasta de amendoim.",
       "Cozinhe até espessar e sirva com arroz."
-    ]
+    ],
+    "time": "1h20",
+    "servings": 6,
+    "difficulty": "médio",
+    "note": "O quiabo dá o toque viscoso que engrossa o molho sem precisar de farinha. A pasta de amendoim completa a textura cremosa."
   },
   {
     "slug": "ly-macarrao-ao-molho-de-tomate-com-cordeiro",
@@ -796,6 +1124,22 @@
       {
         "name": "Pimenta em pó",
         "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Grão-de-bico cozido",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Cominho",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Páprica",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Canela em pau",
+        "amount": "1"
       }
     ],
     "steps": [
@@ -803,7 +1147,11 @@
       "Junte a pasta de tomate e a pimenta e cubra com água.",
       "Cozinhe até a carne soltar.",
       "Misture o macarrão e finalize com hortelã seca."
-    ]
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "A hortelã seca no final é o que diferencia esse molho de um ragu comum. A pimenta costuma ser generosa, então prove antes de servir."
   },
   {
     "slug": "bw-mingau-de-sorgo-com-carne",
@@ -842,6 +1190,22 @@
       {
         "name": "Folhas de feijão ou espinafre",
         "amount": "200 g"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Folha de louro",
+        "amount": "2"
+      },
+      {
+        "name": "Caldo de carne",
+        "amount": "1 cubo"
       }
     ],
     "steps": [
@@ -849,7 +1213,11 @@
       "Doure a carne com cebola e tomate e cozinhe devagar.",
       "Cozinhe o feijão-fradinho à parte.",
       "Sirva tudo junto."
-    ]
+    ],
+    "time": "2h30",
+    "servings": 6,
+    "difficulty": "médio",
+    "note": "A carne é cozida por horas até desfiar, só com sal e pimenta, e é amassada com um pilão de madeira. O sorgo fermentado dá o acompanhamento levemente azedinho."
   },
   {
     "slug": "na-linguica-grelhada-com-mingau",
@@ -888,6 +1256,26 @@
       {
         "name": "Repolho",
         "amount": "200 g"
+      },
+      {
+        "name": "Coentro em grão moído",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Noz-moscada",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Vinagre de malte",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cravo moído",
+        "amount": "1 pitada"
       }
     ],
     "steps": [
@@ -895,6 +1283,2358 @@
       "Grelhe a linguiça até dourar.",
       "Refogue cebola, tomate e pimenta em molho simples.",
       "Sirva com repolho e mostarda."
-    ]
+    ],
+    "time": "50 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Coentro em grão, cravo e noz-moscada dão o aroma característico dessa linguiça. Grelhe em fogo médio pra não estourar a pele."
+  },
+  {
+    "slug": "bj-amiwo-com-frango",
+    "country": "BJ",
+    "dish": "Amiwo com frango",
+    "region": "africa-oeste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Água",
+        "amount": "1 litro"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2 grandes"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 pedaço de 2 cm"
+      },
+      {
+        "name": "Tomate",
+        "amount": "5 maduros"
+      },
+      {
+        "name": "Extrato de tomate",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Frango",
+        "amount": "800 g em pedaços"
+      },
+      {
+        "name": "Pimenta fresca",
+        "amount": "1, ou a gosto"
+      },
+      {
+        "name": "Farinha de milho (fubá)",
+        "amount": "1 e 1/2 xícara"
+      },
+      {
+        "name": "Óleo de dendê",
+        "amount": "1/2 xícara"
+      }
+    ],
+    "steps": [
+      "Bata no liquidificador os tomates, a cebola, o alho, o gengibre e a pimenta.",
+      "Cozinhe o frango com sal e 1 litro de água por 20 minutos. Reserve o frango e o caldo.",
+      "Aqueça o dendê, junte o purê batido e o extrato de tomate e refogue por 25 minutos, até secar e soltar o óleo.",
+      "Acrescente 2 xícaras do caldo do frango e deixe ferver.",
+      "Polvilhe o fubá aos poucos, mexendo sempre, e cozinhe em fogo baixo por 15 minutos, até virar uma massa firme.",
+      "Sirva a massa vermelha com o frango por cima."
+    ],
+    "time": "1h15",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "A cor avermelhada vem do dendê e do tomate. Mexa sem parar quando entrar o fubá, senão a massa empelota e gruda no fundo."
+  },
+  {
+    "slug": "bf-to-com-molho-de-quiabo",
+    "country": "BF",
+    "dish": "Tô com molho de quiabo",
+    "region": "africa-oeste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Água",
+        "amount": "1,5 litro"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Óleo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Carne bovina",
+        "amount": "300 g em cubos"
+      },
+      {
+        "name": "Quiabo",
+        "amount": "400 g picado"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "1, ou a gosto"
+      },
+      {
+        "name": "Peixe defumado",
+        "amount": "100 g"
+      },
+      {
+        "name": "Soumbala (tempero fermentado de sementes de néré)",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Farinha de milho, painço ou sorgo",
+        "amount": "2 xícaras"
+      }
+    ],
+    "steps": [
+      "Refogue a cebola e o alho no óleo, junte a carne e doure bem.",
+      "Acrescente o tomate picado e a pimenta e cozinhe até desmanchar.",
+      "Cubra com 1 litro de água, junte o quiabo, o peixe e a soumbala e cozinhe 25 minutos.",
+      "Para o tô, misture 1 xícara de farinha com água fria até formar uma pasta e despeje em 2 xícaras de água fervente, mexendo por 5 minutos.",
+      "Adicione o resto da farinha aos poucos, amassando com a colher de pau, até ficar uma massa firme. Modele bolas.",
+      "Sirva as bolas de tô com o molho bem quente."
+    ],
+    "time": "1h",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O tô pode ser de milho, painço ou sorgo, conforme a região. Come-se com a mão: pega-se um pedaço da massa e mergulha-se no molho."
+  },
+  {
+    "slug": "bi-ibiharage-com-banana-da-terra",
+    "country": "BI",
+    "dish": "Ibiharage com banana-da-terra",
+    "region": "africa-leste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Água",
+        "amount": "1,5 litro"
+      },
+      {
+        "name": "Óleo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Pimentão verde",
+        "amount": "1"
+      },
+      {
+        "name": "Extrato de tomate",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "1, opcional"
+      },
+      {
+        "name": "Feijão rosinha ou vermelho",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Banana-da-terra verde",
+        "amount": "6"
+      }
+    ],
+    "steps": [
+      "Deixe o feijão de molho de um dia para o outro e escorra.",
+      "Cozinhe o feijão com 1,5 litro de água por cerca de 50 minutos (25 na panela de pressão), até ficar macio.",
+      "Refogue no óleo a cebola, o alho, o pimentão, o tomate e o extrato de tomate.",
+      "Junte o refogado ao feijão, tempere com sal e deixe apurar 15 minutos.",
+      "Descasque as bananas verdes e cozinhe em água com sal por 25 minutos.",
+      "Sirva o feijão com as bananas ao lado."
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "A banana-da-terra verde, cozida só na água e no sal, faz o papel de arroz ou mandioca na mesa. Tem sabor neutro e segura bem o caldo do feijão."
+  },
+  {
+    "slug": "cv-cachupa-rica",
+    "country": "CV",
+    "dish": "Cachupa rica",
+    "region": "africa-atlantico",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Água",
+        "amount": "3 litros"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Alho",
+        "amount": "4 dentes"
+      },
+      {
+        "name": "Louro",
+        "amount": "2 folhas"
+      },
+      {
+        "name": "Óleo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Toucinho",
+        "amount": "150 g"
+      },
+      {
+        "name": "Linguiça",
+        "amount": "200 g"
+      },
+      {
+        "name": "Carne de porco",
+        "amount": "400 g em pedaços"
+      },
+      {
+        "name": "Mandioca",
+        "amount": "1"
+      },
+      {
+        "name": "Batata-doce",
+        "amount": "1"
+      },
+      {
+        "name": "Abóbora",
+        "amount": "300 g"
+      },
+      {
+        "name": "Feijão",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Milho branco para canjica",
+        "amount": "2 xícaras"
+      }
+    ],
+    "steps": [
+      "Deixe o milho e o feijão de molho de um dia para o outro.",
+      "Cozinhe o milho e o feijão em água, na panela de pressão, por 40 minutos.",
+      "Junte a carne de porco, o toucinho, o louro e o sal e cozinhe mais 30 minutos.",
+      "Refogue a cebola e o alho no óleo e acrescente à panela com a linguiça, a mandioca, a batata-doce e a abóbora em pedaços.",
+      "Cozinhe em fogo baixo por 40 minutos, até ficar espesso e cremoso.",
+      "Sirva em prato fundo."
+    ],
+    "time": "3h",
+    "servings": 4,
+    "difficulty": "trabalhoso",
+    "note": "Na manhã seguinte, a sobra vai à frigideira com um pouco de óleo, até dourar, e ganha um ovo frito por cima. É a versão refogada, que muita gente prefere à original."
+  },
+  {
+    "slug": "td-daraba-com-bola-de-painco",
+    "country": "TD",
+    "dish": "Daraba com bola de painço",
+    "region": "africa-norte",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Água",
+        "amount": "1 litro"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Óleo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Tomate",
+        "amount": "3"
+      },
+      {
+        "name": "Carne bovina",
+        "amount": "400 g em cubos"
+      },
+      {
+        "name": "Quiabo",
+        "amount": "400 g picado"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "1, ou a gosto"
+      },
+      {
+        "name": "Peixe seco ou defumado",
+        "amount": "80 g"
+      },
+      {
+        "name": "Farinha de painço",
+        "amount": "2 xícaras"
+      }
+    ],
+    "steps": [
+      "Refogue a cebola e o alho no óleo, junte a carne e doure.",
+      "Acrescente o tomate picado e a pimenta e cozinhe até formar um molho.",
+      "Adicione o peixe, o quiabo, o sal e 1 litro de água e cozinhe em fogo médio por 40 minutos.",
+      "Para a bola, ferva 2 xícaras de água e junte a farinha aos poucos, mexendo forte até ficar firme e lisa.",
+      "Modele em bolas e sirva com o ensopado."
+    ],
+    "time": "1h",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O quiabo dá ao ensopado uma textura escorregadia que faz parte do prato, então não tente eliminá-la. A bola de farinha serve de colher."
+  },
+  {
+    "slug": "km-lagosta-a-baunilha",
+    "country": "KM",
+    "dish": "Lagosta à baunilha",
+    "region": "africa-indico",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 colher (chá) ralado"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Suco de limão",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Salsinha",
+        "amount": "1 punhado"
+      },
+      {
+        "name": "Lagosta",
+        "amount": "2 caudas, cerca de 600 g"
+      },
+      {
+        "name": "Leite de coco",
+        "amount": "200 ml"
+      },
+      {
+        "name": "Fava de baunilha",
+        "amount": "1"
+      }
+    ],
+    "steps": [
+      "Abra as caudas de lagosta ao meio e tempere com sal, pimenta e limão.",
+      "Derreta a manteiga e refogue a cebola, o alho e o gengibre sem deixar dourar.",
+      "Junte o leite de coco e a baunilha, com as sementes raspadas e a fava, e deixe ferver 5 minutos.",
+      "Coloque a lagosta na panela e cozinhe tampada por 8 a 10 minutos.",
+      "Finalize com salsinha e sirva com arroz branco."
+    ],
+    "time": "40 min",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "A baunilha e o ylang-ylang estão entre as principais culturas de exportação do arquipélago, e a baunilha aparece em pratos salgados."
+  },
+  {
+    "slug": "cd-pondu-com-fufu",
+    "country": "CD",
+    "dish": "Pondu com fufu",
+    "region": "africa-central",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Água",
+        "amount": "1 litro"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Pimentão verde",
+        "amount": "1"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "1, ou a gosto"
+      },
+      {
+        "name": "Berinjela",
+        "amount": "1"
+      },
+      {
+        "name": "Peixe defumado ou salgado",
+        "amount": "200 g"
+      },
+      {
+        "name": "Folhas de mandioca (maniva) moídas, ou couve bem picada",
+        "amount": "500 g"
+      },
+      {
+        "name": "Óleo de dendê",
+        "amount": "1/4 de xícara"
+      },
+      {
+        "name": "Farinha de mandioca",
+        "amount": "2 xícaras"
+      }
+    ],
+    "steps": [
+      "Dessalgue o peixe, se for salgado, e separe em pedaços.",
+      "Cozinhe a maniva com a água por 1 hora, tampada, seguindo as instruções da embalagem. Se usar couve, 20 minutos bastam.",
+      "Junte a cebola, o alho, o pimentão, a pimenta e a berinjela picados e cozinhe 20 minutos.",
+      "Acrescente o peixe, o sal e o dendê e deixe apurar até o caldo reduzir.",
+      "Para o fufu, ferva 3 xícaras de água, junte a farinha de mandioca e mexa forte até virar uma massa lisa.",
+      "Sirva o pondu com o fufu."
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "A maniva crua tem cianeto, por isso precisa de fervura longa e aberta. Na dúvida, siga a embalagem e, se faltar, a couve é um bom quebra-galho."
+  },
+  {
+    "slug": "dj-skoudehkaris-de-cordeiro",
+    "country": "DJ",
+    "dish": "Skoudehkaris de cordeiro",
+    "region": "africa-leste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Óleo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Alho",
+        "amount": "4 dentes"
+      },
+      {
+        "name": "Água",
+        "amount": "4 xícaras"
+      },
+      {
+        "name": "Arroz parboilizado",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Cordeiro",
+        "amount": "700 g em cubos"
+      },
+      {
+        "name": "Tomate",
+        "amount": "3"
+      },
+      {
+        "name": "Cominho em pó",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Coentro em pó",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Canela em pau",
+        "amount": "1"
+      },
+      {
+        "name": "Cardamomo",
+        "amount": "4 vagens"
+      },
+      {
+        "name": "Cravo",
+        "amount": "4"
+      },
+      {
+        "name": "Banana",
+        "amount": "4, para acompanhar"
+      }
+    ],
+    "steps": [
+      "Refogue a cebola e o alho no óleo e doure o cordeiro.",
+      "Junte o tomate picado, o cominho, o coentro, a canela, o cardamomo e o cravo e cozinhe por 5 minutos.",
+      "Cubra com 2 xícaras de água e cozinhe tampado por 40 minutos, até o cordeiro ficar macio.",
+      "Acrescente o arroz, mais 2 xícaras de água e o sal.",
+      "Cozinhe tampado em fogo baixo por 20 minutos, sem mexer. Solte com um garfo.",
+      "Sirva com uma banana ao lado."
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "É prato de festa na região do Chifre da África, e a banana ao lado costuma ajudar a equilibrar o picante e as especiarias."
+  },
+  {
+    "slug": "er-zigni-de-carne-com-injera",
+    "country": "ER",
+    "dish": "Zigni de carne com injera",
+    "region": "africa-leste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Óleo",
+        "amount": "1/4 de xícara"
+      },
+      {
+        "name": "Cebola",
+        "amount": "5 grandes picadas"
+      },
+      {
+        "name": "Alho",
+        "amount": "4 dentes"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 colher (sopa) ralado"
+      },
+      {
+        "name": "Extrato de tomate",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Água",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Carne bovina (acém)",
+        "amount": "800 g em cubos"
+      },
+      {
+        "name": "Cardamomo",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Berbere",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Ovos cozidos",
+        "amount": "4"
+      },
+      {
+        "name": "Injera",
+        "amount": "8, para servir"
+      }
+    ],
+    "steps": [
+      "Cozinhe a cebola picada numa panela seca, em fogo médio, por 10 a 15 minutos, mexendo, até secar e murchar.",
+      "Junte o óleo, o alho, o gengibre e o extrato de tomate e refogue por 5 minutos.",
+      "Acrescente o berbere e o cardamomo e mexa por 2 minutos.",
+      "Coloque a carne, o sal e a água e cozinhe tampado em fogo baixo por 1 hora e 20 minutos, até o molho engrossar.",
+      "Junte os ovos cozidos e descascados por 5 minutos.",
+      "Sirva sobre a injera."
+    ],
+    "time": "1h45",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "A cebola em quantidade generosa é a base: desmancha devagar e engrossa o molho sem farinha. A injera faz de prato e de talher."
+  },
+  {
+    "slug": "sz-sishwala-com-umbhidvo-de-folhas",
+    "country": "SZ",
+    "dish": "Sishwala com umbhidvo de folhas",
+    "region": "africa-sul",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Água",
+        "amount": "1 litro"
+      },
+      {
+        "name": "Óleo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Folhas de abóbora (ou couve ou espinafre)",
+        "amount": "400 g picadas"
+      },
+      {
+        "name": "Amendoim torrado e moído",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Farinha de milho branca",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Iogurte natural",
+        "amount": "1 copo"
+      }
+    ],
+    "steps": [
+      "Refogue a cebola e o alho no óleo, junte o tomate picado e cozinhe até desmanchar.",
+      "Acrescente as folhas, 1/2 xícara de água e sal e cozinhe tampado por 15 minutos.",
+      "Misture o amendoim moído e deixe mais 5 minutos, até engrossar.",
+      "Ferva 3 xícaras de água com uma pitada de sal e a manteiga.",
+      "Junte a farinha de milho aos poucos, mexendo forte com a colher de pau, até virar um mingau firme.",
+      "Sirva o mingau com as folhas e o iogurte ao lado."
+    ],
+    "time": "50 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "O mingau firme de milho é a base da refeição e se come com a mão. O ensopado de folhas entra como acompanhamento, e o iogurte lembra o leite azedo da região."
+  },
+  {
+    "slug": "ga-poulet-nyembwe",
+    "country": "GA",
+    "dish": "Poulet nyembwe",
+    "region": "africa-central",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Água",
+        "amount": "1 litro"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Alho",
+        "amount": "4 dentes"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 colher (sopa) ralado"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "1, ou a gosto"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Frango",
+        "amount": "1,2 kg em pedaços"
+      },
+      {
+        "name": "Mandioca",
+        "amount": "500 g, para servir"
+      },
+      {
+        "name": "Polpa de noz de dendê (em lata)",
+        "amount": "400 g"
+      },
+      {
+        "name": "Óleo de dendê",
+        "amount": "3 colheres (sopa)"
+      }
+    ],
+    "steps": [
+      "Refogue a cebola, o alho, o gengibre, a pimenta e o tomate picados no óleo de dendê.",
+      "Junte o frango, o sal e a água e cozinhe tampado por 30 minutos.",
+      "Despeje a polpa de dendê e misture bem.",
+      "Cozinhe em fogo baixo, sem tampa, por 30 a 40 minutos, até o molho engrossar e o óleo vermelho subir à superfície.",
+      "Cozinhe a mandioca em água com sal até ficar macia.",
+      "Sirva o frango com o molho e a mandioca."
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O molho pede fervura longa e branda. O ponto certo é quando o óleo vermelho aparece na superfície. É prato de domingo e de festa."
+  },
+  {
+    "slug": "gm-domoda",
+    "country": "GM",
+    "dish": "Domoda",
+    "region": "africa-oeste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Água",
+        "amount": "3 xícaras"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Óleo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Extrato de tomate",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Carne bovina",
+        "amount": "600 g em cubos"
+      },
+      {
+        "name": "Abóbora",
+        "amount": "300 g"
+      },
+      {
+        "name": "Pimenta scotch bonnet",
+        "amount": "1"
+      },
+      {
+        "name": "Pasta de amendoim sem açúcar",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Arroz branco",
+        "amount": "2 xícaras, para servir"
+      }
+    ],
+    "steps": [
+      "Refogue a cebola e o alho no óleo e doure a carne.",
+      "Junte o tomate picado e o extrato de tomate e cozinhe 5 minutos.",
+      "Acrescente 3 xícaras de água, o sal e a pimenta inteira e cozinhe tampado por 40 minutos.",
+      "Adicione a abóbora em cubos.",
+      "Dissolva a pasta de amendoim em um pouco do caldo morno e junte à panela.",
+      "Cozinhe mais 15 minutos, até o molho ficar grosso e o óleo aparecer. Sirva com arroz."
+    ],
+    "time": "1h15",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Dissolva a pasta de amendoim em caldo morno antes de juntar, para não empelotar. Use pasta pura, sem açúcar. É considerado prato nacional."
+  },
+  {
+    "slug": "gn-sauce-feuille-de-batata-doce-com-arroz",
+    "country": "GN",
+    "dish": "Sauce feuille de batata-doce com arroz",
+    "region": "africa-oeste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Água",
+        "amount": "1 litro"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "1, ou a gosto"
+      },
+      {
+        "name": "Caldo de carne",
+        "amount": "1 cubo"
+      },
+      {
+        "name": "Carne bovina",
+        "amount": "300 g em cubos"
+      },
+      {
+        "name": "Peixe defumado",
+        "amount": "150 g"
+      },
+      {
+        "name": "Folhas de batata-doce (ou espinafre)",
+        "amount": "600 g"
+      },
+      {
+        "name": "Óleo de dendê",
+        "amount": "1/3 de xícara"
+      },
+      {
+        "name": "Arroz branco",
+        "amount": "2 xícaras, para servir"
+      }
+    ],
+    "steps": [
+      "Lave as folhas, tire os talos grossos e bata no processador com um pouco de água até ficarem bem picadas.",
+      "Cozinhe a carne com cebola, alho, caldo e sal em 1 litro de água por 30 minutos.",
+      "Junte o tomate, a pimenta e o peixe defumado em pedaços.",
+      "Acrescente as folhas e cozinhe em fogo baixo por 30 minutos.",
+      "Adicione o dendê e deixe mais 10 minutos, até o caldo reduzir.",
+      "Sirva com arroz branco soltinho."
+    ],
+    "time": "1h15",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "As folhas de batata-doce têm sabor parecido com o de um espinafre bem escuro. Quanto mais picadas, mais o prato fica cremoso."
+  },
+  {
+    "slug": "gq-pepesoup-de-peixe",
+    "country": "GQ",
+    "dish": "Pepesoup de peixe",
+    "region": "africa-central",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Água",
+        "amount": "1,5 litro"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 colher (sopa) ralado"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Noz-moscada",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Pimenta habanero",
+        "amount": "2"
+      },
+      {
+        "name": "Manjericão fresco",
+        "amount": "1 punhado"
+      },
+      {
+        "name": "Peixe de carne firme (bagre ou tilápia)",
+        "amount": "800 g em postas"
+      },
+      {
+        "name": "Banana-da-terra",
+        "amount": "2, cozidas"
+      }
+    ],
+    "steps": [
+      "Bata a cebola, o alho, o gengibre e as pimentas com um pouco de água.",
+      "Ferva 1,5 litro de água com o tempero batido, a pimenta-do-reino, a noz-moscada e o sal por 10 minutos.",
+      "Coloque o peixe e cozinhe em fogo baixo por 15 minutos, sem mexer muito para não desmanchar.",
+      "Junte o manjericão no final.",
+      "Sirva em tigelas com a banana-da-terra cozida ao lado."
+    ],
+    "time": "40 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "É uma sopa de caldo ralo e muito picante, mais para tomar do que para comer de colher. Documentação da cozinha local é escassa, então esta é uma versão caseira."
+  },
+  {
+    "slug": "gw-frango-a-cafriela",
+    "country": "GW",
+    "dish": "Frango à cafriela",
+    "region": "africa-oeste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Óleo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Alho",
+        "amount": "6 dentes"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Louro",
+        "amount": "2 folhas"
+      },
+      {
+        "name": "Vinagre",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Frango",
+        "amount": "1,2 kg em pedaços"
+      },
+      {
+        "name": "Limão",
+        "amount": "3, só o suco"
+      },
+      {
+        "name": "Pimenta malagueta",
+        "amount": "2"
+      },
+      {
+        "name": "Óleo de dendê",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Arroz branco",
+        "amount": "2 xícaras, para servir"
+      }
+    ],
+    "steps": [
+      "Bata o alho, a malagueta, o suco de limão, o vinagre, o sal e a cebola.",
+      "Marine o frango nessa mistura com o louro por pelo menos 4 horas, de preferência de um dia para o outro.",
+      "Aqueça o óleo e o dendê numa frigideira grande e doure os pedaços.",
+      "Junte a marinada, tampe e cozinhe em fogo baixo por 30 minutos, virando uma vez.",
+      "Sirva com arroz branco."
+    ],
+    "time": "1h",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "O sabor vem da marinada de véspera. A pimenta pode ir em quantidade moderada na marinada, e quem quiser mais fogo reforça na mesa."
+  },
+  {
+    "slug": "ls-likhobe-de-milho-e-feijao",
+    "country": "LS",
+    "dish": "Likhobe de milho e feijão",
+    "region": "africa-sul",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Água",
+        "amount": "2 litros"
+      },
+      {
+        "name": "Óleo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Cenoura",
+        "amount": "1"
+      },
+      {
+        "name": "Caldo de carne",
+        "amount": "1 cubo"
+      },
+      {
+        "name": "Páprica",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Feijão",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Milho seco em grão (samp ou canjica)",
+        "amount": "2 xícaras"
+      }
+    ],
+    "steps": [
+      "Deixe o milho e o feijão de molho de um dia para o outro e escorra.",
+      "Cozinhe os dois na panela de pressão com água por 1 hora, até ficarem macios.",
+      "Refogue a cebola e o alho no óleo, junte o tomate, a cenoura ralada e a páprica.",
+      "Misture o refogado ao milho e ao feijão, junte o caldo e o sal.",
+      "Cozinhe em fogo baixo por 20 minutos, até ficar úmido e cremoso."
+    ],
+    "time": "1h45",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "É um prato simples e substancial, de milho e feijão, bom para o inverno. A demolha de um dia para o outro economiza muito tempo de panela."
+  },
+  {
+    "slug": "lr-pao-de-arroz-com-banana",
+    "country": "LR",
+    "dish": "Pão de arroz com banana",
+    "region": "africa-oeste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Ovos",
+        "amount": "2"
+      },
+      {
+        "name": "Manteiga derretida",
+        "amount": "100 g"
+      },
+      {
+        "name": "Açúcar",
+        "amount": "3/4 de xícara"
+      },
+      {
+        "name": "Bicarbonato de sódio",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Iogurte natural",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Essência de baunilha",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Noz-moscada",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Gengibre em pó",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Banana madura",
+        "amount": "3, amassadas"
+      },
+      {
+        "name": "Farinha de arroz",
+        "amount": "2 xícaras"
+      }
+    ],
+    "steps": [
+      "Preaqueça o forno a 180 °C e unte uma forma de pão.",
+      "Bata os ovos com o açúcar, a manteiga, o iogurte e a baunilha.",
+      "Junte as bananas amassadas.",
+      "Misture a farinha de arroz, o bicarbonato, o sal, a noz-moscada e o gengibre e incorpore à massa líquida.",
+      "Despeje na forma e asse por 45 a 50 minutos, até um palito sair limpo.",
+      "Deixe esfriar um pouco antes de desenformar."
+    ],
+    "time": "1h15",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "É mais bolo do que pão, de massa úmida e sem glúten. Quanto mais manchada a banana, mais doce e perfumada fica."
+  },
+  {
+    "slug": "mg-romazava",
+    "country": "MG",
+    "dish": "Romazava",
+    "region": "africa-indico",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Água",
+        "amount": "1 litro"
+      },
+      {
+        "name": "Óleo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 colher (sopa) ralado"
+      },
+      {
+        "name": "Tomate",
+        "amount": "3"
+      },
+      {
+        "name": "Carne bovina (acém)",
+        "amount": "600 g em cubos"
+      },
+      {
+        "name": "Folhas verdes (agrião e espinafre)",
+        "amount": "1 maço"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "1, opcional"
+      },
+      {
+        "name": "Jambu",
+        "amount": "1 maço"
+      },
+      {
+        "name": "Arroz branco",
+        "amount": "2 xícaras, para servir"
+      }
+    ],
+    "steps": [
+      "Doure a carne no óleo em panela grande.",
+      "Junte a cebola, o alho e o gengibre e refogue 5 minutos.",
+      "Acrescente o tomate picado, o sal e 1 litro de água e cozinhe tampado por 1 hora.",
+      "Coloque as folhas verdes picadas e a pimenta e cozinhe 10 minutos.",
+      "Por último, junte o jambu e cozinhe só mais 5 minutos.",
+      "Sirva sobre arroz branco."
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O ensopado leva ervas que formigam a boca, as brèdes mafane. O jambu, conhecido no Pará, dá efeito parecido."
+  },
+  {
+    "slug": "mw-chambo-com-tomate-e-nsima",
+    "country": "MW",
+    "dish": "Chambo com tomate e nsima",
+    "region": "africa-sul",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Água",
+        "amount": "1,5 litro"
+      },
+      {
+        "name": "Óleo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Tomate",
+        "amount": "4"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "1, opcional"
+      },
+      {
+        "name": "Limão",
+        "amount": "1"
+      },
+      {
+        "name": "Folhas de mostarda ou couve",
+        "amount": "1 maço"
+      },
+      {
+        "name": "Tilápia inteira",
+        "amount": "2, cerca de 700 g"
+      },
+      {
+        "name": "Farinha de milho branca",
+        "amount": "2 xícaras"
+      }
+    ],
+    "steps": [
+      "Limpe os peixes, faça cortes nas laterais e tempere com sal e limão.",
+      "Doure os peixes no óleo, dos dois lados, e reserve.",
+      "Na mesma panela, refogue a cebola, o alho, o tomate e a pimenta até formar um molho. Volte o peixe e cozinhe 10 minutos.",
+      "Refogue as folhas picadas em outra panela, com sal, por 10 minutos.",
+      "Para a nsima, ferva 3 xícaras de água, junte a farinha aos poucos mexendo forte e cozinhe até ficar firme.",
+      "Sirva a nsima com o peixe e as folhas."
+    ],
+    "time": "1h",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Chambo é uma tilápia de lago muito apreciada, e a tilápia comum do Brasil funciona bem. A nsima se come com a mão, em bolinhas."
+  },
+  {
+    "slug": "mu-dholl-puri",
+    "country": "MU",
+    "dish": "Dholl puri",
+    "region": "africa-indico",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Água morna",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Óleo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "3 xícaras"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Tomilho",
+        "amount": "1 ramo"
+      },
+      {
+        "name": "Cominho em pó",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Ervilha partida amarela",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Açafrão-da-terra",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Feijão-manteiga cozido",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "1, opcional"
+      }
+    ],
+    "steps": [
+      "Misture a farinha, o sal, o óleo e a água morna, sove até ficar lisa e deixe descansar por 30 minutos.",
+      "Cozinhe a ervilha com açafrão e sal até ficar macia, escorra bem e processe com o cominho e o alho até virar uma farofa úmida.",
+      "Faça o rougaille: refogue a cebola, o tomate, o tomilho e a pimenta até desmanchar.",
+      "Aqueça o feijão-manteiga no rougaille e tempere.",
+      "Abra bolinhas de massa, recheie com a ervilha, feche e abra de novo bem fino.",
+      "Asse cada disco numa frigideira seca por 1 minuto de cada lado e sirva com o feijão."
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "É comida de rua clássica, vendida enrolada em papel. A massa precisa ficar fina e o recheio bem seco, para o disco não rasgar."
+  },
+  {
+    "slug": "mr-cordeiro-assado-lento-com-arroz-e-tamaras",
+    "country": "MR",
+    "dish": "Cordeiro assado lento com arroz e tâmaras",
+    "region": "africa-norte",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2 grandes"
+      },
+      {
+        "name": "Óleo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Alho",
+        "amount": "4 dentes"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cordeiro em pedaços com osso",
+        "amount": "1,2 kg"
+      },
+      {
+        "name": "Arroz",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Cominho em pó",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cenoura",
+        "amount": "2"
+      },
+      {
+        "name": "Gengibre ralado",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Tâmaras sem caroço",
+        "amount": "10"
+      },
+      {
+        "name": "Hortelã",
+        "amount": "1 punhado"
+      }
+    ],
+    "steps": [
+      "Tempere o cordeiro com sal, alho, pimenta, cominho e gengibre e deixe descansar por 1 hora.",
+      "Doure os pedaços no óleo em uma panela grande e retire.",
+      "Refogue a cebola na mesma panela, volte a carne, cubra com água e cozinhe em fogo baixo por 1h30.",
+      "Junte a cenoura e, quando a carne estiver macia, retire os pedaços e deixe no forno quente com a manteiga até dourar.",
+      "Cozinhe o arroz no caldo da panela, sirva com o cordeiro, as tâmaras e a hortelã."
+    ],
+    "time": "2h45",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Cordeiro e arroz são a base das refeições de festa em regiões áridas. Servir tâmaras ao lado equilibra a carne gordurosa."
+  },
+  {
+    "slug": "ne-kilishi-carne-seca-com-pasta-de-amendoim",
+    "country": "NE",
+    "dish": "Kilishi (carne seca com pasta de amendoim)",
+    "region": "africa-norte",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Carne bovina em bife fino",
+        "amount": "600 g"
+      },
+      {
+        "name": "Cebola em pó",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Alho em pó",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Gengibre em pó",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Óleo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Pimenta-caiena",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Páprica",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Água",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Caldo de carne em pó",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Amendoim torrado e moído",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Cravo em pó",
+        "amount": "1/2 colher (chá)"
+      }
+    ],
+    "steps": [
+      "Corte a carne em fatias bem finas, quase transparentes, e seque-as no forno baixo por 2 horas.",
+      "Misture o amendoim moído com sal, cebola, alho, gengibre, caiena, páprica, cravo e caldo em pó.",
+      "Acrescente a água e o óleo aos poucos até formar uma pasta firme.",
+      "Pincele a pasta nos dois lados de cada fatia seca.",
+      "Leve de novo ao forno baixo por 30 minutos até secar e depois grelhe rapidamente de cada lado."
+    ],
+    "time": "3h",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "É um petisco seco, feito para durar e levar na viagem. Quanto mais fina a fatia de carne, mais crocante fica o resultado."
+  },
+  {
+    "slug": "ke-ugali-com-sukuma-wiki",
+    "country": "KE",
+    "dish": "Ugali com sukuma wiki",
+    "region": "africa-leste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 grande"
+      },
+      {
+        "name": "Óleo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Água",
+        "amount": "4 xícaras"
+      },
+      {
+        "name": "Couve-manteiga fatiada fina",
+        "amount": "1 maço"
+      },
+      {
+        "name": "Caldo de legumes",
+        "amount": "1/2 cubo"
+      },
+      {
+        "name": "Limão",
+        "amount": "1/2"
+      },
+      {
+        "name": "Coentro",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Fubá branco (ou fubá comum)",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Carne bovina em cubos (opcional)",
+        "amount": "300 g"
+      }
+    ],
+    "steps": [
+      "Refogue a cebola no óleo, junte o alho e o tomate e cozinhe até desmanchar.",
+      "Acrescente a couve fatiada, o caldo e sal e cozinhe 10 minutos, finalizando com limão e coentro.",
+      "Ferva a água com uma pitada de sal e despeje o fubá de uma vez, mexendo sem parar.",
+      "Mexa com colher de pau, apertando, até a massa soltar da panela e ficar firme.",
+      "Modele o ugali em montinho e sirva com a couve, comendo com as mãos."
+    ],
+    "time": "40 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "O nome sukuma wiki quer dizer algo como empurrar a semana, um prato barato pra fechar o orçamento. Ugali bom fica firme o bastante pra ser moldado."
+  },
+  {
+    "slug": "cf-gozo-com-molho-de-folhas-de-mandioca-e-peixe",
+    "country": "CF",
+    "dish": "Gozo com molho de folhas de mandioca e peixe",
+    "region": "africa-central",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Óleo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Pimenta fresca",
+        "amount": "1"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Peixe em postas (tilápia)",
+        "amount": "600 g"
+      },
+      {
+        "name": "Água",
+        "amount": "3 xícaras"
+      },
+      {
+        "name": "Folhas de mandioca (ou couve)",
+        "amount": "1 maço"
+      },
+      {
+        "name": "Amendoim moído",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Farinha de mandioca fina",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Polvilho azedo",
+        "amount": "2 colheres (sopa)"
+      }
+    ],
+    "steps": [
+      "Cozinhe a farinha de mandioca com 2 xícaras de água, mexendo forte, até virar uma massa lisa e elástica (o gozo).",
+      "Refogue a cebola, o alho, o tomate e a pimenta no óleo.",
+      "Junte o peixe e a água restante e cozinhe 10 minutos.",
+      "Acrescente as folhas picadas e o amendoim e cozinhe até ficar macio.",
+      "Modele bolas de massa e sirva com o molho por cima."
+    ],
+    "time": "50 min",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O gozo é uma massa de mandioca que faz o papel do pão na mesa, usada pra pegar o molho. Se não achar folha de mandioca, couve bem picada funciona."
+  },
+  {
+    "slug": "cg-frango-ao-moambe-com-chikwangue",
+    "country": "CG",
+    "dish": "Frango ao moambe com chikwangue",
+    "region": "africa-central",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 grande"
+      },
+      {
+        "name": "Alho",
+        "amount": "4 dentes"
+      },
+      {
+        "name": "Frango em pedaços",
+        "amount": "1 kg"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "1"
+      },
+      {
+        "name": "Água",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Óleo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Gengibre ralado",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Polpa de dendê",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Chikwangue (ou mandioca cozida)",
+        "amount": "500 g"
+      },
+      {
+        "name": "Folhas de mandioca (ou couve)",
+        "amount": "1/2 maço"
+      }
+    ],
+    "steps": [
+      "Tempere o frango com sal, alho e gengibre.",
+      "Doure no óleo com a cebola e acrescente o tomate e a pimenta.",
+      "Junte a polpa de dendê e a água e cozinhe em fogo baixo por 40 minutos.",
+      "Se quiser, adicione as folhas picadas nos últimos 10 minutos.",
+      "Sirva com o chikwangue, que é uma massa de mandioca fermentada enrolada em folha, ou com mandioca cozida."
+    ],
+    "time": "1h15",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O moambe leva a polpa da fruta do dendezeiro e dá um molho espesso e cor de ferrugem. O chikwangue costuma ser vendido já embrulhado em folhas."
+  },
+  {
+    "slug": "rw-feijao-com-banana-da-terra-cozida",
+    "country": "RW",
+    "dish": "Feijão com banana-da-terra cozida",
+    "region": "africa-leste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Óleo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Água",
+        "amount": "5 xícaras"
+      },
+      {
+        "name": "Feijão-roxinho ou rajado",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1"
+      },
+      {
+        "name": "Cenoura",
+        "amount": "1"
+      },
+      {
+        "name": "Pimentão verde",
+        "amount": "1/2"
+      },
+      {
+        "name": "Salsinha",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Banana-da-terra verde",
+        "amount": "6"
+      },
+      {
+        "name": "Óleo de dendê",
+        "amount": "1 colher (sopa)"
+      }
+    ],
+    "steps": [
+      "Deixe o feijão de molho por 8 horas e cozinhe até ficar macio.",
+      "Refogue cebola, alho, pimentão, cenoura e tomate no óleo.",
+      "Junte ao feijão com sal e cozinhe mais 20 minutos até o caldo engrossar.",
+      "Descasque as bananas, embrulhe em folha de bananeira ou alumínio e cozinhe no vapor por 40 minutos.",
+      "Amasse levemente a banana, regue o feijão com dendê e sirva com salsinha."
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Feijão e banana verde são a refeição de todo dia em muitas casas de colinas. A banana é cozida inteira e amassada só no final."
+  },
+  {
+    "slug": "ug-rolex-chapati-com-omelete",
+    "country": "UG",
+    "dish": "Rolex (chapati com omelete)",
+    "region": "africa-leste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Água morna",
+        "amount": "3/4 de xícara"
+      },
+      {
+        "name": "Óleo",
+        "amount": "4 colheres (sopa)"
+      },
+      {
+        "name": "Ovos",
+        "amount": "4"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 pequena"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1"
+      },
+      {
+        "name": "Repolho fatiado fino",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Pimentão verde",
+        "amount": "1/4"
+      },
+      {
+        "name": "Coentro",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Sal para o recheio",
+        "amount": "1 pitada"
+      }
+    ],
+    "steps": [
+      "Misture a farinha, o sal, 1 colher de óleo e a água e sove até ficar macio. Descanse 20 minutos.",
+      "Divida em 4 bolas e abra em discos finos.",
+      "Cozinhe cada disco em frigideira com um pouco de óleo, virando até dourar.",
+      "Bata os ovos com cebola, tomate, repolho, pimentão, coentro e sal e faça uma omelete fina.",
+      "Coloque a omelete sobre o chapati e enrole bem apertado."
+    ],
+    "time": "45 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "O nome vem de rolled eggs, ovos enrolados, dito rápido. É comida de rua barata, vendida na hora em barraquinhas."
+  },
+  {
+    "slug": "st-calulu-de-peixe-com-oleo-de-palma",
+    "country": "ST",
+    "dish": "Calulu de peixe com óleo de palma",
+    "region": "africa-central",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 grande"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "1"
+      },
+      {
+        "name": "Água",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Peixe em postas (cavala ou serra)",
+        "amount": "700 g"
+      },
+      {
+        "name": "Limão",
+        "amount": "1"
+      },
+      {
+        "name": "Quiabo",
+        "amount": "200 g"
+      },
+      {
+        "name": "Folhas de couve ou espinafre",
+        "amount": "1 maço"
+      },
+      {
+        "name": "Óleo de dendê",
+        "amount": "1/3 de xícara"
+      },
+      {
+        "name": "Banana-da-terra",
+        "amount": "2"
+      },
+      {
+        "name": "Abóbora em cubos",
+        "amount": "1 xícara"
+      }
+    ],
+    "steps": [
+      "Tempere o peixe com limão, sal e alho e reserve.",
+      "Refogue a cebola e o tomate no dendê, junte a pimenta e a água.",
+      "Acrescente a abóbora e o quiabo e cozinhe por 10 minutos.",
+      "Coloque o peixe e as folhas e cozinhe em fogo baixo até o peixe ficar macio.",
+      "Sirva com banana-da-terra cozida ou frita."
+    ],
+    "time": "50 min",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O dendê dá a cor alaranjada do prato e o sabor marcante. Mexa pouco depois de pôr o peixe pra ele não desmanchar."
+  },
+  {
+    "slug": "sc-curry-de-polvo-com-leite-de-coco",
+    "country": "SC",
+    "dish": "Curry de polvo com leite de coco",
+    "region": "africa-indico",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 grande"
+      },
+      {
+        "name": "Óleo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Gengibre ralado",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Pimenta fresca",
+        "amount": "1"
+      },
+      {
+        "name": "Polvo limpo e cortado",
+        "amount": "700 g"
+      },
+      {
+        "name": "Cúrcuma",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Curry em pó",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Leite de coco",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Folhas de curry (ou louro)",
+        "amount": "4"
+      },
+      {
+        "name": "Canela em pau",
+        "amount": "1"
+      }
+    ],
+    "steps": [
+      "Cozinhe o polvo em água com sal por 30 minutos e escorra.",
+      "Refogue a cebola, o alho, o gengibre e as folhas de curry no óleo.",
+      "Junte curry, cúrcuma, canela, pimenta e tomate e cozinhe até fazer molho.",
+      "Acrescente o polvo e o leite de coco e cozinhe em fogo baixo por 15 minutos.",
+      "Sirva com arroz branco."
+    ],
+    "time": "1h10",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Frutos do mar com coco e especiarias são marca da cozinha crioula de ilhas do Índico. O polvo precisa de cozimento longo pra ficar macio."
+  },
+  {
+    "slug": "sl-plasas-folhas-de-mandioca-com-oleo-de-dende-e-arroz",
+    "country": "SL",
+    "dish": "Plasas (folhas de mandioca) com óleo de dendê e arroz",
+    "region": "africa-oeste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Água",
+        "amount": "3 xícaras"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "1"
+      },
+      {
+        "name": "Arroz branco",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Carne bovina em cubos",
+        "amount": "400 g"
+      },
+      {
+        "name": "Peixe defumado (ou bacalhau dessalgado)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Camarão seco",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Óleo de dendê",
+        "amount": "1/3 de xícara"
+      },
+      {
+        "name": "Folhas de mandioca (ou couve) picadas",
+        "amount": "2 maços"
+      },
+      {
+        "name": "Amendoim moído",
+        "amount": "2 colheres (sopa)"
+      }
+    ],
+    "steps": [
+      "Cozinhe a carne com cebola, alho, sal e água por 30 minutos.",
+      "Bata as folhas picadas no liquidificador com um pouco de água, ou pique bem miúdo.",
+      "Junte as folhas à panela com a pimenta e o camarão seco e cozinhe 30 minutos.",
+      "Acrescente o peixe, o amendoim e o dendê e deixe ferver baixo até o molho ficar espesso.",
+      "Cozinhe o arroz e sirva com o molho por cima."
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "As folhas de mandioca precisam de longo cozimento pra ficarem macias. Esse ensopado costuma ser feito em panelões pra reunir a família."
+  },
+  {
+    "slug": "so-arroz-especiado-com-cordeiro-e-banana",
+    "country": "SO",
+    "dish": "Arroz especiado com cordeiro e banana",
+    "region": "africa-leste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Óleo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Alho",
+        "amount": "4 dentes"
+      },
+      {
+        "name": "Água",
+        "amount": "4 xícaras"
+      },
+      {
+        "name": "Arroz basmati",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Cordeiro em pedaços",
+        "amount": "800 g"
+      },
+      {
+        "name": "Cominho em pó",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cardamomo",
+        "amount": "4 vagens"
+      },
+      {
+        "name": "Cravo",
+        "amount": "4"
+      },
+      {
+        "name": "Canela em pau",
+        "amount": "1"
+      },
+      {
+        "name": "Uva-passa",
+        "amount": "1/4 de xícara"
+      },
+      {
+        "name": "Banana madura",
+        "amount": "2"
+      }
+    ],
+    "steps": [
+      "Doure o cordeiro no óleo, retire e refogue a cebola.",
+      "Junte alho, cominho, cardamomo, cravo e canela e frite por 1 minuto.",
+      "Volte a carne, cubra com 2 xícaras de água e cozinhe 50 minutos até amaciar.",
+      "Acrescente o arroz lavado, o restante da água e sal e cozinhe tampado até secar.",
+      "Misture as uvas-passas e sirva com a banana fatiada ao lado."
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Comer o arroz com uma banana na mão pode parecer estranho, mas o doce corta o tempero da carne. Também é assim em ocasiões festivas."
+  },
+  {
+    "slug": "sd-aseeda-com-molho-de-carne",
+    "country": "SD",
+    "dish": "Aseeda com molho de carne",
+    "region": "africa-norte",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Água",
+        "amount": "3 xícaras"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Óleo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Carne bovina em cubos",
+        "amount": "400 g"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Pasta de amendoim",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Quiabo seco ou fresco",
+        "amount": "150 g"
+      },
+      {
+        "name": "Coentro em pó",
+        "amount": "1 colher (chá)"
+      }
+    ],
+    "steps": [
+      "Cozinhe a carne com cebola e sal em água por 40 minutos.",
+      "Refogue alho e tomate no óleo e junte à carne com o quiabo, a pasta de amendoim e o coentro.",
+      "Cozinhe até o molho engrossar.",
+      "Ferva 2 xícaras de água com sal, junte a farinha misturada com a água restante e mexa forte até formar uma massa lisa.",
+      "Modele a aseeda em bola, faça uma cova no centro, ponha manteiga e despeje o molho."
+    ],
+    "time": "1h15",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "A aseeda é uma massa cozida de farinha, comida com um ensopado ao lado. A manteiga no buraco da massa é o toque final."
+  },
+  {
+    "slug": "ss-tilapia-grelhada-com-molho-de-amendoim",
+    "country": "SS",
+    "dish": "Tilápia grelhada com molho de amendoim",
+    "region": "africa-leste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Óleo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Limão",
+        "amount": "1"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2"
+      },
+      {
+        "name": "Água",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Tilápia inteira limpa",
+        "amount": "2 de 500 g"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "1"
+      },
+      {
+        "name": "Pasta de amendoim",
+        "amount": "1/3 de xícara"
+      },
+      {
+        "name": "Gergelim torrado",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Pão sírio ou crepe de sorgo",
+        "amount": "4"
+      }
+    ],
+    "steps": [
+      "Faça cortes no peixe e tempere com sal, limão e alho.",
+      "Grelhe na brasa ou no forno até a pele ficar firme e dourada.",
+      "Refogue a cebola e o tomate no óleo com a pimenta.",
+      "Dissolva a pasta de amendoim na água e junte ao refogue, cozinhando até engrossar.",
+      "Sirva o peixe com o molho, o gergelim e o pão."
+    ],
+    "time": "45 min",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Peixe de rio grelhado é refeição simples junto ao curso do rio. Como a documentação da cozinha local é limitada, a receita é uma versão caseira."
+  },
+  {
+    "slug": "tg-akoume-de-milho-com-molho-de-tomate-e-peixe-defumado",
+    "country": "TG",
+    "dish": "Akoumé de milho com molho de tomate e peixe defumado",
+    "region": "africa-oeste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2"
+      },
+      {
+        "name": "Óleo",
+        "amount": "1/3 de xícara"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Tomate",
+        "amount": "4"
+      },
+      {
+        "name": "Água",
+        "amount": "4 xícaras"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "1"
+      },
+      {
+        "name": "Farinha de milho (fubá fino)",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Gengibre ralado",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Peixe defumado",
+        "amount": "300 g"
+      },
+      {
+        "name": "Pasta de tomate",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Camarão seco",
+        "amount": "2 colheres (sopa)"
+      }
+    ],
+    "steps": [
+      "Bata cebola, tomate, alho, gengibre e pimenta no liquidificador.",
+      "Aqueça o óleo, frite a pasta de tomate e junte o molho batido.",
+      "Cozinhe 20 minutos, acrescente o peixe e o camarão seco e acerte o sal.",
+      "Ferva 3 xícaras de água, misture a farinha com a água restante e despeje, mexendo forte até virar uma massa lisa.",
+      "Modele em bolas e sirva com o molho."
+    ],
+    "time": "50 min",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O akoumé é uma massa de milho que se come com as mãos, mergulhando bolinhas no molho. O ponto certo é uma massa lisa e firme."
+  },
+  {
+    "slug": "zm-nshima-com-kapenta-e-molho-de-tomate",
+    "country": "ZM",
+    "dish": "Nshima com kapenta e molho de tomate",
+    "region": "africa-sul",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Óleo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Tomate",
+        "amount": "3"
+      },
+      {
+        "name": "Água",
+        "amount": "4 xícaras"
+      },
+      {
+        "name": "Farinha de milho branca (fubá fino)",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Pimentão verde",
+        "amount": "1/2"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "1"
+      },
+      {
+        "name": "Folhas de abóbora ou couve",
+        "amount": "1 maço"
+      },
+      {
+        "name": "Peixinhos secos (kapenta ou sardinha seca)",
+        "amount": "200 g"
+      },
+      {
+        "name": "Amendoim moído",
+        "amount": "2 colheres (sopa)"
+      }
+    ],
+    "steps": [
+      "Lave os peixinhos secos e frite no óleo até ficarem crocantes. Reserve.",
+      "Na mesma panela, refogue cebola, alho, pimentão e pimenta e junte o tomate até desmanchar.",
+      "Devolva o peixe, acerte o sal e cozinhe 10 minutos.",
+      "Cozinhe as folhas em água e sal e finalize com o amendoim.",
+      "Ferva 3 xícaras de água, misture a farinha com a água fria restante, junte e mexa forte até firmar. Sirva tudo."
+    ],
+    "time": "50 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "O kapenta é um peixinho pequeno, vendido seco. A nshima se come com as mãos, em bolinhas amassadas e mergulhadas no molho."
   }
 ]

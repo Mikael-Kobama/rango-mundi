@@ -1,6 +1,7 @@
 "use client";
 
 import { useId, useMemo, useState } from "react";
+import { Flag } from "./Flag";
 import { sfx } from "../lib/sfx";
 import { COUNTRIES, type Country } from "../lib/countries.generated";
 
@@ -12,7 +13,7 @@ const norm = (s: string) =>
     .toLowerCase()
     .trim();
 
-const SEARCHABLE = COUNTRIES.map((c) => ({ c, key: norm(c.name) }));
+const SEARCHABLE = COUNTRIES.filter((c) => c.sovereign).map((c) => ({ c, key: norm(c.name) }));
 
 type Props = {
   /** países já chutados (códigos), pra sumirem da lista */
@@ -120,6 +121,7 @@ export function GuessBox({ guessed, disabled, onGuess }: Props) {
               onMouseEnter={() => setCursor(i)}
               className={`cursor-pointer px-4 py-2.5 ${i === cursor ? "bg-mustard/40" : ""}`}
             >
+              <Flag a2={c.a2} className="mr-2.5 align-[-2px]" />
               {c.name}
             </li>
           ))}

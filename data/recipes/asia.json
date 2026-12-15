@@ -40,6 +40,18 @@
       {
         "name": "Bacon fatiado",
         "amount": "4 fatias"
+      },
+      {
+        "name": "Beni shoga (gengibre em conserva vermelho)",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Aonori (alga verde em pó)",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Tenkasu (farelos de massa de tempurá)",
+        "amount": "3 colheres (sopa)"
       }
     ],
     "steps": [
@@ -47,7 +59,11 @@
       "Despeje numa frigideira untada, cubra com o bacon e doure dos dois lados, uns 5 minutos cada.",
       "Pincele com o molho okonomi e faça riscos de maionese por cima.",
       "Finalize com os flocos de bonito, que balançam com o calor."
-    ]
+    ],
+    "time": "30 min",
+    "servings": 2,
+    "difficulty": "fácil",
+    "note": "Okonomi quer dizer mais ou menos \"o que você gosta\", então cada cozinheiro põe o que quiser. A massa não deve ser batida demais, senão fica dura."
   },
   {
     "slug": "kr-bibimbap",
@@ -90,6 +106,18 @@
       {
         "name": "Kimchi",
         "amount": "a gosto"
+      },
+      {
+        "name": "Sementes de gergelim torradas",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Folhas de perilla",
+        "amount": "4"
+      },
+      {
+        "name": "Samjang (pasta de soja e pimenta pra embrulhar)",
+        "amount": "1 colher (sopa)"
       }
     ],
     "steps": [
@@ -97,7 +125,11 @@
       "Tempere a carne com shoyu e gergelim e doure numa frigideira bem quente.",
       "Monte o arroz quente numa tigela e arrume tudo por cima, em fileiras, sem misturar.",
       "Coloque o ovo frito, o gochujang e o kimchi e misture tudo na hora de comer."
-    ]
+    ],
+    "time": "50 min",
+    "servings": 2,
+    "difficulty": "médio",
+    "note": "No prato servido em panela de pedra quente, o arroz do fundo vira uma crosta crocante, a parte que todo mundo disputa."
   },
   {
     "slug": "cn-mapo-tofu",
@@ -140,6 +172,18 @@
       {
         "name": "Cebolinha",
         "amount": "2 talos"
+      },
+      {
+        "name": "Douchi (feijão-preto fermentado)",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Maisena",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Óleo de pimenta de Sichuan",
+        "amount": "1 colher (chá)"
       }
     ],
     "steps": [
@@ -147,7 +191,11 @@
       "Acrescente 1 xícara de água e o molho de soja e deixe ferver.",
       "Coloque o tofu com cuidado e cozinhe por 5 minutos sem mexer muito.",
       "Engrosse com maisena dissolvida e finalize com pimenta de Sichuan e cebolinha."
-    ]
+    ],
+    "time": "30 min",
+    "servings": 3,
+    "difficulty": "médio",
+    "note": "O formigamento na boca vem da pimenta de Sichuan, não do ardido. Ela é moída na hora e posta só no final pra não perder o perfume."
   },
   {
     "slug": "th-pad-thai",
@@ -190,6 +238,22 @@
       {
         "name": "Molho de peixe",
         "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Açúcar de palma",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Tofu firme em cubinhos",
+        "amount": "100 g"
+      },
+      {
+        "name": "Rabanete em conserva picado",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Cebolinha-chinesa (alho-poró fino)",
+        "amount": "1 punhado"
       }
     ],
     "steps": [
@@ -197,7 +261,11 @@
       "Misture o tamarindo, o molho de peixe e um pouco de açúcar de palma pro molho.",
       "Salteie alho e camarão em fogo alto, empurre pro canto e mexa os ovos.",
       "Junte o macarrão e o molho, os brotos e finalize com amendoim e limão."
-    ]
+    ],
+    "time": "35 min",
+    "servings": 2,
+    "difficulty": "médio",
+    "note": "Salteie em porções pequenas e fogo alto. Panela cheia demais cozinha o macarrão no vapor e ele vira uma massa mole."
   },
   {
     "slug": "vn-pho-bo",
@@ -240,6 +308,22 @@
       {
         "name": "Manjericão tailandês",
         "amount": "um maço"
+      },
+      {
+        "name": "Sementes de coentro",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cravo",
+        "amount": "3"
+      },
+      {
+        "name": "Coentro-de-caboclo (ngo gai)",
+        "amount": "1 punhado"
+      },
+      {
+        "name": "Molho hoisin e pimenta fresca",
+        "amount": "a gosto"
       }
     ],
     "steps": [
@@ -247,7 +331,11 @@
       "Torre canela e anis numa panela seca e junte ao caldo. Tempere com molho de peixe.",
       "Cozinhe o macarrão e coloque em tigelas com a carne crua fatiada por cima.",
       "Despeje o caldo fervendo (ele cozinha a carne) e sirva com manjericão, limão e brotos."
-    ]
+    ],
+    "time": "3h30",
+    "servings": 4,
+    "difficulty": "trabalhoso",
+    "note": "O segredo de um caldo limpo é escaldar os ossos antes e nunca deixar ferver forte. Espume sempre que subir impureza."
   },
   {
     "slug": "in-dal-tadka",
@@ -290,6 +378,22 @@
       {
         "name": "Pimenta seca",
         "amount": "2"
+      },
+      {
+        "name": "Sementes de mostarda",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Asafétida (hing)",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Folhas de curry",
+        "amount": "8"
+      },
+      {
+        "name": "Coentro fresco picado",
+        "amount": "2 colheres (sopa)"
       }
     ],
     "steps": [
@@ -297,7 +401,11 @@
       "Refogue a cebola e o tomate até virar uma pasta e junte à lentilha.",
       "Faça o tadka: aqueça o ghee e frite o cominho e a pimenta seca até crepitar.",
       "Despeje o tadka quente sobre o dal e finalize com garam masala."
-    ]
+    ],
+    "time": "45 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Tadka é o tempero frito no óleo ou ghee e despejado no fim. O chiado na panela é o sinal de que as especiarias acordaram."
   },
   {
     "slug": "tr-menemen",
@@ -336,6 +444,22 @@
       {
         "name": "Pão turco",
         "amount": "pra molhar"
+      },
+      {
+        "name": "Cebola picada",
+        "amount": "1/2"
+      },
+      {
+        "name": "Pimenta em flocos (isot)",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Salsinha picada",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Sucuk em rodelas (linguiça defumada)",
+        "amount": "80 g"
       }
     ],
     "steps": [
@@ -343,7 +467,11 @@
       "Cozinhe até virar um molho espesso e tempere.",
       "Quebre os ovos por cima e mexa de leve, deixando meio mole.",
       "Coloque o queijo, a pimenta Aleppo e sirva na própria frigideira, com pão pra molhar."
-    ]
+    ],
+    "time": "25 min",
+    "servings": 2,
+    "difficulty": "fácil",
+    "note": "Quem põe cebola e quem não põe discutem até hoje. Pro ovo ficar cremoso, tire a frigideira do fogo quando ainda parecer meio mole."
   },
   {
     "slug": "lb-tabule",
@@ -382,6 +510,18 @@
       {
         "name": "Salsinha crespa",
         "amount": "4 maços, bem picada"
+      },
+      {
+        "name": "Pimenta síria (baharat) ou pimenta-da-jamaica",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Folhas de alface romana",
+        "amount": "8"
+      },
+      {
+        "name": "Pepino picado",
+        "amount": "1/2"
       }
     ],
     "steps": [
@@ -389,7 +529,11 @@
       "Pique a salsinha bem fininha (é ela a estrela, não o trigo).",
       "Misture tudo com cebola, tomate em cubos e hortelã.",
       "Tempere com azeite e sal e sirva gelado, com folhas de alface pra enrolar."
-    ]
+    ],
+    "time": "30 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Nesta salada a erva manda e o trigo é só coadjuvante. Seque bem a salsinha depois de lavar, senão o prato fica aguado."
   },
   {
     "slug": "uz-plov-osh",
@@ -432,6 +576,22 @@
       {
         "name": "Grão-de-bico",
         "amount": "1/2 xícara"
+      },
+      {
+        "name": "Uvas-passas escuras",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Berberis seco",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Pimenta-do-reino em grãos",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Gordura de cauda de carneiro ou banha",
+        "amount": "2 colheres (sopa)"
       }
     ],
     "steps": [
@@ -439,7 +599,11 @@
       "Junte as cenouras, o grão-de-bico, o cominho e o sal e refogue.",
       "Cubra com água, cozinhe 40 minutos (o zirvak) e espalhe o arroz sem misturar.",
       "Enterre a cabeça de alho no meio, tampe e cozinhe em fogo baixo até secar. Misture só no final."
-    ]
+    ],
+    "time": "2h",
+    "servings": 6,
+    "difficulty": "trabalhoso",
+    "note": "Tradicionalmente é feito por homens em caldeirão grande, em festas e casamentos. O refogado base se chama zirvak."
   },
   {
     "slug": "my-arroz-cozido-no-leite-de-coco",
@@ -478,6 +642,22 @@
       {
         "name": "Molho de pimenta com anchova",
         "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Anchovas secas fritas (ikan bilis)",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Cebola roxa",
+        "amount": "1"
+      },
+      {
+        "name": "Gengibre fatiado",
+        "amount": "2 fatias"
+      },
+      {
+        "name": "Pasta de camarão fermentado (belacan)",
+        "amount": "1 colher (chá)"
       }
     ],
     "steps": [
@@ -485,7 +665,11 @@
       "Prepare o molho refogando a pimenta com cebola e as anchovas.",
       "Corte o pepino e os ovos em fatias.",
       "Monte o prato com arroz, molho, amendoim, ovos e pepino."
-    ]
+    ],
+    "time": "50 min",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O arroz perfumado de coco com pandan e gengibre costuma ser café da manhã. O molho de pimenta é o que dá a assinatura ao prato."
   },
   {
     "slug": "ph-frango-cozido-no-vinagre-e-molho-de-soja",
@@ -524,6 +708,22 @@
       {
         "name": "Arroz branco",
         "amount": "para acompanhar"
+      },
+      {
+        "name": "Açúcar mascavo",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Batata em pedaços",
+        "amount": "1"
+      },
+      {
+        "name": "Cebolinha picada",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Óleo de coco ou de milho",
+        "amount": "2 colheres (sopa)"
       }
     ],
     "steps": [
@@ -531,7 +731,11 @@
       "Doure em panela e junte a marinada, o vinagre, a pimenta e o louro.",
       "Não mexa até ferver, pra o vinagre perder a acidez forte.",
       "Cozinhe até o molho reduzir e sirva com arroz."
-    ]
+    ],
+    "time": "1h",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Vinagre e sal conservam a carne, e por isso o prato dura dias e ainda melhora no dia seguinte. Cada família tem a sua versão."
   },
   {
     "slug": "kh-peixe-cozido-no-vapor-em-folha-de-bananeira",
@@ -570,6 +774,22 @@
       {
         "name": "Pasta de ervas e especiarias (kroeung)",
         "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Raiz de galanga",
+        "amount": "1 pedaço pequeno"
+      },
+      {
+        "name": "Folhas de limão kaffir",
+        "amount": "4"
+      },
+      {
+        "name": "Cúrcuma fresca",
+        "amount": "1 pedaço pequeno"
+      },
+      {
+        "name": "Pasta de peixe fermentado (prahok)",
+        "amount": "1 colher (chá)"
       }
     ],
     "steps": [
@@ -577,7 +797,11 @@
       "Misture com o leite de coco e o peixe em pedaços.",
       "Divida em folhas de bananeira e feche como trouxinhas.",
       "Cozinhe no vapor por 25 minutos e sirva com arroz."
-    ]
+    ],
+    "time": "50 min",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Passe a folha de bananeira rapidamente pela chama ou água quente pra ela amolecer e não rachar ao dobrar."
   },
   {
     "slug": "mm-salada-de-folhas-de-cha-fermentadas",
@@ -616,6 +840,22 @@
       {
         "name": "Folhas de chá fermentadas",
         "amount": "1/2 xícara"
+      },
+      {
+        "name": "Feijão-fava frito crocante",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Lentilhas fritas crocantes",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Pimenta verde fresca",
+        "amount": "1"
+      },
+      {
+        "name": "Camarão seco",
+        "amount": "1 colher (sopa)"
       }
     ],
     "steps": [
@@ -623,7 +863,11 @@
       "Fatie o repolho e o tomate.",
       "Misture com as folhas de chá temperadas.",
       "Cubra com alho frito, gergelim e amendoim."
-    ]
+    ],
+    "time": "20 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Aqui o chá é comido como verdura, e não bebido. Diferentes texturas crocantes são o grande charme do prato."
   },
   {
     "slug": "np-bolinhos-recheados-cozidos-no-vapor",
@@ -662,6 +906,22 @@
       {
         "name": "Molho de tomate picante",
         "amount": "1/2 xícara"
+      },
+      {
+        "name": "Sementes de gergelim torradas",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Timur (pimenta de Sichuan das montanhas)",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Garam masala",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cúrcuma",
+        "amount": "1/2 colher (chá)"
       }
     ],
     "steps": [
@@ -669,7 +929,11 @@
       "Misture a carne com cebola, gengibre, alho, coentro e cominho.",
       "Abra rodelas finas, recheie e feche com pregas.",
       "Cozinhe no vapor por 12 minutos e sirva com o molho."
-    ]
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O molho de tomate com gergelim, que costuma acompanhar, ganha um toque de pimenta que lembra uma leve dormência na língua."
   },
   {
     "slug": "lk-curry-de-peixe-e-coco",
@@ -708,6 +972,26 @@
       {
         "name": "Tamarindo",
         "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Folhas de curry",
+        "amount": "10"
+      },
+      {
+        "name": "Pó de curry de Sri Lanka torrado",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Folha de pandan (rampe)",
+        "amount": "1 pedaço"
+      },
+      {
+        "name": "Canela em pau",
+        "amount": "1"
+      },
+      {
+        "name": "Sementes de feno-grego",
+        "amount": "1/2 colher (chá)"
       }
     ],
     "steps": [
@@ -715,7 +999,11 @@
       "Junte o tomate, a pimenta e o tamarindo.",
       "Coloque o peixe e o leite de coco e cozinhe sem tampar por uns 15 minutos.",
       "Sirva com arroz."
-    ]
+    ],
+    "time": "40 min",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O tamarindo (goraka, na versão local) dá acidez e ajuda a conservar o peixe. O curry melhora depois de descansar uma noite."
   },
   {
     "slug": "bd-peixe-em-molho-de-mostarda",
@@ -754,6 +1042,22 @@
       {
         "name": "Arroz",
         "amount": "para acompanhar"
+      },
+      {
+        "name": "Sementes de mostarda pretas inteiras",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Coco ralado fresco",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Pimenta-de-caiena em pó",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Folhas de coentro",
+        "amount": "1 punhado"
       }
     ],
     "steps": [
@@ -761,7 +1065,11 @@
       "Bata a mostarda com água e pimentas verdes.",
       "Aqueça o óleo de mostarda, junte o molho e o peixe.",
       "Cozinhe por 8 minutos e sirva com arroz."
-    ]
+    ],
+    "time": "40 min",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Moa a mostarda com água fria e não deixe cozinhar demais, senão fica amarga. O óleo de mostarda tem que fumegar antes de usar."
   },
   {
     "slug": "pk-cozido-de-carne-e-arroz-com-especiarias",
@@ -800,6 +1108,22 @@
       {
         "name": "Cardamomo e canela",
         "amount": "a gosto"
+      },
+      {
+        "name": "Açafrão dissolvido em leite",
+        "amount": "1/4 de xícara"
+      },
+      {
+        "name": "Folhas de hortelã",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Ameixa seca",
+        "amount": "6"
+      },
+      {
+        "name": "Folhas de louro e cravo",
+        "amount": "2 de cada"
       }
     ],
     "steps": [
@@ -807,7 +1131,11 @@
       "Junte a carne, alho, gengibre, iogurte e as especiarias e cozinhe até macia.",
       "Cozinhe o arroz em água temperada até quase pronto.",
       "Monte em camadas na panela, tampe e deixe no vapor por 20 minutos."
-    ]
+    ],
+    "time": "2h",
+    "servings": 6,
+    "difficulty": "trabalhoso",
+    "note": "O arroz é montado em camadas e cozido no próprio vapor da carne (dum). Uma tampa bem fechada e fogo baixo fazem toda a diferença."
   },
   {
     "slug": "ir-arroz-com-frango-e-acafrao",
@@ -846,6 +1174,22 @@
       {
         "name": "Pistache",
         "amount": "1/4 xícara"
+      },
+      {
+        "name": "Água de rosas",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Amêndoas laminadas",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Cenoura em palitos finos",
+        "amount": "1"
+      },
+      {
+        "name": "Cardamomo moído",
+        "amount": "1/2 colher (chá)"
       }
     ],
     "steps": [
@@ -853,7 +1197,11 @@
       "Ferva o arroz rapidamente e escorra.",
       "Faça uma crosta com iogurte e arroz no fundo da panela e monte o resto por cima.",
       "Tampe com um pano, cozinhe em fogo baixo e finalize com berberis e pistache."
-    ]
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "trabalhoso",
+    "note": "A crosta dourada do fundo da panela se chama tahdig e é a parte mais disputada da mesa. Cubra a tampa com um pano pra absorver o vapor."
   },
   {
     "slug": "sa-arroz-com-carne-e-especiarias-suaves",
@@ -892,6 +1240,22 @@
       {
         "name": "Uvas-passas e amêndoas",
         "amount": "1/4 xícara"
+      },
+      {
+        "name": "Canela em pau",
+        "amount": "1"
+      },
+      {
+        "name": "Cravo",
+        "amount": "4"
+      },
+      {
+        "name": "Pimenta-da-jamaica",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Pimenta preta moída",
+        "amount": "1/2 colher (chá)"
       }
     ],
     "steps": [
@@ -899,7 +1263,11 @@
       "Acrescente tomate, limão seco e especiarias e cubra com água.",
       "Cozinhe até a carne soltar e use o caldo pra cozinhar o arroz.",
       "Sirva com passas e amêndoas por cima."
-    ]
+    ],
+    "time": "1h30",
+    "servings": 5,
+    "difficulty": "médio",
+    "note": "Muitas vezes é servido numa bandeja grande, e a família come junto, da mesma travessa. O limão seco dá um toque azedinho e defumado."
   },
   {
     "slug": "jo-cordeiro-cozido-em-iogurte-fermentado",
@@ -938,6 +1306,22 @@
       {
         "name": "Pão fino",
         "amount": "4"
+      },
+      {
+        "name": "Jameed (iogurte de cabra seco e salgado) reidratado",
+        "amount": "1 bola"
+      },
+      {
+        "name": "Pimenta síria",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Salsinha picada",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Folhas de louro",
+        "amount": "2"
       }
     ],
     "steps": [
@@ -945,7 +1329,11 @@
       "Dilua o iogurte seco em água e aqueça sem parar de mexer pra não talhar.",
       "Junte a carne ao molho e cozinhe por 20 minutos.",
       "Sirva sobre pão com arroz e finalize com as castanhas douradas."
-    ]
+    ],
+    "time": "2h30",
+    "servings": 6,
+    "difficulty": "trabalhoso",
+    "note": "O iogurte é seco e salgado pra durar meses no deserto e só então reidratado. Mexa sempre no mesmo sentido pra não talhar."
   },
   {
     "slug": "ge-pao-recheado-de-queijo",
@@ -984,6 +1372,22 @@
       {
         "name": "Queijo muçarela",
         "amount": "200 g"
+      },
+      {
+        "name": "Queijo sulguni",
+        "amount": "200 g"
+      },
+      {
+        "name": "Gema de ovo pra pincelar",
+        "amount": "1"
+      },
+      {
+        "name": "Açúcar",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Iogurte natural na massa",
+        "amount": "2 colheres (sopa)"
       }
     ],
     "steps": [
@@ -991,7 +1395,11 @@
       "Modele em barquinhos.",
       "Recheie com a mistura de queijos e asse até dourar.",
       "Coloque um ovo e manteiga no centro e sirva na hora."
-    ]
+    ],
+    "time": "2h",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O formato de barquinho com o ovo no meio é de uma região litorânea e lembra um barco com o sol. Rasgue o pão e mergulhe na gema."
   },
   {
     "slug": "kz-macarrao-caseiro-com-carne-de-cavalo-ou-boi",
@@ -1030,6 +1438,18 @@
       {
         "name": "Endro",
         "amount": "a gosto"
+      },
+      {
+        "name": "Linguiça de cavalo (kazy)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Salsinha picada",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1 colher (chá)"
       }
     ],
     "steps": [
@@ -1037,7 +1457,11 @@
       "Faça a massa e abra em losangos finos.",
       "Cozinhe a massa no próprio caldo da carne.",
       "Monte com a carne desfiada, cebola cozida e caldo por cima."
-    ]
+    ],
+    "time": "2h30",
+    "servings": 6,
+    "difficulty": "trabalhoso",
+    "note": "O nome quer dizer \"cinco dedos\", porque tradicionalmente se come com as mãos. O caldo vai numa tigelinha à parte, pra beber."
   },
   {
     "slug": "mn-pasteis-de-carne-fritos",
@@ -1076,6 +1500,22 @@
       {
         "name": "Cominho",
         "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Gordura de carneiro",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Cebolinha picada",
+        "amount": "3 talos"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Chá de sal (suutei tsai) ou água fria",
+        "amount": "1/4 de xícara"
       }
     ],
     "steps": [
@@ -1083,7 +1523,11 @@
       "Misture a carne com cebola, alho, caldo e cominho.",
       "Abra rodelas, recheie e feche em meia-lua.",
       "Frite em óleo quente até dourar."
-    ]
+    ],
+    "time": "1h",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O caldo no recheio é o que deixa o pastel suculento. Mexa a carne com a água sempre na mesma direção até ficar bem ligada."
   },
   {
     "slug": "tw-macarrao-com-carne-em-sopa-de-tomate",
@@ -1122,6 +1566,22 @@
       {
         "name": "Pasta de pimenta fermentada",
         "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Pasta de feijão-fava com pimenta (doubanjiang)",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Tomate maduro picado",
+        "amount": "3"
+      },
+      {
+        "name": "Vinho de arroz (shaoxing)",
+        "amount": "1/4 de xícara"
+      },
+      {
+        "name": "Acelga em conserva (suan cai)",
+        "amount": "2 colheres (sopa)"
       }
     ],
     "steps": [
@@ -1129,7 +1589,11 @@
       "Junte molho de soja, anis-estrelado e água e cozinhe por 2 horas.",
       "Cozinhe o macarrão separadamente.",
       "Sirva o macarrão com a carne, o caldo e cebolinha."
-    ]
+    ],
+    "time": "2h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "É considerado um prato nacional da ilha, nascido de cozinheiros de várias regiões. Cada barraca guarda a sua receita de caldo."
   },
   {
     "slug": "af-arroz-com-cenoura-e-passas",
@@ -1168,6 +1632,22 @@
       {
         "name": "Pistache",
         "amount": "1/4 xícara"
+      },
+      {
+        "name": "Cominho moído",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Amêndoas laminadas",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Açúcar",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Canela em pó",
+        "amount": "1/2 colher (chá)"
       }
     ],
     "steps": [
@@ -1175,7 +1655,11 @@
       "Cozinhe o arroz no caldo da carne.",
       "Corte a cenoura em palitos e salteie com açúcar e passas.",
       "Monte o arroz com a carne e a cenoura por cima."
-    ]
+    ],
+    "time": "2h",
+    "servings": 6,
+    "difficulty": "médio",
+    "note": "As cenouras e passas por cima dão um doce que contrasta com a carne. O arroz fica em camadas e cozinha no vapor de panela tampada."
   },
   {
     "slug": "iq-peixe-de-rio-assado-na-fogueira",
@@ -1214,6 +1698,22 @@
       {
         "name": "Pão sírio",
         "amount": "4"
+      },
+      {
+        "name": "Cúrcuma",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Azeite",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Cebola roxa em rodelas",
+        "amount": "1"
       }
     ],
     "steps": [
@@ -1221,6 +1721,1397 @@
       "Espete e asse em fogo de brasa até a pele dourar.",
       "Sirva sobre pão com tomate e cebola em rodelas.",
       "Finalize com limão."
-    ]
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O peixe é aberto, espetado em pé ao redor das brasas e assado devagar, com a pele pra o fogo. Leva horas no formato tradicional."
+  },
+  {
+    "slug": "am-ghapama",
+    "country": "AM",
+    "dish": "Ghapama",
+    "region": "asia-medio",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Mel",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Abóbora pequena redonda",
+        "amount": "1 de uns 2 kg"
+      },
+      {
+        "name": "Arroz",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Damascos secos",
+        "amount": "1/2 xícara picados"
+      },
+      {
+        "name": "Uvas-passas",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Ameixas secas",
+        "amount": "1/2 xícara picadas"
+      },
+      {
+        "name": "Nozes",
+        "amount": "1/2 xícara picadas"
+      },
+      {
+        "name": "Amêndoas",
+        "amount": "1/4 de xícara"
+      },
+      {
+        "name": "Canela em pó",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Água quente",
+        "amount": "1 xícara"
+      }
+    ],
+    "steps": [
+      "Corte a tampa da abóbora, retire as sementes e pincele o interior com manteiga e sal.",
+      "Cozinhe o arroz por 10 minutos em água salgada e escorra.",
+      "Misture o arroz com as frutas secas, as nozes, as amêndoas, a canela, metade do mel e a manteiga restante derretida.",
+      "Recheie a abóbora, regue com o mel que sobrou e a água quente, e feche com a tampa.",
+      "Asse a 180 °C por 1h15, até a casca ficar macia, e sirva em fatias com o recheio."
+    ],
+    "time": "1h45",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Tradicionalmente aparece na mesa de fim de ano. A graça é servir a abóbora inteira e cortar na frente de todo mundo."
+  },
+  {
+    "slug": "az-dushbara",
+    "country": "AZ",
+    "dish": "Dushbara",
+    "region": "asia-medio",
+    "ingredients": [
+      {
+        "name": "Farinha de trigo",
+        "amount": "3 xícaras"
+      },
+      {
+        "name": "Ovo",
+        "amount": "1"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Água",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 grande ralada"
+      },
+      {
+        "name": "Carne de carneiro moída",
+        "amount": "300 g"
+      },
+      {
+        "name": "Caldo de carne",
+        "amount": "1,5 litro"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Vinagre",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Hortelã seca",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Coentro fresco",
+        "amount": "1 punhado"
+      }
+    ],
+    "steps": [
+      "Faça uma massa firme com farinha, ovo, sal e água e deixe descansar 20 minutos.",
+      "Misture a carne com a cebola, sal e pimenta para o recheio.",
+      "Abra a massa bem fina, corte quadradinhos de 2 cm e ponha uma pitada de recheio em cada um, fechando como trouxinhas.",
+      "Ferva o caldo e cozinhe as trouxinhas por uns 12 minutos.",
+      "Amasse o alho com o vinagre e a hortelã e sirva por cima, com coentro picado."
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "trabalhoso",
+    "note": "São dumplings minúsculos, do tamanho de uma unha. Quanto menor, mais elogiada é a cozinheira."
+  },
+  {
+    "slug": "bh-muhammar",
+    "country": "BH",
+    "dish": "Muhammar",
+    "region": "asia-medio",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Água",
+        "amount": "3 xícaras"
+      },
+      {
+        "name": "Arroz",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Açúcar",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Água de rosas",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Cardamomo em pó",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Açafrão",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Tâmaras",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Xarope de tâmaras",
+        "amount": "1/4 de xícara"
+      },
+      {
+        "name": "Manteiga clarificada (ghee)",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Cravo-da-índia",
+        "amount": "3 unidades"
+      },
+      {
+        "name": "Peixe frito",
+        "amount": "4 filés para acompanhar"
+      }
+    ],
+    "steps": [
+      "Lave o arroz e cozinhe com a água, o sal e o cravo até ficar bem macio e quase desmanchando.",
+      "Dissolva o açafrão em duas colheres de água quente e junte ao arroz.",
+      "Acrescente o açúcar, o xarope de tâmaras, o cardamomo e a água de rosas e mexa em fogo baixo.",
+      "Amasse as tâmaras e misture, deixando adoçar bem.",
+      "Finalize com o ghee e sirva morno, com o peixe frito ao lado."
+    ],
+    "time": "50 min",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "É um arroz doce e escuro, servido com peixe frito, uma combinação que surpreende quem nunca provou."
+  },
+  {
+    "slug": "bn-ambuyat",
+    "country": "BN",
+    "dish": "Ambuyat",
+    "region": "asia-sudeste",
+    "ingredients": [
+      {
+        "name": "Água",
+        "amount": "1,5 xícara"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Amido de sagu",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Limão",
+        "amount": "2 espremidos"
+      },
+      {
+        "name": "Cebola roxa",
+        "amount": "1 pequena"
+      },
+      {
+        "name": "Pimenta vermelha",
+        "amount": "3 unidades"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Camarão seco",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Pasta de camarão (belacan)",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Manga verde",
+        "amount": "1/2 ralada"
+      },
+      {
+        "name": "Peixe frito",
+        "amount": "4 postas"
+      },
+      {
+        "name": "Legumes cozidos no vapor",
+        "amount": "2 xícaras"
+      }
+    ],
+    "steps": [
+      "Misture o amido de sagu com meia xícara de água fria até dissolver.",
+      "Ferva a água restante e despeje sobre a mistura, mexendo rápido até virar uma massa translúcida e pegajosa.",
+      "Soque a cebola, a pimenta, o alho, o camarão seco e o belacan e misture com o suco do limão e a manga ralada para fazer o molho.",
+      "Enrole a massa de sagu em dois pauzinhos ou garfo, mergulhe no molho e coma de uma vez.",
+      "Sirva com o peixe frito e os legumes ao lado."
+    ],
+    "time": "30 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "A massa quase não tem gosto, quem manda é o molho. E se come enrolando e engolindo, sem mastigar muito."
+  },
+  {
+    "slug": "bt-ema-datshi",
+    "country": "BT",
+    "dish": "Ema datshi",
+    "region": "asia-sul",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 média em fatias"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2 em cubos"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Água",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Óleo",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Pimentas verdes grandes",
+        "amount": "10 abertas ao meio"
+      },
+      {
+        "name": "Queijo fresco de leite de vaca",
+        "amount": "250 g"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Arroz vermelho",
+        "amount": "2 xícaras cozido"
+      },
+      {
+        "name": "Pimenta seca em flocos",
+        "amount": "1 colher (chá)"
+      }
+    ],
+    "steps": [
+      "Em uma panela, junte a cebola, o alho, o tomate, a água e o óleo e cozinhe 5 minutos.",
+      "Acrescente as pimentas e cozinhe em fogo médio até amolecerem.",
+      "Esfarele o queijo por cima, junte a manteiga e o sal e tampe.",
+      "Cozinhe em fogo baixo por uns 5 minutos, até o queijo derreter em um molho cremoso.",
+      "Sirva bem quente com o arroz vermelho."
+    ],
+    "time": "25 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Para eles, pimenta é legume, não tempero, e o prato é feito com um monte dela. Para um nível mais ameno, tire as sementes."
+  },
+  {
+    "slug": "qa-madrouba",
+    "country": "QA",
+    "dish": "Madrouba",
+    "region": "asia-medio",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "2 colheres (chá)"
+      },
+      {
+        "name": "Óleo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2 grandes"
+      },
+      {
+        "name": "Arroz",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Frango em pedaços",
+        "amount": "1 kg"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2 picados"
+      },
+      {
+        "name": "Alho",
+        "amount": "4 dentes"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 colher (sopa) ralado"
+      },
+      {
+        "name": "Cúrcuma",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cardamomo",
+        "amount": "4 vagens"
+      },
+      {
+        "name": "Lima seca (loomi)",
+        "amount": "2"
+      },
+      {
+        "name": "Coentro fresco",
+        "amount": "1 maço"
+      }
+    ],
+    "steps": [
+      "Refogue a cebola no óleo, junte o alho e o gengibre e doure o frango por todos os lados.",
+      "Acrescente o tomate, a cúrcuma, o cardamomo, a lima seca e o sal e cubra com 1,5 litro de água.",
+      "Cozinhe 40 minutos, retire o frango e desfie.",
+      "Junte o arroz ao caldo e cozinhe mexendo até virar um mingau espesso.",
+      "Volte o frango desfiado, misture e sirva com coentro picado por cima."
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Mingau salgado e cremoso, muito servido em época de jejum e festas. Fica melhor quando o arroz quase se desmancha."
+  },
+  {
+    "slug": "kp-naengmyeon",
+    "country": "KP",
+    "dish": "Naengmyeon",
+    "region": "asia-leste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Açúcar",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Ovos",
+        "amount": "2 cozidos"
+      },
+      {
+        "name": "Pepino",
+        "amount": "1 em tirinhas"
+      },
+      {
+        "name": "Vinagre",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Caldo de carne gelado",
+        "amount": "1 litro"
+      },
+      {
+        "name": "Macarrão de trigo-sarraceno",
+        "amount": "300 g"
+      },
+      {
+        "name": "Pera asiática",
+        "amount": "1/2 em fatias"
+      },
+      {
+        "name": "Mostarda",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Rabanete em conserva",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Carne bovina cozida fatiada",
+        "amount": "200 g"
+      },
+      {
+        "name": "Caldo de kimchi de rabanete (dongchimi)",
+        "amount": "1 xícara"
+      }
+    ],
+    "steps": [
+      "Tempere o caldo gelado com sal, açúcar, vinagre e o caldo de dongchimi e leve à geladeira.",
+      "Cozinhe o macarrão por 2 minutos, lave em água gelada e escorra bem.",
+      "Divida o macarrão em tigelas e despeje o caldo bem frio.",
+      "Arrume por cima a carne, o pepino, a pera, o rabanete e metade de um ovo em cada tigela.",
+      "Sirva com mostarda e vinagre à parte, para ajustar na hora."
+    ],
+    "time": "40 min",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Macarrão gelado em caldo geladíssimo, que ganha fama ao ser comido até em pleno inverno."
+  },
+  {
+    "slug": "ae-luqaimat",
+    "country": "AE",
+    "dish": "Luqaimat",
+    "region": "asia-medio",
+    "ingredients": [
+      {
+        "name": "Farinha de trigo",
+        "amount": "1 e 1/2 xícara"
+      },
+      {
+        "name": "Água morna",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Açúcar",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Fermento biológico seco",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Óleo para fritar",
+        "amount": "500 ml"
+      },
+      {
+        "name": "Leite em pó",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Cardamomo em pó",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Açafrão",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Xarope de tâmaras",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Gergelim",
+        "amount": "1 colher (sopa)"
+      }
+    ],
+    "steps": [
+      "Misture a farinha, o leite em pó, o açúcar, o fermento, o sal, o cardamomo e o açafrão.",
+      "Junte a água morna e bata até obter uma massa mole, mais líquida que a de pão.",
+      "Cubra e deixe crescer por 1 hora.",
+      "Aqueça o óleo e faça bolinhas com uma colher, fritando até dourar.",
+      "Escorra, regue com o xarope de tâmaras e salpique gergelim."
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Bolinhas fritas crocantes por fora e macias por dentro, muito comuns no Ramadã. O truque é o óleo morno, não fervente."
+  },
+  {
+    "slug": "ye-saltah",
+    "country": "YE",
+    "dish": "Saltah",
+    "region": "asia-medio",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Óleo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 grande"
+      },
+      {
+        "name": "Tomate",
+        "amount": "3 maduros"
+      },
+      {
+        "name": "Alho",
+        "amount": "4 dentes"
+      },
+      {
+        "name": "Pimenta verde",
+        "amount": "1 picada"
+      },
+      {
+        "name": "Carne de carneiro ou frango",
+        "amount": "500 g"
+      },
+      {
+        "name": "Batata",
+        "amount": "2 em cubos"
+      },
+      {
+        "name": "Feno-grego",
+        "amount": "2 colheres (sopa) de sementes moídas"
+      },
+      {
+        "name": "Cominho",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Hilbeh (pasta de feno-grego)",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Pão achatado",
+        "amount": "4 unidades"
+      }
+    ],
+    "steps": [
+      "Refogue cebola e alho no óleo, junte a carne e doure.",
+      "Acrescente o tomate, a pimenta, o cominho e o sal e cubra de água.",
+      "Cozinhe até a carne ficar macia, juntando a batata nos últimos 15 minutos.",
+      "Bata o feno-grego com um pouco de água fria até formar uma espuma densa, o hilbeh.",
+      "Sirva o ensopado fervendo em tigela de pedra e cubra com o hilbeh."
+    ],
+    "time": "1h20",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Servido em panela de pedra fervendo, ainda borbulhando na mesa. Come-se com pão, sem talher."
+  },
+  {
+    "slug": "id-gado-gado",
+    "country": "ID",
+    "dish": "Gado-gado",
+    "region": "asia-sudeste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Ovos",
+        "amount": "4 cozidos"
+      },
+      {
+        "name": "Batata",
+        "amount": "3 médias"
+      },
+      {
+        "name": "Repolho",
+        "amount": "1/4 em tiras"
+      },
+      {
+        "name": "Vagem",
+        "amount": "200 g"
+      },
+      {
+        "name": "Brotos de feijão",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Tofu",
+        "amount": "200 g frito"
+      },
+      {
+        "name": "Pepino",
+        "amount": "1 fatiado"
+      },
+      {
+        "name": "Pasta de amendoim",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Pimenta vermelha",
+        "amount": "2"
+      },
+      {
+        "name": "Molho de soja doce (kecap manis)",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Camarão tipo crocante (kerupuk)",
+        "amount": "1 punhado"
+      }
+    ],
+    "steps": [
+      "Cozinhe batatas e vagem em água com sal e escalde o repolho e os brotos por 1 minuto.",
+      "Soque ou bata a pimenta com o amendoim e junte água morna e o kecap manis até virar um molho espesso.",
+      "Arrume os legumes, o ovo e o tofu em um prato.",
+      "Regue generosamente com o molho de amendoim.",
+      "Cubra com o kerupuk e sirva em temperatura ambiente."
+    ],
+    "time": "40 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "O nome quer dizer algo como mistura, e é isso mesmo. Quem manda de verdade é o molho de amendoim."
+  },
+  {
+    "slug": "il-shakshuka",
+    "country": "IL",
+    "dish": "Shakshuka",
+    "region": "asia-medio",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Azeite",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 grande"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Pimentão vermelho",
+        "amount": "1"
+      },
+      {
+        "name": "Tomates pelados",
+        "amount": "1 lata de 400 g"
+      },
+      {
+        "name": "Ovos",
+        "amount": "6"
+      },
+      {
+        "name": "Páprica doce",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cominho",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Pimenta calabresa",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Salsinha",
+        "amount": "1/2 maço"
+      },
+      {
+        "name": "Pão para acompanhar",
+        "amount": "4 fatias"
+      }
+    ],
+    "steps": [
+      "Refogue cebola, alho e pimentão no azeite até ficarem macios.",
+      "Junte páprica, cominho e pimenta e mexa por 1 minuto.",
+      "Acrescente os tomates e o sal e cozinhe 10 minutos até engrossar.",
+      "Faça seis covas no molho e quebre um ovo em cada.",
+      "Tampe e cozinhe em fogo baixo por 5 a 8 minutos e finalize com salsinha."
+    ],
+    "time": "35 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Frita-se tudo em uma só frigideira, que vai direto para a mesa. O pão serve para limpar o molho."
+  },
+  {
+    "slug": "kw-machboos",
+    "country": "KW",
+    "dish": "Machboos",
+    "region": "asia-medio",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "2 colheres (chá)"
+      },
+      {
+        "name": "Óleo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2 grandes"
+      },
+      {
+        "name": "Arroz basmati",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Frango em pedaços",
+        "amount": "1 kg"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2 picados"
+      },
+      {
+        "name": "Alho",
+        "amount": "4 dentes"
+      },
+      {
+        "name": "Cúrcuma",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cardamomo",
+        "amount": "4 vagens"
+      },
+      {
+        "name": "Canela em pau",
+        "amount": "1"
+      },
+      {
+        "name": "Limão seco (loomi)",
+        "amount": "2"
+      },
+      {
+        "name": "Mistura de especias baharat",
+        "amount": "1 colher (sopa)"
+      }
+    ],
+    "steps": [
+      "Doure a cebola no óleo, junte o alho e os frangos e sele por todos os lados.",
+      "Acrescente o tomate, o baharat, a cúrcuma, o cardamomo, a canela, o limão seco e o sal.",
+      "Cubra com água quente e cozinhe por 30 minutos.",
+      "Retire o frango, meça o caldo e cozinhe o arroz nele até secar.",
+      "Sirva o arroz com o frango por cima."
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Um arroz de panela única em que o limão seco dá a nota azeda que ninguém identifica de primeira."
+  },
+  {
+    "slug": "la-laap",
+    "country": "LA",
+    "dish": "Laap",
+    "region": "asia-sudeste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cebola roxa",
+        "amount": "1 pequena em fatias finas"
+      },
+      {
+        "name": "Limão",
+        "amount": "2 espremidos"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "3 talos"
+      },
+      {
+        "name": "Hortelã",
+        "amount": "1 maço"
+      },
+      {
+        "name": "Pimenta seca em flocos",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Carne de porco moída",
+        "amount": "400 g"
+      },
+      {
+        "name": "Molho de peixe",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Coentro",
+        "amount": "1/2 maço"
+      },
+      {
+        "name": "Arroz glutinoso tostado e moído",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Folhas de alface",
+        "amount": "8 para servir"
+      },
+      {
+        "name": "Arroz glutinoso",
+        "amount": "2 xícaras cozido no vapor"
+      }
+    ],
+    "steps": [
+      "Cozinhe a carne em uma frigideira com uma colher de água, sem óleo, até ficar firme.",
+      "Deixe amornar e misture o molho de peixe, o limão e o sal.",
+      "Junte cebola, cebolinha, hortelã e coentro picados.",
+      "Acrescente a pimenta e o pó de arroz tostado, que dá perfume e liga o tempero.",
+      "Sirva com alface e o arroz glutinoso, comido com as mãos."
+    ],
+    "time": "30 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "O arroz tostado e moído é o segredo: dá aroma de castanha e textura ao prato. Come-se com bolinhos de arroz pegajoso."
+  },
+  {
+    "slug": "mv-mas-huni",
+    "country": "MV",
+    "dish": "Mas huni",
+    "region": "asia-sul",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 média picada"
+      },
+      {
+        "name": "Limão",
+        "amount": "1 espremido"
+      },
+      {
+        "name": "Pimenta verde",
+        "amount": "2"
+      },
+      {
+        "name": "Coco fresco ralado",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Atum cozido ou em lata",
+        "amount": "200 g"
+      },
+      {
+        "name": "Folhas de curry",
+        "amount": "6"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1/4 de colher (chá)"
+      },
+      {
+        "name": "Peixe seco (maldive fish)",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Roti (pão fino)",
+        "amount": "4 unidades"
+      },
+      {
+        "name": "Cebolinha picada",
+        "amount": "2 colheres (sopa)"
+      }
+    ],
+    "steps": [
+      "Esfarele o atum bem fino com um garfo.",
+      "Misture o coco ralado com cebola, pimenta verde e folhas de curry picadas.",
+      "Junte o atum, o limão, o sal e a pimenta-do-reino.",
+      "Adicione o peixe seco em pó e misture com as mãos.",
+      "Sirva com roti quentinho, como café da manhã."
+    ],
+    "time": "20 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Típico do café da manhã local, coberto com coco fresco e sem nenhum cozimento além do peixe. Sempre acompanhado de pão fino."
+  },
+  {
+    "slug": "om-shuwa",
+    "country": "OM",
+    "dish": "Shuwa",
+    "region": "asia-medio",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Alho",
+        "amount": "6 dentes"
+      },
+      {
+        "name": "Vinagre",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Óleo",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Cominho em pó",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Coentro em pó",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Cardamomo em pó",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Pimenta-da-jamaica",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Pasta de tamarindo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Pimenta seca",
+        "amount": "3"
+      },
+      {
+        "name": "Perna de cordeiro",
+        "amount": "1,5 kg"
+      },
+      {
+        "name": "Folhas de bananeira",
+        "amount": "4"
+      }
+    ],
+    "steps": [
+      "Bata o alho, o vinagre, o óleo, o tamarindo, as pimentas e todas as especiarias numa pasta.",
+      "Fure o cordeiro com a faca e esfregue a pasta, deixando marinar a noite toda.",
+      "Envolva a carne em folhas de bananeira e depois em papel alumínio.",
+      "Asse a 150 °C por 4 a 5 horas, até a carne soltar do osso.",
+      "Sirva com arroz temperado."
+    ],
+    "time": "6h",
+    "servings": 4,
+    "difficulty": "trabalhoso",
+    "note": "Tradicionalmente assada por um dia inteiro em forno subterrâneo, em festas. Em casa, o forno comum dá conta."
+  },
+  {
+    "slug": "kg-boorsok",
+    "country": "KG",
+    "dish": "Boorsok",
+    "region": "asia-central",
+    "ingredients": [
+      {
+        "name": "Farinha de trigo",
+        "amount": "4 xícaras"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Açúcar",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Fermento biológico seco",
+        "amount": "2 colheres (chá)"
+      },
+      {
+        "name": "Leite morno",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Manteiga derretida",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Óleo para fritar",
+        "amount": "1 litro"
+      },
+      {
+        "name": "Mel",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Kaymak ou nata",
+        "amount": "4 colheres (sopa)"
+      },
+      {
+        "name": "Chá preto",
+        "amount": "para servir"
+      },
+      {
+        "name": "Ovo",
+        "amount": "1"
+      }
+    ],
+    "steps": [
+      "Dissolva o fermento no leite morno com o açúcar.",
+      "Junte a farinha, o sal e a manteiga e sove até a massa ficar lisa.",
+      "Deixe crescer por 1 hora, abra com 1 cm de espessura e corte em losangos.",
+      "Frite em óleo quente até dourar dos dois lados.",
+      "Escorra e sirva com mel e nata, acompanhado de chá."
+    ],
+    "time": "1h40",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Pãozinho frito servido em toda mesa de festa, com chá. Oferecer é sinal de hospitalidade."
+  },
+  {
+    "slug": "ru-pelmeni",
+    "country": "RU",
+    "dish": "Pelmeni",
+    "region": "asia-russia",
+    "ingredients": [
+      {
+        "name": "Farinha de trigo",
+        "amount": "3 xícaras"
+      },
+      {
+        "name": "Ovo",
+        "amount": "1"
+      },
+      {
+        "name": "Sal",
+        "amount": "2 colheres (chá)"
+      },
+      {
+        "name": "Água",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 grande ralada"
+      },
+      {
+        "name": "Carne de porco moída",
+        "amount": "250 g"
+      },
+      {
+        "name": "Carne bovina moída",
+        "amount": "250 g"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Louro",
+        "amount": "2 folhas"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Smetana (creme azedo)",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Endro fresco",
+        "amount": "1 punhado"
+      }
+    ],
+    "steps": [
+      "Faça a massa com farinha, ovo, 1 colher de sal e água e deixe descansar 30 minutos.",
+      "Misture as carnes com a cebola, o restante do sal e a pimenta.",
+      "Abra a massa bem fina, corte discos de 5 cm, recheie e feche juntando as pontas.",
+      "Cozinhe em água fervente com louro até boiarem, uns 7 minutos.",
+      "Sirva com manteiga, smetana e endro."
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "trabalhoso",
+    "note": "Congelados em grandes quantidades no inverno e cozidos conforme a fome. A massa bem fina é a marca de quem sabe."
+  },
+  {
+    "slug": "sg-hainanese-chicken-rice",
+    "country": "SG",
+    "dish": "Hainanese chicken rice",
+    "region": "asia-sudeste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "2 colheres (chá)"
+      },
+      {
+        "name": "Óleo de gergelim",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Arroz jasmim",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Alho",
+        "amount": "4 dentes"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 pedaço de 5 cm"
+      },
+      {
+        "name": "Frango inteiro pequeno",
+        "amount": "1,3 kg"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "4 talos"
+      },
+      {
+        "name": "Pepino",
+        "amount": "1"
+      },
+      {
+        "name": "Molho de soja claro",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Folhas de pandan",
+        "amount": "2"
+      },
+      {
+        "name": "Pimenta vermelha",
+        "amount": "3"
+      },
+      {
+        "name": "Molho de pimenta com gengibre",
+        "amount": "4 colheres (sopa)"
+      }
+    ],
+    "steps": [
+      "Cozinhe o frango inteiro em água com gengibre, cebolinha e sal, sem ferver forte, por 40 minutos.",
+      "Passe o frango em água gelada para a pele ficar firme e unte com óleo de gergelim.",
+      "Refogue alho e gengibre, junte o arroz e cozinhe no caldo do frango com pandan.",
+      "Bata a pimenta com gengibre e um pouco de caldo para o molho.",
+      "Fatie o frango e sirva sobre o arroz com pepino, molho de soja e o molho de pimenta."
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Vendido em todo centro de alimentação popular. O caldo que sobra vira a sopa que acompanha."
+  },
+  {
+    "slug": "sy-muhammara",
+    "country": "SY",
+    "dish": "Muhammara",
+    "region": "asia-medio",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Azeite",
+        "amount": "1/3 de xícara"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Limão",
+        "amount": "1 espremido"
+      },
+      {
+        "name": "Pão sírio ou farinha de rosca",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Cominho",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Pimentões vermelhos assados",
+        "amount": "3"
+      },
+      {
+        "name": "Nozes",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Pimenta de Aleppo",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Melaço de romã",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Pimenta calabresa",
+        "amount": "1 pitada"
+      }
+    ],
+    "steps": [
+      "Asse os pimentões até a pele escurecer, tampe 10 minutos e descasque.",
+      "Toste as nozes numa frigideira seca por 3 minutos.",
+      "Bata no processador os pimentões, as nozes, o pão, o alho, o limão e o cominho.",
+      "Com o motor ligado, junte o azeite aos poucos, o melaço de romã e a pimenta.",
+      "Acerte o sal e sirva com pão e um fio de azeite."
+    ],
+    "time": "35 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Uma pasta de pimentão e nozes que chega à mesa como entrada, ao lado de pão. O melaço de romã dá o toque agridoce."
+  },
+  {
+    "slug": "tj-qurutob",
+    "country": "TJ",
+    "dish": "Qurutob",
+    "region": "asia-central",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Água",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Óleo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "3 grandes em rodelas"
+      },
+      {
+        "name": "Tomate",
+        "amount": "3 em cubos"
+      },
+      {
+        "name": "Pimentão",
+        "amount": "1 em cubos"
+      },
+      {
+        "name": "Coentro",
+        "amount": "1 maço"
+      },
+      {
+        "name": "Manjericão fresco",
+        "amount": "1/2 maço"
+      },
+      {
+        "name": "Qurut (bolas de iogurte salgado)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Pepino",
+        "amount": "1"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "2 colheres (sopa)"
+      }
+    ],
+    "steps": [
+      "Faça uma massa com farinha, sal e água, abra fina e asse como pão achatado em frigideira seca.",
+      "Rasgue o pão em pedaços e arrume em um prato fundo.",
+      "Dissolva o qurut em água morna, amassando até formar um molho cremoso e salgado, e despeje sobre o pão.",
+      "Doure a cebola no óleo e na manteiga até caramelizar.",
+      "Cubra com cebola, tomate, pepino, pimentão e ervas."
+    ],
+    "time": "50 min",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Prato nacional comido em roda, com a mão, em uma travessa grande. O molho de iogurte seco é o coração dele."
+  },
+  {
+    "slug": "tm-ichlekli",
+    "country": "TM",
+    "dish": "Ichlekli",
+    "region": "asia-medio",
+    "ingredients": [
+      {
+        "name": "Farinha de trigo",
+        "amount": "3 xícaras"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Água morna",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Óleo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "3 grandes picadas"
+      },
+      {
+        "name": "Carne de carneiro",
+        "amount": "400 g picada"
+      },
+      {
+        "name": "Gordura de carneiro ou manteiga",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cominho",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Coentro fresco",
+        "amount": "1/2 maço"
+      },
+      {
+        "name": "Gema de ovo",
+        "amount": "1 para pincelar"
+      },
+      {
+        "name": "Água",
+        "amount": "2 colheres (sopa)"
+      }
+    ],
+    "steps": [
+      "Faça a massa com farinha, sal, água e óleo e deixe descansar 30 minutos.",
+      "Misture a carne com a cebola, a gordura, o sal, a pimenta, o cominho e o coentro.",
+      "Abra a massa, corte discos grandes e distribua o recheio sobre metade de cada um.",
+      "Dobre ao meio, feche bem as bordas e pincele com gema e água.",
+      "Asse a 200 °C por 25 a 30 minutos, até dourar."
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Torta em meia-lua cheia de carne e cebola suculenta. Cuidado ao morder: o caldo escorre quente."
   }
 ]

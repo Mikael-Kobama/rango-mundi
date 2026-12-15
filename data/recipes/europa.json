@@ -36,6 +36,18 @@
       {
         "name": "Guanciale",
         "amount": "150 g em tiras"
+      },
+      {
+        "name": "Gema extra para finalizar",
+        "amount": "1"
+      },
+      {
+        "name": "Sal grosso para a água",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Pimenta-do-reino em grãos",
+        "amount": "para moer na hora"
       }
     ],
     "steps": [
@@ -43,7 +55,11 @@
       "Misture as gemas, o ovo, os queijos e bastante pimenta num pote.",
       "Cozinhe o espaguete em água salgada, escorra guardando uma concha da água.",
       "Jogue a massa na frigideira, tire do fogo e misture o creme de ovos com um pouco da água até ficar cremoso. Nada de fogo, senão vira omelete."
-    ]
+    ],
+    "time": "30 min",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Nada de creme de leite aqui: a cremosidade vem só das gemas, do queijo e da água do cozimento. O segredo é misturar fora do fogo."
   },
   {
     "slug": "fr-ratatouille",
@@ -86,6 +102,18 @@
       {
         "name": "Pimentão vermelho",
         "amount": "1"
+      },
+      {
+        "name": "Tomilho fresco",
+        "amount": "4 ramos"
+      },
+      {
+        "name": "Louro",
+        "amount": "2 folhas"
+      },
+      {
+        "name": "Manjericão",
+        "amount": "1 punhado de folhas"
       }
     ],
     "steps": [
@@ -93,7 +121,11 @@
       "Refogue a cebola e o alho, junte os tomates picados e cozinhe até virar um molho.",
       "Volte os legumes pra panela, tempere com sal e as ervas e cozinhe em fogo baixo por 30 minutos.",
       "Sirva morno ou frio, com um fio de azeite por cima."
-    ]
+    ],
+    "time": "1h15",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Quanto mais cozinha em fogo baixo, melhor fica. No dia seguinte, gelado, o sabor está ainda mais redondo."
   },
   {
     "slug": "es-paella-valenciana",
@@ -136,6 +168,18 @@
       {
         "name": "Vagem chata",
         "amount": "200 g"
+      },
+      {
+        "name": "Feijão-branco grande (garrofó)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Alecrim",
+        "amount": "1 ramo"
+      },
+      {
+        "name": "Caracóis",
+        "amount": "opcional, a gosto"
       }
     ],
     "steps": [
@@ -143,7 +187,11 @@
       "Junte a vagem e o alho, depois o tomate e a páprica. Refogue até secar.",
       "Cubra com 1,2 litro de água quente com açafrão, deixe ferver e acerte o sal.",
       "Espalhe o arroz, não mexa mais. Cozinhe uns 18 minutos e deixe descansar 5."
-    ]
+    ],
+    "time": "1h15",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O melhor pedaço é o socarrat, a casquinha dourada de arroz no fundo da panela. Por isso não se mexe depois de espalhar o arroz."
   },
   {
     "slug": "pt-bacalhau-a-bras",
@@ -182,6 +230,18 @@
       {
         "name": "Bacalhau desfiado",
         "amount": "500 g, já dessalgado"
+      },
+      {
+        "name": "Louro",
+        "amount": "1 folha"
+      },
+      {
+        "name": "Azeite extra para finalizar",
+        "amount": "1 fio"
+      },
+      {
+        "name": "Noz-moscada",
+        "amount": "1 pitada"
       }
     ],
     "steps": [
@@ -189,7 +249,11 @@
       "Junte o bacalhau desfiado e mexa por uns 5 minutos.",
       "Misture a batata palha e, por cima, os ovos batidos, mexendo em fogo baixo até ficarem cremosos.",
       "Finalize com salsinha e azeitonas."
-    ]
+    ],
+    "time": "40 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "O bacalhau precisa ficar de molho por 24 a 48 horas, trocando a água, ou vira sal puro. Os ovos devem ficar cremosos, nunca secos."
   },
   {
     "slug": "gr-moussaka",
@@ -232,6 +296,22 @@
       {
         "name": "Molho bechamel",
         "amount": "700 ml"
+      },
+      {
+        "name": "Orégano seco",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Vinho tinto",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Gema de ovo para o bechamel",
+        "amount": "2"
+      },
+      {
+        "name": "Hortelã",
+        "amount": "1 colher (sopa) picada"
       }
     ],
     "steps": [
@@ -239,7 +319,11 @@
       "Refogue a cebola, junte a carne, a canela e o tomate e cozinhe até apurar.",
       "Monte em camadas num refratário: berinjela, carne, berinjela.",
       "Cubra com bechamel com noz-moscada e o queijo e asse a 180 °C por 45 minutos, até dourar."
-    ]
+    ],
+    "time": "2h",
+    "servings": 6,
+    "difficulty": "trabalhoso",
+    "note": "A camada de bechamel dourada no topo é a marca do prato. Berinjela bem dourada antes de montar evita que a travessa fique aguada."
   },
   {
     "slug": "de-currywurst",
@@ -282,6 +366,18 @@
       {
         "name": "Batata frita",
         "amount": "1 porção, pra acompanhar"
+      },
+      {
+        "name": "Pimenta-caiena",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Molho inglês",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Páprica defumada",
+        "amount": "1/2 colher (chá)"
       }
     ],
     "steps": [
@@ -289,7 +385,11 @@
       "Cozinhe 10 minutos até encorpar e bata se quiser liso.",
       "Grelhe as salsichas até dourar bem e corte em rodelas.",
       "Cubra com o molho e polvilhe curry em pó por cima. Sirva com batata frita."
-    ]
+    ],
+    "time": "35 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "O molho costuma ser feito em casa e o curry vai por cima, na hora de servir. Sirva em prato de papel com um garfinho de madeira."
   },
   {
     "slug": "pl-pierogi-ruskie",
@@ -328,6 +428,22 @@
       {
         "name": "Creme azedo",
         "amount": "pra servir"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Ovo para a massa",
+        "amount": "1"
+      },
+      {
+        "name": "Cebola extra para dourar",
+        "amount": "1"
+      },
+      {
+        "name": "Salsinha",
+        "amount": "para finalizar"
       }
     ],
     "steps": [
@@ -335,7 +451,11 @@
       "Doure a cebola na manteiga. Amasse as batatas com o queijo e metade da cebola.",
       "Abra a massa, corte círculos, recheie e feche bem as bordas.",
       "Cozinhe em água fervente até boiarem, escorra e sirva com o resto da cebola e creme azedo."
-    ]
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O recheio de batata com queijo fresco é só um dos tipos. Há versões de repolho com cogumelo e até de frutas, doces, na estação."
   },
   {
     "slug": "se-kottbullar-almondegas-suecas",
@@ -374,6 +494,22 @@
       {
         "name": "Geleia de lingonberry",
         "amount": "pra servir"
+      },
+      {
+        "name": "Noz-moscada",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Caldo de carne",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Pepino em conserva rápida",
+        "amount": "para servir"
+      },
+      {
+        "name": "Purê de batata",
+        "amount": "para acompanhar"
       }
     ],
     "steps": [
@@ -381,7 +517,11 @@
       "Misture com a carne, a cebola, o ovo, o sal e a pimenta e modele bolinhas pequenas.",
       "Doure em frigideira com manteiga, girando sempre.",
       "Faça um molho com o resto do creme na mesma frigideira e sirva com a geleia."
-    ]
+    ],
+    "time": "50 min",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "As bolinhas são pequenas de propósito, do tamanho de uma noz. Sirva com purê, molho cremoso e geleia azedinha de frutas vermelhas."
   },
   {
     "slug": "hu-gulyas-goulash",
@@ -424,6 +564,22 @@
       {
         "name": "Pimentão verde",
         "amount": "1"
+      },
+      {
+        "name": "Páprica defumada",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1 grande picado"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Folhas de louro",
+        "amount": "2"
       }
     ],
     "steps": [
@@ -431,7 +587,11 @@
       "Junte a carne e o cominho, volte ao fogo e doure.",
       "Cubra com água, tampe e cozinhe por 1h30 em fogo baixo.",
       "Adicione cenoura, batata e pimentão e cozinhe até tudo ficar macio. Acerte o sal."
-    ]
+    ],
+    "time": "2h30",
+    "servings": 6,
+    "difficulty": "médio",
+    "note": "Muita gente chama de sopa, mas é um ensopado de pastor. O que dá a cor e a alma é a páprica, e ela nunca pode queimar."
   },
   {
     "slug": "gb-pastel-do-pastor",
@@ -470,6 +630,22 @@
       {
         "name": "Caldo de carne",
         "amount": "1 xícara"
+      },
+      {
+        "name": "Extrato de tomate",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Tomilho",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Gema de ovo",
+        "amount": "1 para pincelar o purê"
+      },
+      {
+        "name": "Queijo cheddar",
+        "amount": "50 g ralado"
       }
     ],
     "steps": [
@@ -477,7 +653,11 @@
       "Acrescente o molho inglês, o caldo e as ervilhas e cozinhe até engrossar.",
       "Cozinhe as batatas, amasse com manteiga e um pouco de leite.",
       "Cubra a carne com o purê, risque com um garfo e leve ao forno até dourar."
-    ]
+    ],
+    "time": "1h30",
+    "servings": 6,
+    "difficulty": "médio",
+    "note": "O nome diz tudo: com cordeiro é o pastel do pastor, com carne bovina é outro prato. Riscar o purê com garfo cria cantinhos crocantes."
   },
   {
     "slug": "ie-ensopado-de-cordeiro-com-cerveja-escura",
@@ -516,6 +696,22 @@
       {
         "name": "Cerveja stout",
         "amount": "1 lata"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Extrato de tomate",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Louro",
+        "amount": "2 folhas"
+      },
+      {
+        "name": "Farinha de trigo para dourar a carne",
+        "amount": "2 colheres (sopa)"
       }
     ],
     "steps": [
@@ -523,7 +719,11 @@
       "Refogue a cebola e a cenoura, volte a carne e junte a cerveja e o caldo.",
       "Acrescente o tomilho e cozinhe em fogo baixo por 1h30.",
       "Junte as batatas em pedaços e cozinhe até macias. Finalize com salsinha."
-    ]
+    ],
+    "time": "2h15",
+    "servings": 6,
+    "difficulty": "fácil",
+    "note": "A cerveja escura deixa o caldo mais profundo e levemente adocicado. Se puder, faça no dia anterior e reaqueça: fica melhor."
   },
   {
     "slug": "nl-panquecas-grossas-com-bacon",
@@ -562,6 +762,22 @@
       {
         "name": "Fermento",
         "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Açúcar",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Canela em pó",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Fermento biológico seco",
+        "amount": "opcional, 1 colher (chá)"
+      },
+      {
+        "name": "Manteiga para fritar",
+        "amount": "1 colher (sopa)"
       }
     ],
     "steps": [
@@ -569,7 +785,11 @@
       "Frite o bacon em fatias numa frigideira larga.",
       "Despeje a massa por cima do bacon e deixe dourar embaixo.",
       "Vire a panqueca, doure do outro lado e sirva com o xarope."
-    ]
+    ],
+    "time": "40 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "O doce com o salgado é de propósito: o bacon crocante com xarope escuro é a graça. A massa é bem mais grossa que a de crepe."
   },
   {
     "slug": "be-mexilhoes-com-batata-frita",
@@ -608,6 +828,22 @@
       {
         "name": "Óleo para fritar",
         "amount": "o suficiente"
+      },
+      {
+        "name": "Louro",
+        "amount": "1 folha"
+      },
+      {
+        "name": "Tomilho",
+        "amount": "2 ramos"
+      },
+      {
+        "name": "Maionese para as batatas",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "a gosto"
       }
     ],
     "steps": [
@@ -615,7 +851,11 @@
       "Refogue a cebola e o salsão na manteiga, junte o vinho e deixe ferver.",
       "Coloque os mexilhões, tampe e cozinhe uns 5 minutos até abrirem.",
       "Frite as batatas duas vezes (fria e quente) e sirva junto, com salsinha."
-    ]
+    ],
+    "time": "45 min",
+    "servings": 2,
+    "difficulty": "fácil",
+    "note": "Os mexilhões que não abrem depois de cozidos devem ser descartados. Fritar a batata duas vezes é o que garante crocância por fora e maciez dentro."
   },
   {
     "slug": "ch-fondue-de-queijo",
@@ -654,6 +894,22 @@
       {
         "name": "Kirsch (aguardente de cereja)",
         "amount": "1 cálice"
+      },
+      {
+        "name": "Suco de limão",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Pimenta-branca",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Pepininhos em conserva",
+        "amount": "para acompanhar"
+      },
+      {
+        "name": "Batatas pequenas cozidas",
+        "amount": "400 g"
       }
     ],
     "steps": [
@@ -661,7 +917,11 @@
       "Esquente o vinho sem deixar ferver e vá derretendo os queijos ralados com a maisena.",
       "Tempere com noz-moscada e acrescente o kirsch.",
       "Mantenha na chama baixa e mergulhe cubos de pão com garfos compridos."
-    ]
+    ],
+    "time": "30 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Mexer em formato de oito evita que o queijo grude no fundo. Quem deixa o pão cair na panela paga uma prenda, diz a brincadeira de mesa."
   },
   {
     "slug": "at-bife-a-milanesa-fininho",
@@ -700,6 +960,22 @@
       {
         "name": "Vitela em bifes finos",
         "amount": "4"
+      },
+      {
+        "name": "Manteiga clarificada",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Geleia de oxicoco",
+        "amount": "para servir"
+      },
+      {
+        "name": "Salsinha",
+        "amount": "1 punhado"
+      },
+      {
+        "name": "Vinagre",
+        "amount": "1 colher (sopa) para a salada de batata"
       }
     ],
     "steps": [
@@ -707,7 +983,11 @@
       "Passe na farinha, no ovo batido e na farinha de rosca.",
       "Frite em bastante gordura quente, balançando a panela pra massa formar ondas.",
       "Sirva com limão e salada morna de batata."
-    ]
+    ],
+    "time": "45 min",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "A casquinha deve ficar solta do bife, formando bolhas e ondas. Por isso se frita em bastante gordura e se balança a panela o tempo todo."
   },
   {
     "slug": "cz-carne-de-porco-assada-com-repolho",
@@ -746,6 +1026,22 @@
       {
         "name": "Bolinhos de pão cozidos no vapor",
         "amount": "8 fatias"
+      },
+      {
+        "name": "Vinagre",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Açúcar",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Maçã",
+        "amount": "1 picada, no repolho"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "2 colheres (sopa) para o bolinho"
       }
     ],
     "steps": [
@@ -753,7 +1049,11 @@
       "Asse com cebola e cerveja por 2h, regando com o caldo.",
       "Refogue o repolho com vinagre e açúcar até ficar macio.",
       "Fatie a carne e sirva com repolho e as fatias de bolinho de pão."
-    ]
+    ],
+    "time": "2h45",
+    "servings": 6,
+    "difficulty": "médio",
+    "note": "O repolho refogado tem um toque agridoce e acompanha a carne gordinha. O cominho é o tempero que costuma identificar esse prato."
   },
   {
     "slug": "ua-sopa-de-beterraba",
@@ -792,6 +1092,22 @@
       {
         "name": "Creme azedo",
         "amount": "4 colheres (sopa)"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Louro",
+        "amount": "2 folhas"
+      },
+      {
+        "name": "Feijão-branco",
+        "amount": "1/2 xícara cozido"
+      },
+      {
+        "name": "Salsinha",
+        "amount": "1 punhado"
       }
     ],
     "steps": [
@@ -799,7 +1115,11 @@
       "Refogue cebola, cenoura e a beterraba ralada com um pouco de vinagre.",
       "Junte as batatas e o repolho ao caldo e cozinhe até amaciar.",
       "Acrescente o refogado, ajuste o sal e sirva com creme azedo e endro."
-    ]
+    ],
+    "time": "1h45",
+    "servings": 6,
+    "difficulty": "médio",
+    "note": "Cada casa tem a sua versão, e a cor vermelho-escura é o orgulho da panela. Um fio de vinagre ajuda a manter a beterraba bem vibrante."
   },
   {
     "slug": "ro-charuto-de-repolho-com-polenta",
@@ -838,6 +1158,22 @@
       {
         "name": "Creme azedo",
         "amount": "1/2 xícara"
+      },
+      {
+        "name": "Páprica",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Hortelã",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Toucinho defumado",
+        "amount": "100 g picado"
+      },
+      {
+        "name": "Louro",
+        "amount": "2 folhas"
       }
     ],
     "steps": [
@@ -845,7 +1181,11 @@
       "Enrole um pouco do recheio em cada folha de repolho.",
       "Arrume numa panela com extrato de tomate diluído e cozinhe por 1h30 em fogo baixo.",
       "Faça uma polenta cremosa com o fubá e sirva com os rolinhos, creme azedo e endro."
-    ]
+    ],
+    "time": "2h15",
+    "servings": 6,
+    "difficulty": "trabalhoso",
+    "note": "Antes de enrolar, a folha precisa estar macia, e o rolinho bem apertado. A polenta cremosa ao lado é o par clássico."
   },
   {
     "slug": "rs-hamburguer-grelhado-com-pimentao-assado",
@@ -884,6 +1224,22 @@
       {
         "name": "Queijo cremoso (kajmak)",
         "amount": "4 colheres (sopa)"
+      },
+      {
+        "name": "Páprica",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Ajvar",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Água com gás",
+        "amount": "2 colheres (sopa) para a carne"
       }
     ],
     "steps": [
@@ -891,7 +1247,11 @@
       "Asse os pimentões até a pele escurecer, descasque e tempere com alho e óleo.",
       "Grelhe os hambúrgueres até dourar.",
       "Monte no pão com o queijo cremoso, cebola crua e o pimentão."
-    ]
+    ],
+    "time": "40 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Um pouquinho de água com gás na carne moída deixa o hambúrguer mais macio. O pimentão assado e descascado é quase um segundo prato."
   },
   {
     "slug": "no-salmao-assado-com-batata-e-endro",
@@ -930,6 +1290,22 @@
       {
         "name": "Creme de leite fresco",
         "amount": "1/2 xícara"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Mostarda",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Vinagre branco",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Açúcar",
+        "amount": "1 colher (sopa)"
       }
     ],
     "steps": [
@@ -937,7 +1313,11 @@
       "Tempere o salmão com sal e limão e asse por uns 12 minutos.",
       "Faça uma salada de pepino fatiado com vinagre e açúcar.",
       "Sirva o salmão com batatas, pepino e o creme misturado com endro."
-    ]
+    ],
+    "time": "45 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Tire o salmão do forno quando ainda estiver levemente rosado no centro: ele termina de cozinhar com o calor residual."
   },
   {
     "slug": "fi-torta-de-salmao-em-pao-de-centeio",
@@ -976,6 +1356,22 @@
       {
         "name": "Ovos cozidos",
         "amount": "2"
+      },
+      {
+        "name": "Água morna",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Sal grosso",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Salsinha",
+        "amount": "1 punhado"
       }
     ],
     "steps": [
@@ -983,7 +1379,11 @@
       "Abra em retângulo e coloque o recheio de arroz, ovos picados e cebola.",
       "Cubra com o salmão em fatias e endro e feche a torta como um barco.",
       "Asse até dourar e pincele com manteiga derretida."
-    ]
+    ],
+    "time": "1h30",
+    "servings": 6,
+    "difficulty": "trabalhoso",
+    "note": "A massa de centeio é rústica e escura, e o formato de barco é o que se vê nas padarias. Dá para comer morna ou fria no dia seguinte."
   },
   {
     "slug": "dk-sanduiche-aberto-de-pao-preto",
@@ -1022,6 +1422,22 @@
       {
         "name": "Endro",
         "amount": "a gosto"
+      },
+      {
+        "name": "Rabanete",
+        "amount": "4 fatinhas"
+      },
+      {
+        "name": "Raiz-forte",
+        "amount": "1 colher (chá) ralada"
+      },
+      {
+        "name": "Mostarda",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Camarão",
+        "amount": "4 cozidos"
       }
     ],
     "steps": [
@@ -1029,7 +1445,11 @@
       "Cubra com alface e as fatias de ovo cozido.",
       "Arrume o arenque e o pepino por cima.",
       "Finalize com cebola roxa em rodelas finas e endro."
-    ]
+    ],
+    "time": "20 min",
+    "servings": 2,
+    "difficulty": "fácil",
+    "note": "O pão escuro e denso é a base e cada cobertura tem sua combinação. Come-se de garfo e faca, nunca com as mãos."
   },
   {
     "slug": "lt-panquecas-de-batata-com-creme-azedo",
@@ -1068,6 +1488,22 @@
       {
         "name": "Toucinho frito",
         "amount": "100 g"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Noz-moscada",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "1 colher (sopa) picada"
+      },
+      {
+        "name": "Manteiga para fritar",
+        "amount": "1 colher (sopa)"
       }
     ],
     "steps": [
@@ -1075,7 +1511,11 @@
       "Misture com ovo, farinha e sal.",
       "Frite colheradas da massa em óleo quente até ficarem crocantes.",
       "Sirva com creme azedo e pedacinhos de toucinho."
-    ]
+    ],
+    "time": "45 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Espremer bem a batata ralada é o que garante crocância. Quanto mais fino o montinho, mais crocante."
   },
   {
     "slug": "hr-ensopado-de-frutos-do-mar-com-polenta",
@@ -1114,6 +1554,22 @@
       {
         "name": "Polenta",
         "amount": "1 xícara"
+      },
+      {
+        "name": "Lula",
+        "amount": "200 g em anéis"
+      },
+      {
+        "name": "Mexilhões",
+        "amount": "300 g"
+      },
+      {
+        "name": "Louro",
+        "amount": "1 folha"
+      },
+      {
+        "name": "Salsinha",
+        "amount": "1 punhado"
       }
     ],
     "steps": [
@@ -1121,7 +1577,11 @@
       "Junte o tomate e o vinho e cozinhe por 10 minutos.",
       "Acrescente o peixe e, por último, o camarão.",
       "Sirva com polenta macia."
-    ]
+    ],
+    "time": "1h",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Tradicionalmente cozinha-se em panela de barro, sem mexer demais. Peixe vai primeiro e o camarão só no final, para não ficar borrachudo."
   },
   {
     "slug": "bg-salada-de-legumes-grelhados-com-queijo",
@@ -1160,6 +1620,22 @@
       {
         "name": "Nozes picadas",
         "amount": "1/4 xícara"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Vinagre",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Alho",
+        "amount": "1 dente"
+      },
+      {
+        "name": "Hortelã",
+        "amount": "1 colher (sopa)"
       }
     ],
     "steps": [
@@ -1167,7 +1643,11 @@
       "Misture com cebola em fatias finas e salsinha.",
       "Tempere com azeite e sal.",
       "Cubra com o queijo esfarelado e as nozes."
-    ]
+    ],
+    "time": "30 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Ótima no verão, com tomates bem maduros. Dá para grelhar os pimentões antes de picar, e o sabor ganha um defumado gostoso."
   },
   {
     "slug": "al-torta-de-espinafre-e-queijo",
@@ -1206,6 +1686,22 @@
       {
         "name": "Iogurte natural",
         "amount": "1/2 xícara"
+      },
+      {
+        "name": "Leite",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Manteiga derretida",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Endro",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "a gosto"
       }
     ],
     "steps": [
@@ -1213,7 +1709,11 @@
       "Misture com ovos, iogurte e o queijo esfarelado.",
       "Monte camadas de massa pincelada com azeite e recheio.",
       "Asse a 180 °C por 40 minutos, até dourar."
-    ]
+    ],
+    "time": "1h15",
+    "servings": 6,
+    "difficulty": "médio",
+    "note": "A massa em muitas folhas finas e bem untadas fica crocante por fora e macia dentro. Vai bem com iogurte natural ao lado."
   },
   {
     "slug": "sk-bolinhas-de-batata-com-queijo-de-ovelha",
@@ -1252,6 +1752,22 @@
       {
         "name": "Cebolinha",
         "amount": "a gosto"
+      },
+      {
+        "name": "Noz-moscada",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Alho",
+        "amount": "1 dente"
       }
     ],
     "steps": [
@@ -1259,7 +1775,11 @@
       "Cozinhe pedacinhos da massa em água fervente até boiarem.",
       "Frite o bacon com a cebola.",
       "Misture os nhoques com o queijo derretido e cubra com o bacon."
-    ]
+    ],
+    "time": "50 min",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "A massa é parecida com a de nhoque, mas mais rústica. O queijo de ovelha, cremoso e salgado, é o que dá identidade ao prato."
   },
   {
     "slug": "ee-sopa-de-peixe-cremosa",
@@ -1298,6 +1818,22 @@
       {
         "name": "Endro",
         "amount": "a gosto"
+      },
+      {
+        "name": "Pimenta-da-jamaica",
+        "amount": "3 grãos"
+      },
+      {
+        "name": "Louro",
+        "amount": "1 folha"
+      },
+      {
+        "name": "Salsinha",
+        "amount": "1 punhado"
+      },
+      {
+        "name": "Aipo",
+        "amount": "1 talo"
       }
     ],
     "steps": [
@@ -1305,7 +1841,11 @@
       "Junte as batatas e o caldo e cozinhe até amaciar.",
       "Acrescente o peixe em cubos e cozinhe por 5 minutos.",
       "Finalize com creme de leite e endro."
-    ]
+    ],
+    "time": "45 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Sopa de colher cheia, perfeita para dias frios. O endro fresco no final faz toda a diferença: coloque só na hora de servir."
   },
   {
     "slug": "by-panquecas-de-batata-com-carne",
@@ -1344,6 +1884,22 @@
       {
         "name": "Cogumelos",
         "amount": "150 g"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Salsinha",
+        "amount": "1 punhado"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Ovo",
+        "amount": "1"
       }
     ],
     "steps": [
@@ -1351,7 +1907,11 @@
       "Refogue a carne com cebola, alho e cogumelos.",
       "Frite montinhos de massa, recheie com a carne e dobre ao meio.",
       "Sirva quente com creme azedo."
-    ]
+    ],
+    "time": "1h",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "A batata ralada escurece rápido, então prepare a massa logo antes de fritar. Servidas bem quentes, ficam crocantes por fora."
   },
   {
     "slug": "lv-sopa-fria-de-beterraba",
@@ -1390,6 +1950,22 @@
       {
         "name": "Sal",
         "amount": "a gosto"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Mostarda",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Raiz-forte",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Água gelada",
+        "amount": "1/2 xícara"
       }
     ],
     "steps": [
@@ -1397,6 +1973,879 @@
       "Pique pepino, cebolinha, endro e ovos.",
       "Junte tudo e ajuste o sal.",
       "Gele bem e sirva com batata quente ao lado."
-    ]
+    ],
+    "time": "40 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Servida bem gelada, é refrescante no calor. A cor rosa-choque assusta quem vê pela primeira vez, mas o sabor é suave e azedinho."
+  },
+  {
+    "slug": "ad-trinxat",
+    "country": "AD",
+    "dish": "Trinxat",
+    "region": "europa-ocidental",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Água",
+        "amount": "2 litros"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Azeite",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 média"
+      },
+      {
+        "name": "Batata",
+        "amount": "800 g"
+      },
+      {
+        "name": "Repolho crespo",
+        "amount": "1 pequeno (cerca de 500 g)"
+      },
+      {
+        "name": "Banha de porco",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Bacon em fatias",
+        "amount": "150 g"
+      },
+      {
+        "name": "Barriga de porco fresca",
+        "amount": "300 g em fatias finas"
+      }
+    ],
+    "steps": [
+      "Cozinhe a batata em pedaços e o repolho picado em água com sal até ficarem bem macios. Escorra.",
+      "Amasse tudo grosseiramente, sem virar purê, e tempere com sal e pimenta.",
+      "Refogue o alho e a cebola picados na banha com o azeite e misture à massa.",
+      "Frite a massa numa frigideira antiaderente em formato de panqueca grossa, sem mexer, até formar crosta dourada. Vire com a ajuda de um prato.",
+      "Frite o bacon e a barriga de porco até ficarem crocantes e sirva por cima."
+    ],
+    "time": "50 min",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "A graça é deixar a base dourar sem mexer até formar uma crosta crocante, que contrasta com o miolo macio de batata e repolho."
+  },
+  {
+    "slug": "ba-begova-corba",
+    "country": "BA",
+    "dish": "Begova čorba",
+    "region": "europa-ocidental",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Água",
+        "amount": "2 litros"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 grande"
+      },
+      {
+        "name": "Cenoura",
+        "amount": "2 médias"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Páprica doce",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Peito de frango",
+        "amount": "500 g"
+      },
+      {
+        "name": "Quiabo",
+        "amount": "200 g"
+      },
+      {
+        "name": "Gemas",
+        "amount": "2"
+      },
+      {
+        "name": "Creme azedo (ou creme de leite fresco com limão)",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Suco de limão",
+        "amount": "2 colheres (sopa)"
+      }
+    ],
+    "steps": [
+      "Cozinhe o frango em água com sal, a cebola e a cenoura por 30 minutos. Retire o frango, desfie e reserve o caldo coado.",
+      "Derreta a manteiga, junte a farinha e a páprica e mexa por 2 minutos para fazer um roux.",
+      "Adicione o caldo aos poucos, mexendo sempre, e deixe ferver.",
+      "Junte o quiabo em rodelas e a cenoura picada e cozinhe por 15 minutos.",
+      "Misture as gemas, o creme azedo e um pouco de caldo quente. Despeje na sopa fora do fogo, com o frango e o limão. Acerte o sal e a pimenta."
+    ],
+    "time": "1h",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "A sopa leva o nome de um governador otomano e fica com cor de gema cremosa. O limão no final é o que acorda o sabor."
+  },
+  {
+    "slug": "cy-afelia",
+    "country": "CY",
+    "dish": "Afelia",
+    "region": "europa-mediterraneo",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Azeite",
+        "amount": "4 colheres (sopa)"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Água",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 grande"
+      },
+      {
+        "name": "Batata",
+        "amount": "4 médias, para acompanhar"
+      },
+      {
+        "name": "Salsinha",
+        "amount": "1/2 xícara picada"
+      },
+      {
+        "name": "Suco de limão",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Vinho tinto seco",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Pernil ou lombo de porco",
+        "amount": "800 g em cubos"
+      },
+      {
+        "name": "Sementes de coentro",
+        "amount": "3 colheres (sopa), esmagadas"
+      }
+    ],
+    "steps": [
+      "Esmague as sementes de coentro num pilão e misture ao sal, à pimenta e a metade do vinho. Marine o porco nessa mistura por 2 horas.",
+      "Escorra o porco, guardando a marinada, e doure em fogo alto no azeite.",
+      "Junte a cebola picada e refogue até murchar.",
+      "Adicione a marinada, o resto do vinho e a água, tampe e cozinhe em fogo baixo por 1h15, até o molho reduzir.",
+      "Sirva com batatas cozidas, salsinha e um fio de limão."
+    ],
+    "time": "3h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O segredo é o coentro em grão esmagado com vinho tinto, que dá o aroma inconfundível. Quanto mais marinar, melhor fica."
+  },
+  {
+    "slug": "si-potica-de-nozes",
+    "country": "SI",
+    "dish": "Potica de nozes",
+    "region": "europa-ocidental",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "500 g"
+      },
+      {
+        "name": "Açúcar",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Ovos",
+        "amount": "2 (1 gema para a massa, 1 para o recheio)"
+      },
+      {
+        "name": "Leite morno",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "100 g"
+      },
+      {
+        "name": "Fermento biológico seco",
+        "amount": "10 g"
+      },
+      {
+        "name": "Mel",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Canela em pó",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Creme de leite fresco",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Nozes moídas",
+        "amount": "300 g"
+      },
+      {
+        "name": "Rum",
+        "amount": "2 colheres (sopa)"
+      }
+    ],
+    "steps": [
+      "Misture o fermento com o leite morno e uma colher do açúcar e deixe espumar. Junte a farinha, o sal, a gema, metade da manteiga derretida e sove até a massa soltar das mãos. Deixe crescer por 1 hora.",
+      "Misture as nozes, o mel, o restante do açúcar, a canela, o rum, o creme de leite e o ovo até virar uma pasta espalhável.",
+      "Abra a massa em retângulo bem fino sobre um pano enfarinhado e pincele com a manteiga restante.",
+      "Espalhe o recheio, enrole como rocambole usando o pano e acomode em forma de bolo inglesa untada em formato de U.",
+      "Deixe descansar 30 minutos e asse a 180 °C por cerca de 50 minutos."
+    ],
+    "time": "3h",
+    "servings": 4,
+    "difficulty": "trabalhoso",
+    "note": "É um bolo enrolado de festa. Quando cortado em fatia, aparece a espiral escura de nozes, que é o charme."
+  },
+  {
+    "slug": "is-kjotsupa",
+    "country": "IS",
+    "dish": "Kjötsúpa",
+    "region": "europa-atlantico",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Água",
+        "amount": "2,5 litros"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 grande"
+      },
+      {
+        "name": "Batata",
+        "amount": "4 médias"
+      },
+      {
+        "name": "Cenoura",
+        "amount": "3 médias"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Repolho branco",
+        "amount": "1/4"
+      },
+      {
+        "name": "Arroz",
+        "amount": "1/3 de xícara"
+      },
+      {
+        "name": "Ervas secas (tomilho ou ervas finas)",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Nabo-sueco (rutabaga)",
+        "amount": "1 pequeno"
+      },
+      {
+        "name": "Cordeiro com osso (pescoço ou paleta)",
+        "amount": "1 kg"
+      }
+    ],
+    "steps": [
+      "Coloque o cordeiro com osso na panela, cubra com a água e leve à fervura, retirando a espuma.",
+      "Junte o sal e deixe cozinhar em fogo baixo por 40 minutos.",
+      "Adicione o arroz, a cebola e o nabo-sueco picados e cozinhe por mais 15 minutos.",
+      "Acrescente a batata, a cenoura e o repolho em pedaços grandes e cozinhe por 20 minutos.",
+      "Tempere com a pimenta e as ervas e sirva bem quente, com a carne no prato."
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "É o ensopado de domingo dos dias frios: carne de cordeiro cozida devagar e legumes de raiz. A sopa de novo no dia seguinte fica ainda melhor."
+  },
+  {
+    "slug": "li-kasknopfle",
+    "country": "LI",
+    "dish": "Käsknöpfle",
+    "region": "europa-ocidental",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "300 g"
+      },
+      {
+        "name": "Ovos",
+        "amount": "3"
+      },
+      {
+        "name": "Água ou leite",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2 grandes"
+      },
+      {
+        "name": "Noz-moscada",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "2 colheres (sopa) picada"
+      },
+      {
+        "name": "Queijo alpino curado (tipo gruyère)",
+        "amount": "150 g ralado"
+      },
+      {
+        "name": "Queijo de montanha forte e cremoso (ou emmental)",
+        "amount": "100 g ralado"
+      },
+      {
+        "name": "Purê de maçã",
+        "amount": "1 xícara, para acompanhar"
+      }
+    ],
+    "steps": [
+      "Misture a farinha, o sal, a noz-moscada, os ovos e o leite e bata até a massa ficar lisa e elástica. Deixe descansar por 15 minutos.",
+      "Corte a cebola em fatias finas e doure lentamente na manteiga até caramelizar.",
+      "Pressione a massa por um espremedor de espätzle ou ralador grosso diretamente na água fervente com sal.",
+      "Quando os nhoquinhos subirem, retire com escumadeira e escorra.",
+      "Monte camadas de massa e queijo numa travessa quente, mexendo até derreter.",
+      "Finalize com a cebola dourada, cebolinha e pimenta e sirva com purê de maçã."
+    ],
+    "time": "45 min",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O purê de maçã ao lado não é capricho: a doçura equilibra o queijo forte e a cebola dourada."
+  },
+  {
+    "slug": "lu-judd-mat-gaardebounen",
+    "country": "LU",
+    "dish": "Judd mat Gaardebounen",
+    "region": "europa-ocidental",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Água",
+        "amount": "1 litro"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 grande"
+      },
+      {
+        "name": "Cenoura",
+        "amount": "1 grande"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Louro",
+        "amount": "2 folhas"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Batata",
+        "amount": "800 g"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Fava fresca ou congelada",
+        "amount": "600 g"
+      },
+      {
+        "name": "Creme de leite fresco",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Pescoço de porco defumado",
+        "amount": "1 kg"
+      },
+      {
+        "name": "Vinho branco seco",
+        "amount": "1/2 xícara"
+      }
+    ],
+    "steps": [
+      "Deixe o pescoço de porco de molho em água fria por 2 horas para tirar o excesso de sal.",
+      "Cozinhe o porco com a cebola, a cenoura, o louro e a pimenta em água cobrindo por cerca de 1h30, até ficar macio.",
+      "Cozinhe as favas em água com sal por 15 minutos e escorra. Cozinhe as batatas em outra panela.",
+      "Derreta a manteiga, junte a farinha, o vinho e uma concha do caldo do porco. Cozinhe e adicione o creme de leite.",
+      "Misture as favas ao molho, fatie o porco e sirva com as batatas."
+    ],
+    "time": "2h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Combinação de carne defumada com fava em molho cremoso, comida de domingo. Dessalgar o defumado antes de cozinhar evita um prato salgado demais."
+  },
+  {
+    "slug": "mk-tavce-gravce",
+    "country": "MK",
+    "dish": "Tavče gravče",
+    "region": "europa-sul",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Óleo",
+        "amount": "4 colheres (sopa)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "2 grandes"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Páprica doce",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Água",
+        "amount": "3 xícaras"
+      },
+      {
+        "name": "Hortelã seca",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Salsinha",
+        "amount": "1/4 de xícara"
+      },
+      {
+        "name": "Pimenta vermelha seca em flocos",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Feijão branco graúdo",
+        "amount": "500 g, de molho de um dia para o outro"
+      }
+    ],
+    "steps": [
+      "Cozinhe o feijão escorrido em água nova até ficar quase macio, cerca de 1 hora. Escorra, guardando 1 xícara do caldo.",
+      "Refogue a cebola em fatias no óleo até ficar translúcida e junte a farinha.",
+      "Adicione a páprica, a pimenta em flocos, a hortelã e a pimenta-do-reino e mexa por 30 segundos.",
+      "Misture o feijão, o caldo reservado e a salsinha numa travessa de barro ou refratária.",
+      "Leve ao forno a 200 °C por 30 a 40 minutos, até o caldo engrossar e formar casquinha."
+    ],
+    "time": "2h",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O feijão vai ao forno em panela de barro individual e sai borbulhando. Pimenta seca em flocos e páprica dão a cor avermelhada."
+  },
+  {
+    "slug": "mt-stuffat-tal-fenek",
+    "country": "MT",
+    "dish": "Stuffat tal-fenek",
+    "region": "europa-sul",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Azeite",
+        "amount": "4 colheres (sopa)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 grande"
+      },
+      {
+        "name": "Alho",
+        "amount": "4 dentes"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Pasta de tomate",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Tomate pelado",
+        "amount": "1 lata (400 g)"
+      },
+      {
+        "name": "Louro",
+        "amount": "2 folhas"
+      },
+      {
+        "name": "Batata",
+        "amount": "3 médias"
+      },
+      {
+        "name": "Ervilha",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Vinho tinto",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Coelho em pedaços",
+        "amount": "1 inteiro (cerca de 1,2 kg)"
+      },
+      {
+        "name": "Hortelã",
+        "amount": "1 ramo"
+      }
+    ],
+    "steps": [
+      "Doure o coelho no azeite em panela larga e reserve.",
+      "Na mesma panela, refogue a cebola e o alho. Junte a pasta de tomate e mexa por 1 minuto.",
+      "Adicione o vinho, o tomate, o louro, a hortelã, sal e pimenta e volte o coelho à panela.",
+      "Tampe e cozinhe em fogo baixo por 1 hora, acrescentando água quente se secar.",
+      "Junte as batatas em cubos e as ervilhas e cozinhe por mais 25 minutos, até a carne soltar do osso."
+    ],
+    "time": "1h45",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Ensopado de coelho, o prato de festa dessa ilha, que costuma render dois pratos: o molho vai primeiro com macarrão e a carne vem depois."
+  },
+  {
+    "slug": "md-zeama",
+    "country": "MD",
+    "dish": "Zeamă",
+    "region": "europa-leste",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Água",
+        "amount": "2,5 litros"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 grande"
+      },
+      {
+        "name": "Óleo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Cenoura",
+        "amount": "2 médias"
+      },
+      {
+        "name": "Pimentão vermelho",
+        "amount": "1"
+      },
+      {
+        "name": "Frango em pedaços (coxa e sobrecoxa)",
+        "amount": "800 g"
+      },
+      {
+        "name": "Talharim fino de ovos",
+        "amount": "150 g"
+      },
+      {
+        "name": "Tomate",
+        "amount": "2 maduros"
+      },
+      {
+        "name": "Aneto fresco",
+        "amount": "1/4 de xícara"
+      },
+      {
+        "name": "Salsinha",
+        "amount": "1/4 de xícara"
+      },
+      {
+        "name": "Suco de limão (ou borș)",
+        "amount": "1/4 de xícara"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1/2 colher (chá)"
+      }
+    ],
+    "steps": [
+      "Cozinhe o frango na água com sal por 40 minutos, retirando a espuma. Retire os pedaços, desfie e reserve o caldo.",
+      "Refogue a cebola, a cenoura e o pimentão no óleo e junte ao caldo.",
+      "Cozinhe por 10 minutos e adicione os tomates picados.",
+      "Acrescente o talharim e cozinhe até ficar macio.",
+      "Volte o frango, junte o aneto, a salsinha, o suco de limão e a pimenta e sirva."
+    ],
+    "time": "1h15",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "A acidez faz o prato: tradicionalmente vem do borș, líquido azedo de farelo de trigo fermentado. O limão é um bom jeito de simular."
+  },
+  {
+    "slug": "mc-barbajuan",
+    "country": "MC",
+    "dish": "Barbajuan",
+    "region": "europa-ocidental",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1/2 colher (chá)"
+      },
+      {
+        "name": "Óleo para fritar",
+        "amount": "1 litro"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "300 g"
+      },
+      {
+        "name": "Ovos",
+        "amount": "2"
+      },
+      {
+        "name": "Azeite",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Água morna",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 pequena"
+      },
+      {
+        "name": "Alho",
+        "amount": "1 dente"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Acelga",
+        "amount": "1 maço (cerca de 400 g)"
+      },
+      {
+        "name": "Parmesão ralado",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Ricota fresca",
+        "amount": "250 g"
+      }
+    ],
+    "steps": [
+      "Misture a farinha, o sal, 1 ovo, o azeite e a água morna e sove até formar uma massa lisa. Deixe descansar 30 minutos.",
+      "Refogue a cebola e o alho no azeite, junte a acelga picada e cozinhe até murchar e secar. Deixe esfriar.",
+      "Misture a acelga com a ricota, o parmesão, o outro ovo, sal e pimenta.",
+      "Abra a massa bem fina, corte discos de 8 cm, recheie com uma colher, dobre ao meio e feche bem as bordas.",
+      "Frite em óleo quente até dourar e escorra em papel toalha. Sirva quente."
+    ],
+    "time": "1h15",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "É um pastelzinho frito de recheio verde, servido como entrada em festas. Vale comer ainda quente, com a massa crocante e o recheio macio."
+  },
+  {
+    "slug": "me-cicvara",
+    "country": "ME",
+    "dish": "Cicvara",
+    "region": "europa-ocidental",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Água",
+        "amount": "3 xícaras"
+      },
+      {
+        "name": "Leite",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Fubá de milho",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Iogurte natural",
+        "amount": "1 xícara, para acompanhar"
+      },
+      {
+        "name": "Queijo branco fresco esfarelado",
+        "amount": "200 g"
+      },
+      {
+        "name": "Creme de leite fresco",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Kajmak (ou requeijão de corte bem cremoso)",
+        "amount": "150 g"
+      },
+      {
+        "name": "Presunto cru defumado",
+        "amount": "100 g, para acompanhar"
+      }
+    ],
+    "steps": [
+      "Ferva a água com o leite e o sal numa panela de fundo grosso.",
+      "Misture a farinha de trigo e o fubá e jogue aos poucos, mexendo sem parar com colher de pau para não empelotar.",
+      "Cozinhe em fogo baixo por 10 minutos, até ficar bem espesso.",
+      "Junte metade da manteiga, o queijo fresco e o kajmak e mexa até derreter e ficar cremoso.",
+      "Sirva em prato fundo com o restante da manteiga derretida por cima, o creme de leite e o iogurte ao lado. Acompanhe com o presunto."
+    ],
+    "time": "40 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Mingau salgado de milho e queijo, comida de pastor das montanhas que aquece em dia frio. Não pare de mexer e ele fica liso."
+  },
+  {
+    "slug": "sm-nidi-di-rondine",
+    "country": "SM",
+    "dish": "Nidi di rondine",
+    "region": "europa-ocidental",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Manteiga",
+        "amount": "40 g"
+      },
+      {
+        "name": "Farinha de trigo",
+        "amount": "3 colheres (sopa)"
+      },
+      {
+        "name": "Leite",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Noz-moscada",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Massa fresca de lasanha",
+        "amount": "300 g"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1/2"
+      },
+      {
+        "name": "Azeite",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Molho de tomate",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Parmesão ralado",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Presunto cozido",
+        "amount": "200 g em fatias"
+      },
+      {
+        "name": "Muçarela",
+        "amount": "150 g em fatias"
+      }
+    ],
+    "steps": [
+      "Faça o molho branco derretendo a manteiga, juntando a farinha e depois o leite, mexendo até engrossar. Tempere com sal e noz-moscada.",
+      "Refogue a cebola no azeite, junte o molho de tomate e cozinhe por 10 minutos.",
+      "Corte a massa em retângulos, cozinhe rapidamente em água com sal e escorra em pano.",
+      "Cubra cada retângulo com uma fatia de presunto e de muçarela, enrole e corte em rodelas grossas, como ninhos.",
+      "Espalhe molho de tomate no fundo da assadeira, disponha as rodelas em pé e cubra com o molho branco e o parmesão.",
+      "Asse a 200 °C por 25 minutos, até gratinar."
+    ],
+    "time": "1h15",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O nome quer dizer ninhos de andorinha, por causa das rodelas de massa enroladas. Vai ao forno com o molho branco gratinando por cima."
   }
 ]

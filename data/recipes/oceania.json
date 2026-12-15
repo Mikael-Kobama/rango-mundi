@@ -36,6 +36,22 @@
       {
         "name": "Geleia de framboesa",
         "amount": "opcional, no recheio"
+      },
+      {
+        "name": "Açúcar de confeiteiro",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Fermento em pó",
+        "amount": "2 colheres (chá)"
+      },
+      {
+        "name": "Essência de baunilha",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Água quente",
+        "amount": "1/2 xícara para a calda"
       }
     ],
     "steps": [
@@ -43,7 +59,11 @@
       "Corte em cubos de uns 5 cm.",
       "Misture cacau, açúcar de confeiteiro, leite e manteiga derretida pra fazer a calda de chocolate.",
       "Mergulhe cada cubo na calda, passe no coco ralado e deixe secar. Se quiser, recheie com geleia."
-    ]
+    ],
+    "time": "1h30",
+    "servings": 12,
+    "difficulty": "médio",
+    "note": "O bolo do dia anterior é mais firme, e por isso aguenta melhor o banho de chocolate. Use dois garfos para mergulhar sem sujar os dedos."
   },
   {
     "slug": "nz-torta-de-carne-individual",
@@ -82,6 +102,22 @@
       {
         "name": "Ervilha amassada",
         "amount": "1/2 xícara"
+      },
+      {
+        "name": "Cebola caramelizada",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Queijo cheddar",
+        "amount": "50 g ralado"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Molho de tomate",
+        "amount": "para servir"
       }
     ],
     "steps": [
@@ -89,7 +125,11 @@
       "Junte farinha, caldo e molho inglês e cozinhe até engrossar.",
       "Forre forminhas com massa, recheie e cubra.",
       "Pincele com ovo e asse até dourar."
-    ]
+    ],
+    "time": "1h",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Come-se na mão, quentinha, como lanche de padaria ou intervalo de jogo. Pingar um pouco de molho de tomate por cima é comum."
   },
   {
     "slug": "fj-peixe-cru-marinado-em-leite-de-coco",
@@ -128,6 +168,22 @@
       {
         "name": "Sal",
         "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "1 colher (sopa) picada"
+      },
+      {
+        "name": "Coentro",
+        "amount": "1 punhado picado"
+      },
+      {
+        "name": "Pimenta-malagueta",
+        "amount": "1 sem sementes"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 colher (chá) ralado"
       }
     ],
     "steps": [
@@ -135,6 +191,802 @@
       "Escorra parte do suco.",
       "Misture com cebola, tomate, pepino e pimenta.",
       "Adicione o leite de coco e sirva gelado."
-    ]
+    ],
+    "time": "40 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "O limão 'cozinha' o peixe, que fica branquinho e firme. Use peixe muito fresco e acrescente o leite de coco só na hora de servir."
+  },
+  {
+    "slug": "mh-fruta-pao-assada-com-leite-de-coco",
+    "country": "MH",
+    "dish": "Fruta-pão assada com leite de coco",
+    "region": "oc-micronesia",
+    "ingredients": [
+      {
+        "name": "Fruta-pão (ou pão de fruta madura)",
+        "amount": "1 grande"
+      },
+      {
+        "name": "Água",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Leite de coco",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Coco ralado",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1/2"
+      },
+      {
+        "name": "Limão",
+        "amount": "1"
+      },
+      {
+        "name": "Peixe branco grelhado",
+        "amount": "400 g"
+      },
+      {
+        "name": "Óleo",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Folhas de bananeira",
+        "amount": "2"
+      },
+      {
+        "name": "Salsinha",
+        "amount": "1 colher (sopa)"
+      }
+    ],
+    "steps": [
+      "Embrulhe a fruta-pão em folha de bananeira e asse em forno quente por 1 hora, até ficar macia por dentro.",
+      "Tempere o peixe com sal, limão e pimenta e grelhe.",
+      "Descasque a fruta-pão e corte em fatias grossas.",
+      "Aqueça o leite de coco com a cebola picada e uma pitada de sal.",
+      "Sirva a fruta-pão e o peixe com o molho de coco e o coco ralado por cima."
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Em atóis, peixe, coco e fruta-pão formam a base da alimentação. Se não achar fruta-pão, banana-da-terra verde assada dá um resultado parecido."
+  },
+  {
+    "slug": "sb-pudim-de-taro-e-coco-assado",
+    "country": "SB",
+    "dish": "Pudim de taro e coco assado",
+    "region": "oc-melanesia",
+    "ingredients": [
+      {
+        "name": "Taro (ou inhame) ralado",
+        "amount": "600 g"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Folhas de bananeira",
+        "amount": "4"
+      },
+      {
+        "name": "Água",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Coco ralado fresco",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Banana-da-terra madura",
+        "amount": "1"
+      },
+      {
+        "name": "Leite de coco",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Abóbora ralada",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Castanhas picadas (ngali, ou castanha-do-pará)",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Gengibre ralado",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Açúcar",
+        "amount": "2 colheres (sopa)"
+      }
+    ],
+    "steps": [
+      "Misture o taro ralado com a abóbora, a banana amassada, o coco e o sal.",
+      "Junte metade do leite de coco e a água e mexa até formar uma massa grossa.",
+      "Forre uma forma com folhas de bananeira e despeje a massa.",
+      "Espalhe as castanhas e o açúcar por cima e cubra com mais folhas.",
+      "Asse em forno médio por cerca de 1 hora, regando com o leite de coco restante no meio do tempo."
+    ],
+    "time": "1h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Nas ilhas, pudins assim são cozidos em fornos de pedras quentes cobertos de folhas. No forno de casa, a folha de bananeira ainda ajuda no aroma."
+  },
+  {
+    "slug": "fm-taro-com-peixe-assado-em-folha-de-bananeira",
+    "country": "FM",
+    "dish": "Taro com peixe assado em folha de bananeira",
+    "region": "oc-micronesia",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Taro (ou inhame)",
+        "amount": "600 g"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1/2"
+      },
+      {
+        "name": "Água",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Limão",
+        "amount": "1"
+      },
+      {
+        "name": "Folhas de bananeira",
+        "amount": "4"
+      },
+      {
+        "name": "Peixe inteiro limpo (vermelho ou badejo)",
+        "amount": "1 kg"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Leite de coco",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Coentro",
+        "amount": "1 colher (sopa)"
+      }
+    ],
+    "steps": [
+      "Cozinhe o taro em água com sal por 30 minutos e amasse grosseiramente com o leite de coco.",
+      "Tempere o peixe com sal, limão, alho, gengibre e pimenta.",
+      "Recheie com cebola e coentro e embrulhe em folhas de bananeira.",
+      "Asse em forno quente por 35 minutos ou grelhe na brasa.",
+      "Sirva o peixe aberto com o taro ao lado."
+    ],
+    "time": "1h15",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O embrulho de folha mantém o peixe úmido e perfuma a carne. Taro e peixe dividem a mesa em ilhas de baixa altitude."
+  },
+  {
+    "slug": "nr-peixe-cru-ao-limao-com-coco-ralado",
+    "country": "NR",
+    "dish": "Peixe cru ao limão com coco ralado",
+    "region": "oc-micronesia",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cebola roxa",
+        "amount": "1/2"
+      },
+      {
+        "name": "Limão",
+        "amount": "4"
+      },
+      {
+        "name": "Pepino",
+        "amount": "1"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "1"
+      },
+      {
+        "name": "Atum fresco em cubos",
+        "amount": "500 g"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Coco ralado fresco",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Coentro",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Pimentão",
+        "amount": "1/4"
+      },
+      {
+        "name": "Gengibre",
+        "amount": "1 colher (chá)"
+      }
+    ],
+    "steps": [
+      "Corte o atum em cubos pequenos e coloque em um recipiente de vidro.",
+      "Esprema o limão sobre o peixe, junte sal e deixe 15 minutos na geladeira.",
+      "Pique cebola, pepino, tomate, pimentão, pimenta e cebolinha.",
+      "Misture o peixe escorrido com os legumes e o gengibre.",
+      "Finalize com o coco ralado e o coentro e sirva gelado."
+    ],
+    "time": "30 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Em ilhas de coral, peixe cru com limão é comum, e o pescado fresco faz toda a diferença. Pouca documentação existe, então esta é uma versão simples."
+  },
+  {
+    "slug": "pw-caranguejo-ao-leite-de-coco",
+    "country": "PW",
+    "dish": "Caranguejo ao leite de coco",
+    "region": "oc-micronesia",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Óleo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Gengibre ralado",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "1"
+      },
+      {
+        "name": "Tomate",
+        "amount": "1"
+      },
+      {
+        "name": "Caranguejo limpo em pedaços",
+        "amount": "1 kg"
+      },
+      {
+        "name": "Limão",
+        "amount": "1"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Leite de coco",
+        "amount": "1 1/2 xícara"
+      },
+      {
+        "name": "Taro cozido em cubos",
+        "amount": "300 g"
+      }
+    ],
+    "steps": [
+      "Refogue cebola, alho e gengibre no óleo.",
+      "Junte o tomate e a pimenta e cozinhe até amolecer.",
+      "Acrescente o caranguejo e o leite de coco e cozinhe tampado por 20 minutos.",
+      "Adicione o taro cozido e o sal e deixe mais 10 minutos.",
+      "Finalize com limão e cebolinha."
+    ],
+    "time": "50 min",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "O caranguejo-de-mangue é um dos mais apreciados do arquipélago, e o leite de coco combina bem com a carne doce."
+  },
+  {
+    "slug": "pg-mumu-porco-e-batata-doce-assados-em-forno-de-terra",
+    "country": "PG",
+    "dish": "Mumu: porco e batata-doce assados em forno de terra",
+    "region": "oc-melanesia",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "2 colheres (chá)"
+      },
+      {
+        "name": "Batata-doce",
+        "amount": "1 kg"
+      },
+      {
+        "name": "Banana-da-terra verde",
+        "amount": "4"
+      },
+      {
+        "name": "Folhas de bananeira",
+        "amount": "6"
+      },
+      {
+        "name": "Água",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Pedaços de porco (paleta ou costela)",
+        "amount": "1,5 kg"
+      },
+      {
+        "name": "Taro ou inhame",
+        "amount": "500 g"
+      },
+      {
+        "name": "Abóbora em pedaços",
+        "amount": "500 g"
+      },
+      {
+        "name": "Leite de coco",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Espinafre ou couve",
+        "amount": "1 maço"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Gengibre ralado",
+        "amount": "1 colher (sopa)"
+      }
+    ],
+    "steps": [
+      "Tempere o porco com sal e gengibre.",
+      "Forre uma assadeira funda com folhas de bananeira.",
+      "Disponha o porco e os tubérculos, a abóbora e a banana em camadas e junte o leite de coco e a água.",
+      "Cubra com o espinafre e as folhas restantes e feche bem com papel-alumínio.",
+      "Asse em forno médio por 2h30 até tudo ficar macio."
+    ],
+    "time": "3h",
+    "servings": 4,
+    "difficulty": "trabalhoso",
+    "note": "No original, o mumu é cozido em um buraco com pedras quentes cobertas de folhas. Em casa, o forno bem fechado reproduz o vapor."
+  },
+  {
+    "slug": "ki-atum-grelhado-com-arroz-e-coco-ralado",
+    "country": "KI",
+    "dish": "Atum grelhado com arroz e coco ralado",
+    "region": "oc-micronesia",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Arroz",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Água",
+        "amount": "4 xícaras"
+      },
+      {
+        "name": "Limão",
+        "amount": "1"
+      },
+      {
+        "name": "Óleo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Postas de atum fresco",
+        "amount": "700 g"
+      },
+      {
+        "name": "Coco ralado",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Leite de coco",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Pepino em fatias",
+        "amount": "1"
+      }
+    ],
+    "steps": [
+      "Tempere o atum com sal, limão, alho e pimenta e deixe 20 minutos.",
+      "Cozinhe o arroz em 3 xícaras de água com sal.",
+      "Refogue a cebola no óleo e junte o leite de coco, aquecendo sem ferver.",
+      "Grelhe o atum de 2 a 3 minutos de cada lado.",
+      "Sirva sobre o arroz com molho, coco ralado e pepino."
+    ],
+    "time": "45 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "Peixe e coco são a base da comida em atóis do Pacífico. Há pouca documentação de pratos específicos, então esta é uma versão simples e caseira."
+  },
+  {
+    "slug": "ws-palusami",
+    "country": "WS",
+    "dish": "Palusami",
+    "region": "oc-polinesia",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1 pequena"
+      },
+      {
+        "name": "Folhas de taro (ou espinafre ou couve)",
+        "amount": "12"
+      },
+      {
+        "name": "Leite de coco",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Papel-alumínio",
+        "amount": "para embrulhar"
+      },
+      {
+        "name": "Água",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Folhas de bananeira",
+        "amount": "4"
+      },
+      {
+        "name": "Pimenta (opcional)",
+        "amount": "a gosto"
+      },
+      {
+        "name": "Taro cozido",
+        "amount": "300 g"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Coco ralado",
+        "amount": "2 colheres (sopa)"
+      }
+    ],
+    "steps": [
+      "Misture o leite de coco com a cebola picada e uma pitada de sal.",
+      "Forme pequenos pacotes sobrepondo 3 folhas de taro.",
+      "Coloque 2 colheres do creme de coco no centro e feche, formando um embrulho.",
+      "Envolva em folha de bananeira e depois em alumínio.",
+      "Asse em forno médio por 1 hora e sirva com o taro."
+    ],
+    "time": "1h20",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "Este creme de coco com folha de taro é um dos pratos mais conhecidos do Pacífico polinésio. Se usar espinafre, as folhas rendem menos e cozinham mais rápido."
+  },
+  {
+    "slug": "tl-batar-da-an-milho-com-feijao-e-abobora",
+    "country": "TL",
+    "dish": "Batar da'an (milho com feijão e abóbora)",
+    "region": "oc-melanesia",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Óleo",
+        "amount": "2 colheres (sopa)"
+      },
+      {
+        "name": "Alho",
+        "amount": "3 dentes"
+      },
+      {
+        "name": "Água",
+        "amount": "6 xícaras"
+      },
+      {
+        "name": "Milho seco (canjica)",
+        "amount": "1 1/2 xícara"
+      },
+      {
+        "name": "Feijão-vermelho",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Abóbora em cubos",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Folhas de mamão ou couve",
+        "amount": "1 maço"
+      },
+      {
+        "name": "Pimenta fresca",
+        "amount": "1"
+      },
+      {
+        "name": "Pimenta-do-reino",
+        "amount": "1/2 colher (chá)"
+      }
+    ],
+    "steps": [
+      "Deixe o milho e o feijão de molho de um dia pro outro.",
+      "Cozinhe os dois juntos em água, em fogo baixo, por cerca de 1h30.",
+      "Refogue alho, cebola e pimenta no óleo e junte à panela.",
+      "Acrescente a abóbora e cozinhe até ficar macia.",
+      "Coloque as folhas picadas e o sal e cozinhe mais 10 minutos."
+    ],
+    "time": "2h30",
+    "servings": 4,
+    "difficulty": "médio",
+    "note": "É um cozido caseiro de milho, feijão e abóbora, comum no dia a dia. Alguns lugares acrescentam carne ou peixe seco, mas a base é vegetal."
+  },
+  {
+    "slug": "to-topai-bolinhos-em-calda-de-coco",
+    "country": "TO",
+    "dish": "Topai (bolinhos em calda de coco)",
+    "region": "oc-polinesia",
+    "ingredients": [
+      {
+        "name": "Farinha de trigo",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Fermento em pó",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Sal",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Água",
+        "amount": "3/4 de xícara"
+      },
+      {
+        "name": "Óleo",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Açúcar",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Baunilha",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Leite de coco",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Água para a calda",
+        "amount": "1 xícara"
+      },
+      {
+        "name": "Noz-moscada",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Ovo",
+        "amount": "1"
+      },
+      {
+        "name": "Coco ralado",
+        "amount": "2 colheres (sopa)"
+      }
+    ],
+    "steps": [
+      "Misture a farinha, o fermento, o sal, o óleo e a água até obter uma massa macia.",
+      "Faça bolinhas do tamanho de uma noz.",
+      "Ferva o leite de coco com a água, o açúcar e a baunilha.",
+      "Coloque as bolinhas na calda e cozinhe tampado por 10 a 15 minutos.",
+      "Sirva morno com coco ralado por cima."
+    ],
+    "time": "35 min",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "São bolinhas de massa cozidas na calda doce de coco, parecidas com um mingau com nhoques. Servem como sobremesa ou lanche."
+  },
+  {
+    "slug": "tv-pulaka-com-creme-de-coco",
+    "country": "TV",
+    "dish": "Pulaka com creme de coco",
+    "region": "oc-polinesia",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 pitada"
+      },
+      {
+        "name": "Pulaka (taro-de-pântano) ou taro",
+        "amount": "700 g"
+      },
+      {
+        "name": "Água",
+        "amount": "2 xícaras"
+      },
+      {
+        "name": "Coco ralado",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1/2"
+      },
+      {
+        "name": "Leite de coco",
+        "amount": "1 1/2 xícara"
+      },
+      {
+        "name": "Peixe grelhado",
+        "amount": "400 g"
+      },
+      {
+        "name": "Limão",
+        "amount": "1"
+      },
+      {
+        "name": "Folhas de bananeira",
+        "amount": "2"
+      },
+      {
+        "name": "Gengibre ralado",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "1 colher (sopa)"
+      },
+      {
+        "name": "Pimenta",
+        "amount": "a gosto"
+      }
+    ],
+    "steps": [
+      "Descasque o pulaka (ou taro) e corte em pedaços.",
+      "Cozinhe em água com sal por 30 minutos até ficar macio.",
+      "Aqueça o leite de coco com a cebola picada e uma pitada de sal.",
+      "Grelhe o peixe com limão e pimenta.",
+      "Sirva o pulaka sobre folha de bananeira com o creme de coco e o peixe."
+    ],
+    "time": "1h",
+    "servings": 4,
+    "difficulty": "fácil",
+    "note": "O pulaka é um tubérculo cultivado em fossos escavados no solo de coral. É um dos poucos alimentos de raiz que crescem em solo tão pobre."
+  },
+  {
+    "slug": "vu-lap-lap-de-inhame-com-coco",
+    "country": "VU",
+    "dish": "Lap lap de inhame com coco",
+    "region": "oc-melanesia",
+    "ingredients": [
+      {
+        "name": "Sal",
+        "amount": "1 colher (chá)"
+      },
+      {
+        "name": "Inhame ralado",
+        "amount": "800 g"
+      },
+      {
+        "name": "Folhas de bananeira",
+        "amount": "6"
+      },
+      {
+        "name": "Água",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Cebola",
+        "amount": "1"
+      },
+      {
+        "name": "Leite de coco",
+        "amount": "1 1/2 xícara"
+      },
+      {
+        "name": "Couve ou espinafre",
+        "amount": "1 maço"
+      },
+      {
+        "name": "Alho",
+        "amount": "2 dentes"
+      },
+      {
+        "name": "Carne de porco em cubos",
+        "amount": "500 g"
+      },
+      {
+        "name": "Coco ralado",
+        "amount": "1/2 xícara"
+      },
+      {
+        "name": "Mandioca ralada",
+        "amount": "300 g"
+      },
+      {
+        "name": "Cebolinha",
+        "amount": "1 colher (sopa)"
+      }
+    ],
+    "steps": [
+      "Misture o inhame e a mandioca ralados com o sal, o coco ralado e metade do leite de coco até formar uma massa.",
+      "Refogue a carne com cebola e alho e deixe esfriar.",
+      "Forre folhas de bananeira, espalhe metade da massa, ponha a carne e a couve, e cubra com a outra metade.",
+      "Feche as folhas e amarre, envolvendo em alumínio.",
+      "Asse em forno médio por cerca de 1h30 e sirva regado com o leite de coco restante."
+    ],
+    "time": "2h",
+    "servings": 4,
+    "difficulty": "trabalhoso",
+    "note": "O lap lap é considerado o prato nacional e tradicionalmente é cozido em fornos de pedras quentes. Em casa, funciona bem no forno."
   }
 ]

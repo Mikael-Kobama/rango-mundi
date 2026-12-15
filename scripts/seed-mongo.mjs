@@ -20,8 +20,9 @@ for (const r of docs) {
   seen.add(r.slug);
   if (!/^[A-Z]{2}$/.test(r.country ?? "")) bad.push("country");
   if (!r.dish || !r.region) bad.push("dish/region");
-  if (!Array.isArray(r.ingredients) || r.ingredients.length < 8) bad.push("ingredients (<8)");
+  if (!Array.isArray(r.ingredients) || r.ingredients.length < 11) bad.push("ingredients (<11)");
   if (!Array.isArray(r.steps) || r.steps.length < 2) bad.push("steps");
+  if (!r.time || !r.servings || !r.difficulty || !r.note) bad.push("time/servings/difficulty/note");
   if (bad.length) problems.push(`${r.slug ?? "?"}: ${bad.join(", ")}`);
 }
 if (problems.length) {

@@ -1,4 +1,5 @@
 import type { GameState } from "../lib/game";
+import { Flag } from "./Flag";
 
 type Props = {
   state: GameState;
@@ -29,16 +30,25 @@ export function RecipeCard({ state, countryName, countdown, copied, onShare }: P
         <p className="font-hand text-xl text-ink-soft">{won ? "Boa! Esse prato é de..." : "Era de..."}</p>
         <p className="font-display text-3xl font-semibold text-tomato [font-variation-settings:'SOFT'_100,'WONK'_1]">
           {countryName}
+          <Flag a2={result.a2} className="ml-3 h-6 w-9 bg-cover align-[2px]" />
         </p>
         <h2 className="mt-4 font-display text-2xl leading-tight font-semibold [font-variation-settings:'SOFT'_100]">
           {result.dish}
         </h2>
 
+        <p className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-sm text-ink-soft">
+          <span>{result.time}</span>
+          <span aria-hidden="true">·</span>
+          <span>rende {result.servings} {result.servings === 1 ? "porção" : "porções"}</span>
+          <span aria-hidden="true">·</span>
+          <span>{result.difficulty}</span>
+        </p>
+
         <h3 className="mt-6 font-hand text-2xl text-olive">Ingredientes</h3>
         <ul className="mt-1 pl-4 leading-7">
           {result.ingredients.map((ing) => (
             <li key={ing.name} className="flex gap-2">
-              <span className="w-24 shrink-0 text-right text-sm font-medium text-tomato">{ing.amount || "—"}</span>
+              <span className="w-28 shrink-0 text-right text-sm font-medium text-tomato">{ing.amount || "—"}</span>
               <span>{ing.name}</span>
             </li>
           ))}
@@ -53,6 +63,9 @@ export function RecipeCard({ state, countryName, countdown, copied, onShare }: P
             </li>
           ))}
         </ol>
+        <p className="mt-6 -rotate-1 rounded-sm bg-mustard/25 px-4 py-3 font-hand text-xl leading-snug text-ink shadow-[0_1px_0_rgb(0_0_0/0.06)]">
+          {result.note}
+        </p>
       </article>
 
       <div className="mt-6 flex flex-col items-center gap-3">
